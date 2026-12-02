@@ -15,7 +15,385 @@
        }
       },
       {
-       "text": "Weekly review: 15 builds checked against Game8 and Prydwen (Sampo to Trailblazer Harmony); the other 14 already matched"
+       "text": "Weekly review: 15 builds checked against Game8 and Prydwen (Sampo to Trailblazer Harmony); where they disagreed, Prydwen's pick was used"
+      },
+      {
+       "text": "Light cones: Good Night and Sleep Well, In the Name of the World, Those Many Springs → Good Night and Sleep Well, Eyes of the Prey, It's Showtime, Fermata",
+       "ref": {
+        "kind": "character",
+        "name": "Sampo"
+       }
+      },
+      {
+       "text": "Substats: ATK% > SPD > Effect Hit% > Crit Rate / Crit DMG → SPD > Effect Hit% > ATK% > Break Effect",
+       "ref": {
+        "kind": "character",
+        "name": "Sampo"
+       }
+      },
+      {
+       "text": "Light cones: In the Night, Cruising in the Stellar Sea, Sleep Like the Dead → In the Night, Cruising in the Stellar Sea, The Hell Where Ideals Burn",
+       "ref": {
+        "kind": "character",
+        "name": "Seele"
+       }
+      },
+      {
+       "text": "Body main stat: Crit Rate / Crit DMG → Crit Rate",
+       "ref": {
+        "kind": "character",
+        "name": "Seele"
+       }
+      },
+      {
+       "text": "Feet main stat: ATK% → ATK% / SPD",
+       "ref": {
+        "kind": "character",
+        "name": "Seele"
+       }
+      },
+      {
+       "text": "Sphere main stat: Quantum DMG Boost → Quantum DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Seele"
+       }
+      },
+      {
+       "text": "Rope main stat: ATK% → ATK% / Energy Regen",
+       "ref": {
+        "kind": "character",
+        "name": "Seele"
+       }
+      },
+      {
+       "text": "Light cones: An Instant Before A Gaze, Before Dawn, Night on the Milky Way → Night on the Milky Way, Geniuses' Repose, An Instant Before A Gaze, Before Dawn",
+       "ref": {
+        "kind": "character",
+        "name": "Serval"
+       }
+      },
+      {
+       "text": "Substats: Crit Rate > Crit DMG > ATK% > SPD → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Serval"
+       }
+      },
+      {
+       "text": "Light cones: Lies Dance on the Breeze, Before the Tutorial Mission Starts, Holiday Thermae Escapade → Lies Dance on the Breeze, Resolution Shines As Pearls of Sweat, Holiday Thermae Escapade, Incessant Rain",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf"
+       }
+      },
+      {
+       "text": "Relic set: Sacerdos' Relived Ordeal, Messenger Traversing Hackerspace → Eagle of Twilight Line, Messenger Traversing Hackerspace",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf"
+       }
+      },
+      {
+       "text": "Body main stat: Effect Hit% → Effect Hit% / Crit Rate",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf"
+       }
+      },
+      {
+       "text": "Sphere main stat: Quantum DMG Boost → Quantum DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf"
+       }
+      },
+      {
+       "text": "Substats: Effect Hit% > SPD > ATK% > Crit Rate → Effect Hit% > SPD > Crit Rate / Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf"
+       }
+      },
+      {
+       "text": "Teams updated: Silver Wolf Mono-Quantum Team; Silver Wolf Saber Team",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf"
+       }
+      },
+      {
+       "text": "Light cones: Earthly Escapade, But the Battle Isn't Over, A Grounded Ascent → A Grounded Ascent, Earthly Escapade, Dance! Dance! Dance!, But the Battle Isn't Over",
+       "ref": {
+        "kind": "character",
+        "name": "Sparkle"
+       }
+      },
+      {
+       "text": "Substats: Crit DMG > SPD > Effect RES% > HP% → SPD > Crit DMG > Effect RES% > HP% / DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "Sparkle"
+       }
+      },
+      {
+       "text": "Teams updated: Sparkle Phainon Team; Sparkle Mono-Quantum Team",
+       "ref": {
+        "kind": "character",
+        "name": "Sparkle"
+       }
+      },
+      {
+       "text": "Light cones: A Grounded Ascent, But the Battle Isn't Over, Earthly Escapade → A Grounded Ascent, But the Battle Isn't Over, Past and Future, Dance! Dance! Dance!",
+       "ref": {
+        "kind": "character",
+        "name": "Sunday"
+       }
+      },
+      {
+       "text": "Planar set: Broken Keel → Lushaka, the Sunken Seas",
+       "ref": {
+        "kind": "character",
+        "name": "Sunday"
+       }
+      },
+      {
+       "text": "Substats: Crit DMG > SPD > Effect RES% > HP% → SPD > Crit DMG > Effect RES% > HP% / DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "Sunday"
+       }
+      },
+      {
+       "text": "Teams updated: Sunday Phainon Team; Sunday Phainon Sustain Team; Sunday Phainon Robin Team",
+       "ref": {
+        "kind": "character",
+        "name": "Sunday"
+       }
+      },
+      {
+       "text": "Light cones: In the Night, Cruising in the Stellar Sea, Swordplay → Sailing Towards a Second Life, Swordplay, Cruising in the Stellar Sea, Only Silence Remains",
+       "ref": {
+        "kind": "character",
+        "name": "Sushang"
+       }
+      },
+      {
+       "text": "Relic set: Scholar Lost in Erudition → Champion of Streetwise Boxing",
+       "ref": {
+        "kind": "character",
+        "name": "Sushang"
+       }
+      },
+      {
+       "text": "Planar set: Firmament Frontline: Glamoth → Talia: Kingdom of Banditry",
+       "ref": {
+        "kind": "character",
+        "name": "Sushang"
+       }
+      },
+      {
+       "text": "Feet main stat: ATK% / SPD → SPD / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Sushang"
+       }
+      },
+      {
+       "text": "Sphere main stat: Physical DMG Boost → Physical DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Sushang"
+       }
+      },
+      {
+       "text": "Rope main stat: ATK% → Break Effect / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Sushang"
+       }
+      },
+      {
+       "text": "Substats: Crit Rate > Crit DMG > ATK% > SPD → SPD > Break Effect > Crit Rate / Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Sushang"
+       }
+      },
+      {
+       "text": "Light cones: Never Forget Her Flame, Long Road Leads Home, Resolution Shines As Pearls of Sweat → Never Forget Her Flame, Long Road Leads Home, Lies Dance on the Breeze, Resolution Shines As Pearls of Sweat",
+       "ref": {
+        "kind": "character",
+        "name": "The Dahlia"
+       }
+      },
+      {
+       "text": "Body main stat: HP% / DEF% / Effect Hit% → HP% / Effect Hit%",
+       "ref": {
+        "kind": "character",
+        "name": "The Dahlia"
+       }
+      },
+      {
+       "text": "Rope main stat: Break Effect / Energy Regen → Energy Regen / Break Effect",
+       "ref": {
+        "kind": "character",
+        "name": "The Dahlia"
+       }
+      },
+      {
+       "text": "Substats: Break Effect > SPD > HP% / DEF% > Effect Hit% → SPD > Break Effect > HP% / DEF% > Effect RES%",
+       "ref": {
+        "kind": "character",
+        "name": "The Dahlia"
+       }
+      },
+      {
+       "text": "Light cones: Into the Unreachable Veil, Today Is Another Peaceful Day, Geniuses' Repose → Into the Unreachable Veil, Today Is Another Peaceful Day, Night on the Milky Way, Before Dawn",
+       "ref": {
+        "kind": "character",
+        "name": "The Herta"
+       }
+      },
+      {
+       "text": "Sphere main stat: Ice DMG Boost → Ice DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "The Herta"
+       }
+      },
+      {
+       "text": "Rope main stat: ATK% → ATK% / Energy Regen",
+       "ref": {
+        "kind": "character",
+        "name": "The Herta"
+       }
+      },
+      {
+       "text": "Substats: Crit DMG > Crit Rate > ATK% > SPD → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "The Herta"
+       }
+      },
+      {
+       "text": "Light cones: Dance! Dance! Dance!, Flowing Nightglow, But the Battle Isn't Over → Dance! Dance! Dance!, Memories of the Past, But the Battle Isn't Over",
+       "ref": {
+        "kind": "character",
+        "name": "Tingyun"
+       }
+      },
+      {
+       "text": "Substats: ATK% > SPD > HP% > Effect RES% → SPD > ATK% > HP% / DEF% > Effect RES%",
+       "ref": {
+        "kind": "character",
+        "name": "Tingyun"
+       }
+      },
+      {
+       "text": "Light cones: Worrisome, Blissful, Cruising in the Stellar Sea, See You at the End → Worrisome, Blissful, Swordplay, Cruising in the Stellar Sea, Only Silence Remains",
+       "ref": {
+        "kind": "character",
+        "name": "Topaz & Numby"
+       }
+      },
+      {
+       "text": "Sphere main stat: Fire DMG Boost → Fire DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Topaz & Numby"
+       }
+      },
+      {
+       "text": "Substats: Crit DMG > Crit Rate > ATK% > SPD → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Topaz & Numby"
+       }
+      },
+      {
+       "text": "Teams updated: Topaz Feixiao Team; Topaz Dr. Ratio Team",
+       "ref": {
+        "kind": "character",
+        "name": "Topaz & Numby"
+       }
+      },
+      {
+       "text": "Light cones: On the Fall of an Aeon, Something Irreplaceable, Under the Blue Sky → On the Fall of an Aeon, Under the Blue Sky, The Moles Welcome You",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerDestruction#F"
+       }
+      },
+      {
+       "text": "Relic set: Scholar Lost in Erudition → Champion of Streetwise Boxing",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerDestruction#F"
+       }
+      },
+      {
+       "text": "Feet main stat: ATK% / SPD → SPD / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerDestruction#F"
+       }
+      },
+      {
+       "text": "Sphere main stat: Physical DMG Boost → Physical DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerDestruction#F"
+       }
+      },
+      {
+       "text": "Rope main stat: ATK% → ATK% / Break Effect",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerDestruction#F"
+       }
+      },
+      {
+       "text": "Substats: Crit Rate > Crit DMG > ATK% > SPD → SPD > Break Effect > Crit Rate / Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerDestruction#F"
+       }
+      },
+      {
+       "text": "Light cones: Past Self in Mirror, In Pursuit of the Wind, Memories of the Past → Past Self in Mirror, Dance! Dance! Dance!, In Pursuit of the Wind, Memories of the Past",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerHarmony#F"
+       }
+      },
+      {
+       "text": "Body main stat: DEF% / HP% → HP% / DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerHarmony#F"
+       }
+      },
+      {
+       "text": "Sphere main stat: DEF% / HP% → HP% / DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerHarmony#F"
+       }
+      },
+      {
+       "text": "Substats: Break Effect > SPD > Effect RES > HP% → SPD > Break Effect > HP% / DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerHarmony#F"
+       }
+      },
+      {
+       "text": "Teams updated: Trailblazer (Harmony) Firefly Team; Trailblazer (Harmony) Break Team",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerHarmony#F"
+       }
       }
      ]
     }

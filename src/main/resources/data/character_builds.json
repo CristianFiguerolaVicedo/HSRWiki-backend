@@ -9,22 +9,22 @@
         "priority": 1
       },
       {
-        "name": "Something Irreplaceable",
-        "rarity": 5,
-        "description": "Increases the wearer's ATK by 24%/28%/32%/36%/40%. When the wearer defeats an enemy or is hit, immediately restores HP equal to 8%/9%/10%/11%/12% of the wearer's ATK. At the same time, the wearer's DMG increases by 24%/28%/32%/36%/40% until the end of their next turn. This effect cannot stack and can only trigger 1 time per turn",
-        "priority": 2
-      },
-      {
         "name": "Under the Blue Sky",
         "rarity": 4,
         "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. When the wearer defeats an enemy, the wearer's CRIT Rate increases by 12%/15%/18%/21%/24% for 3 turn(s).",
+        "priority": 2
+      },
+      {
+        "name": "The Moles Welcome You",
+        "rarity": 4,
+        "description": "When the wearer uses Basic ATK, Skill, or Ultimate to attack enemies, the wearer gains one stack of Mischievous. Each stack increases the wearer's ATK by 12%/15%/18%/21%/24%.",
         "priority": 3
       }
     ],
     "relicSets": [
       {
-        "name": "Scholar Lost in Erudition",
-        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Ultimate and Skill by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "name": "Champion of Streetwise Boxing",
+        "description": "2-pc: Increases Physical DMG by 10%. 4-pc: After the wearer attacks or is hit, their ATK increases by 5% for the rest of the battle. This effect can stack up to 5 time(s).",
         "priority": 1
       }
     ],
@@ -37,12 +37,12 @@
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "ATK% / SPD",
-      "sphere": "Physical DMG Boost",
-      "rope": "ATK%"
+      "feet": "SPD / ATK%",
+      "sphere": "Physical DMG Boost / ATK%",
+      "rope": "ATK% / Break Effect"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
+      "priority": ["SPD", "Break Effect", "Crit Rate / Crit DMG", "ATK%"]
     },
     "teams": [
       {
@@ -67,22 +67,22 @@
         "priority": 1
       },
       {
-        "name": "Something Irreplaceable",
-        "rarity": 5,
-        "description": "Increases the wearer's ATK by 24%/28%/32%/36%/40%. When the wearer defeats an enemy or is hit, immediately restores HP equal to 8%/9%/10%/11%/12% of the wearer's ATK. At the same time, the wearer's DMG increases by 24%/28%/32%/36%/40% until the end of their next turn. This effect cannot stack and can only trigger 1 time per turn",
-        "priority": 2
-      },
-      {
         "name": "Under the Blue Sky",
         "rarity": 4,
         "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. When the wearer defeats an enemy, the wearer's CRIT Rate increases by 12%/15%/18%/21%/24% for 3 turn(s).",
+        "priority": 2
+      },
+      {
+        "name": "The Moles Welcome You",
+        "rarity": 4,
+        "description": "When the wearer uses Basic ATK, Skill, or Ultimate to attack enemies, the wearer gains one stack of Mischievous. Each stack increases the wearer's ATK by 12%/15%/18%/21%/24%.",
         "priority": 3
       }
     ],
     "relicSets": [
       {
-        "name": "Scholar Lost in Erudition",
-        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Ultimate and Skill by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "name": "Champion of Streetwise Boxing",
+        "description": "2-pc: Increases Physical DMG by 10%. 4-pc: After the wearer attacks or is hit, their ATK increases by 5% for the rest of the battle. This effect can stack up to 5 time(s).",
         "priority": 1
       }
     ],
@@ -95,12 +95,12 @@
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "ATK% / SPD",
-      "sphere": "Physical DMG Boost",
-      "rope": "ATK%"
+      "feet": "SPD / ATK%",
+      "sphere": "Physical DMG Boost / ATK%",
+      "rope": "ATK% / Break Effect"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
+      "priority": ["SPD", "Break Effect", "Crit Rate / Crit DMG", "ATK%"]
     },
     "teams": [
       {
@@ -125,16 +125,22 @@
         "priority": 1
       },
       {
+        "name": "Dance! Dance! Dance!",
+        "rarity": 4,
+        "description": "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by 16%/18%/20%/22%/24%.",
+        "priority": 2
+      },
+      {
         "name": "In Pursuit of the Wind",
         "rarity": 4,
         "description": "After entering battle, increases all allies' Break DMG dealt by 16%. Abilities of the same type cannot stack.",
-        "priority": 2
+        "priority": 3
       },
       {
         "name": "Memories of the Past",
         "rarity": 4,
         "description": "Increases the wearer's Break Effect by 28%/35%/42%/49%/56%. When the wearer attacks, additionally regenerates 4/5/6/7/8 Energy. This effect can only be triggered 1 time per turn.",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -152,19 +158,24 @@
       }
     ],
     "mainStats": {
-      "body": "DEF% / HP%",
+      "body": "HP% / DEF%",
       "feet": "SPD",
-      "sphere": "DEF% / HP%",
+      "sphere": "HP% / DEF%",
       "rope": "Break Effect / Energy Regen"
     },
     "subStats": {
-      "priority": ["Break Effect", "SPD", "Effect RES", "HP%"]
+      "priority": ["SPD", "Break Effect", "HP% / DEF%"]
     },
     "teams": [
       {
         "name": "F2P TB (Harmony) Team",
         "description": "The Trailblazer's role in this free-to-play team is to provide supplemental DMG on a Weakness Broken enemy. March 7th can use her Skill on Gallagher to deal more Toughness DMG on an enemy and have her Super Break DMG increased.",
         "teamMembers": ["Trailblazer (Harmony)", "March 7th (Imaginary)", "Asta", "Gallagher"]
+      },
+      {
+        "name": "Trailblazer (Harmony) Firefly Team",
+        "description": "Firefly is the strongest Super Break damage dealer, and the Trailblazer, Fugue and Ruan Mei all raise her Break damage and weakness break speed.",
+        "teamMembers": ["Trailblazer (Harmony)", "Firefly", "Fugue", "Ruan Mei"]
       },
       {
         "name": "Trailblazer (Harmony) Break Team",
@@ -183,16 +194,22 @@
         "priority": 1
       },
       {
+        "name": "Dance! Dance! Dance!",
+        "rarity": 4,
+        "description": "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by 16%/18%/20%/22%/24%.",
+        "priority": 2
+      },
+      {
         "name": "In Pursuit of the Wind",
         "rarity": 4,
         "description": "After entering battle, increases all allies' Break DMG dealt by 16%. Abilities of the same type cannot stack.",
-        "priority": 2
+        "priority": 3
       },
       {
         "name": "Memories of the Past",
         "rarity": 4,
         "description": "Increases the wearer's Break Effect by 28%/35%/42%/49%/56%. When the wearer attacks, additionally regenerates 4/5/6/7/8 Energy. This effect can only be triggered 1 time per turn.",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -210,19 +227,24 @@
       }
     ],
     "mainStats": {
-      "body": "DEF% / HP%",
+      "body": "HP% / DEF%",
       "feet": "SPD",
-      "sphere": "DEF% / HP%",
+      "sphere": "HP% / DEF%",
       "rope": "Break Effect / Energy Regen"
     },
     "subStats": {
-      "priority": ["Break Effect", "SPD", "Effect RES", "HP%"]
+      "priority": ["SPD", "Break Effect", "HP% / DEF%"]
     },
     "teams": [
       {
         "name": "F2P TB (Harmony) Team",
         "description": "The Trailblazer's role in this free-to-play team is to provide supplemental DMG on a Weakness Broken enemy. March 7th can use her Skill on Gallagher to deal more Toughness DMG on an enemy and have her Super Break DMG increased.",
         "teamMembers": ["Trailblazer (Harmony)", "March 7th (Imaginary)", "Asta", "Gallagher"]
+      },
+      {
+        "name": "Trailblazer (Harmony) Firefly Team",
+        "description": "Firefly is the strongest Super Break damage dealer, and the Trailblazer, Fugue and Ruan Mei all raise her Break damage and weakness break speed.",
+        "teamMembers": ["Trailblazer (Harmony)", "Firefly", "Fugue", "Ruan Mei"]
       },
       {
         "name": "Trailblazer (Harmony) Break Team",
@@ -3144,16 +3166,22 @@
         "priority": 1
       },
       {
-        "name": "In the Name of the World",
-        "rarity": 5,
-        "description": "Increases the wearer's DMG to debuffed enemies by 24%/28%/32%/36%/40%. When the wearer uses their Skill, the Effect Hit Rate for this attack increases by 18%/21%/24%/27%/30%, and ATK increases by 24%/28%/32%/36%/40%.",
+        "name": "Eyes of the Prey",
+        "rarity": 4,
+        "description": "Increases the wearer's Effect Hit Rate by 20%/25%/30%/35%/40% and increases DoT by 24%/30%/36%/42%/48%.",
         "priority": 2
       },
       {
-        "name": "Those Many Springs",
-        "rarity": 5,
-        "description": "Increases Effect Hit Rate by 60%/70%/80%/90%/100%. After the wearer uses Basic ATK, Skill, or Ultimate to attack, there is a 60% base chance to inflict \"Unarmored\". While in the Unarmored state, target receives 10%/12%/14%/16%/18% increased DMG for 2 turns. If the target is under a DoT inflicted by the wearer, there's a 60% chance to upgrade \"Unarmored\" to the \"Cornered\" state, which increases the DMG the target receives by 14%/16%/18%/20%/22%, lasting for 2 turns. During this, the wearer can't inflict \"Unarmored\" on the target.",
+        "name": "It's Showtime",
+        "rarity": 4,
+        "description": "When the wearer inflicts a debuff on an enemy, gains a stack of Trick. Every stack of Trick increases the wearer's DMG dealt by 6%/7%/8%/9%/10%, stacking up to 3 time(s). This effect lasts for 1 turn(s). When the wearer's Effect Hit Rate is 80% or higher, increases ATK by 20%/24%/28%/32%/36%.",
         "priority": 3
+      },
+      {
+        "name": "Fermata",
+        "rarity": 4,
+        "description": "Increases the wearer's Break Effect by 16%/20%/24%/28%/32%, and increases their DMG to enemies afflicted with Shock or Wind Shear by 16%/20%/24%/28%/32%. This also applies to DoT.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -3177,7 +3205,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["ATK%", "SPD", "Effect Hit%", "Crit Rate / Crit DMG"]
+      "priority": ["SPD", "Effect Hit%", "ATK%", "Break Effect"]
     },
     "teams": [
       {
@@ -3208,9 +3236,9 @@
         "priority": 2
       },
       {
-        "name": "Sleep Like the Dead",
+        "name": "The Hell Where Ideals Burn",
         "rarity": 5,
-        "description": "Increases the wearer's CRIT DMG by 30%/35%/40%/45%/50%. When the wearer's Basic ATK or Skill does not result in a CRIT Hit, increases their CRIT Rate by 36%/42%/48%/54%/60% for 1 turn(s). This effect can only be triggered 1 time every 3 turn(s).",
+        "description": "Increases the wearer's CRIT Rate by 16%/20%/24%/28%/32%. When entering combat, if the allies' Skill Points limit is 6 or higher, increases the wearer's ATK by 40%/50%/60%/70%/80%. After each use of the wearer's Skill, increases the wearer's ATK by 10%/12%/15%/17%/20%, stacking up to 4 time(s).",
         "priority": 3
       }
     ],
@@ -3229,10 +3257,10 @@
       }
     ],
     "mainStats": {
-      "body": "Crit Rate / Crit DMG",
-      "feet": "ATK%",
-      "sphere": "Quantum DMG Boost",
-      "rope": "ATK%"
+      "body": "Crit Rate",
+      "feet": "ATK% / SPD",
+      "sphere": "Quantum DMG Boost / ATK%",
+      "rope": "ATK% / Energy Regen"
     },
     "subStats": {
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
@@ -3259,22 +3287,28 @@
     "charName": "Serval",
     "lightCones": [
       {
+        "name": "Night on the Milky Way",
+        "rarity": 5,
+        "description": "For every enemy on the field, increases the wearer's ATK by 9%/10.5%/12%/13.5%/15%, up to 5 stacks. When an enemy is inflicted with Weakness Break, the DMG dealt by the wearer increases by 30%/35%/40%/45%/50% for 1 turn.",
+        "priority": 1
+      },
+      {
+        "name": "Geniuses' Repose",
+        "rarity": 4,
+        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. When the wearer defeats an enemy, the wearer's CRIT DMG increases by 24%/30%/36%/42%/48% for 3 turn(s).",
+        "priority": 2
+      },
+      {
         "name": "An Instant Before A Gaze",
         "rarity": 5,
         "description": "Increases the wearer's CRIT DMG by 36%/42%/48%/54%/60%. When the wearer uses Ultimate, increases the wearer's Ultimate DMG based on their Max Energy. Each point of Energy increases the Ultimate DMG by 0.36%/0.42%/0.48%/0.54%/0.60%, up to 180 points of Energy.",
-        "priority": 1
+        "priority": 3
       },
       {
         "name": "Before Dawn",
         "rarity": 5,
         "description": "Increases the wearer's CRIT DMG by 36%/42%/48%/54%/60%. Increases the wearer's Skill and Ultimate DMG by 18%/21%/24%/27%/30%. After the wearer uses their Skill or Ultimate, they gain Somnus Corpus. Upon triggering a follow-up attack, Somnus Corpus will be consumed and the follow-up attack DMG increases by 48%/56%/64%/72%/80%.",
-        "priority": 2
-      },
-      {
-        "name": "Night on the Milky Way",
-        "rarity": 5,
-        "description": "For every enemy on the field, increases the wearer's ATK by 9%/10.5%/12%/13.5%/15%, up to 5 stacks. When an enemy is inflicted with Weakness Break, the DMG dealt by the wearer increases by 30%/35%/40%/45%/50% for 1 turn.",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -3298,7 +3332,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "teams": [
       {
@@ -3328,9 +3362,9 @@
         "priority": 1
       },
       {
-        "name": "Before the Tutorial Mission Starts",
+        "name": "Resolution Shines As Pearls of Sweat",
         "rarity": 4,
-        "description": "Increases the wearer's Effect Hit Rate by 20%/25%/30%/35%/40%. When the wearer attacks enemies that have reduced DEF, regenerates 4/5/6/7/8 Energy.",
+        "description": "When the wearer hits an enemy and if the hit enemy is not already \"Ensnared,\" then there is a 60%/70%/80%/90%/100% base chance to \"Ensnare\" the hit enemy. \"Ensnared\" enemies' DEF decreases by 12%/13%/14%/15%/16% for 1 turn(s).",
         "priority": 2
       },
       {
@@ -3338,18 +3372,24 @@
         "rarity": 4,
         "description": "Increases the wearer's DMG dealt by 16%. After the wearer attacks, there is a 100% base chance that the attacked target is inflicted with Vulnerability, increasing the DMG they receive by 10% for 2 turn(s). The same effect type cannot be stacked.",
         "priority": 3
+      },
+      {
+        "name": "Incessant Rain",
+        "rarity": 5,
+        "description": "Increases the wearer's Effect Hit Rate by 24%/28%/32%/36%/40%. When the wearer deals DMG to an enemy that currently has 3 or more debuffs, increases the wearer's CRIT Rate by 12%/14%/16%/18%/20%. After the wearer uses their Basic ATK, Skill, or Ultimate, there is a 100% base chance to implant Aether Code on a random hit target that does not yet have it. Targets with Aether Code receive 12%/14%/16%/18%/20% increased DMG for 1 turn.",
+        "priority": 4
       }
     ],
     "relicSets": [
       {
-        "name": "Sacerdos' Relived Ordeal",
-        "description": "2-pc: Increases SPD by 6%.",
+        "name": "Eagle of Twilight Line",
+        "description": "2-pc: Increases Wind DMG by 10%. 4-pc: After the wearer uses their Ultimate, their action is Advanced Forward by 25%.",
         "priority": 1
       },
       {
         "name": "Messenger Traversing Hackerspace",
         "description": "2-pc: Increases SPD by 6%.",
-        "priority": 1
+        "priority": 2
       }
     ],
     "planarSets": [
@@ -3360,13 +3400,13 @@
       }
     ],
     "mainStats": {
-      "body": "Effect Hit%",
+      "body": "Effect Hit% / Crit Rate",
       "feet": "SPD",
-      "sphere": "Quantum DMG Boost",
+      "sphere": "Quantum DMG Boost / ATK%",
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["Effect Hit%", "SPD", "ATK%", "Crit Rate"]
+      "priority": ["Effect Hit%", "SPD", "Crit Rate / Crit DMG", "ATK%"]
     },
     "teams": [
       {
@@ -3375,14 +3415,14 @@
         "teamMembers": ["Silver Wolf", "Any DPS", "Trailblazer (Remembrance)", "Lynx"]
       },
       {
-        "name": "Silver Wolf Nihility Team",
-        "description": "Silver Wolf is great for characters who benefit from attacking debuffed enemies. Silver Wolf can provide debuffs to stack up Acheron's Slashed Dream.\n\nOther Nihility units like Jiaoqiu and Cipher can help increase the Slashed Dream stacks, especially with the Resolution Shines As Pearls of Sweat Light Cone.",
-        "teamMembers": ["Silver Wolf", "Acheron", "Jiaoqiu", "Gallagher"]
+        "name": "Silver Wolf Mono-Quantum Team",
+        "description": "Archer drains Skill Points fast, and Sparkle keeps him fed while boosting his damage. Silver Wolf lowers the enemy's DEF and RES and can implant a Quantum weakness, and Dan Heng • Permansor Terrae shields the team.",
+        "teamMembers": ["Silver Wolf", "Archer", "Sparkle", "Dan Heng • Permansor Terrae"]
       },
       {
-        "name": "Silver Wolf Generalist Team",
-        "description": "As for other teams, you can use Silver Wolf as your second Support for most teams. Silver Wolf can be used to implant a missing weakness on an enemy, with the element of the character positioned first being prioritized.",
-        "teamMembers": ["Silver Wolf", "Any DPS", "Any Support", "Any Sustain"]
+        "name": "Silver Wolf Saber Team",
+        "description": "Saber deals heavy Wind damage with her Ultimate, so Sunday's buffs and Energy help her cast it more often. Silver Wolf's debuffs add to her damage, and Dan Heng • Permansor Terrae keeps everyone protected.",
+        "teamMembers": ["Silver Wolf", "Saber", "Sunday", "Dan Heng • Permansor Terrae"]
       }
     ]
   },
@@ -3390,22 +3430,28 @@
     "charName": "Sparkle",
     "lightCones": [
       {
+        "name": "A Grounded Ascent",
+        "rarity": 5,
+        "description": "After the wearer uses Skill or Ultimate on one ally character, the wearer regenerates 6 Energy and the ability's target receives 1 stack of \"Hymn\" for 3 turn(s), stacking up to 3 time(s). Each stack of \"Hymn\" increases its holder's DMG dealt by 15%. After every 2 instance(s) of Skill or Ultimate the wearer uses on one ally character, recovers 1 Skill Point.",
+        "priority": 1
+      },
+      {
         "name": "Earthly Escapade",
         "rarity": 5,
         "description": "Increases the wearer's CRIT DMG by 32%/39%/46%/53%/60%. At the start of the battle, the wearer gains Mask, lasting for 3 turn(s). While the wearer has Mask, the wearer's allies have their CRIT Rate increased by 10%/11%/12%/13%/14% and their CRIT DMG increased by 28%/35%/42%/49%/56%. For every 1 Skill Point the wearer recovers (including Skill Points that exceed the limit), they gain 1 stack of Radiant Flame. And when the wearer has 4 stacks of Radiant Flame, all the stacks are removed, and they gain Mask, lasting for 4 turn(s).",
-        "priority": 1
+        "priority": 2
+      },
+      {
+        "name": "Dance! Dance! Dance!",
+        "rarity": 4,
+        "description": "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by 16%/18%/20%/22%/24%.",
+        "priority": 3
       },
       {
         "name": "But the Battle Isn't Over",
         "rarity": 5,
         "description": "Increases the wearer's Energy Regeneration Rate by 10%/12%/14%/16%/18% and regenerates 1 Skill Point when the wearer uses their Ultimate on an ally. This effect can be triggered after every 2 uses of the wearer's Ultimate. When the wearer uses their Skill, the next ally taking action deals 30%/35%/40%/45%/50% more DMG for 1 turn(s).",
-        "priority": 2
-      },
-      {
-        "name": "A Grounded Ascent",
-        "rarity": 5,
-        "description": "After the wearer uses Skill or Ultimate on one ally character, the wearer regenerates 6 Energy and the ability's target receives 1 stack of \"Hymn\" for 3 turn(s), stacking up to 3 time(s). Each stack of \"Hymn\" increases its holder's DMG dealt by 15%. After every 2 instance(s) of Skill or Ultimate the wearer uses on one ally character, recovers 1 Skill Point.",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -3429,7 +3475,7 @@
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["Crit DMG", "SPD", "Effect RES%", "HP%"]
+      "priority": ["SPD", "Crit DMG", "Effect RES%", "HP% / DEF%"]
     },
     "teams": [
       {
@@ -3438,14 +3484,14 @@
         "teamMembers": ["Sparkle", "Qingque", "Trailblazer (Remembrance)", "Lynx"]
       },
       {
-        "name": "Sparkle Mono-Quantum Team",
-        "description": "Sparkle's entire kit is fully utilized in a Mono-Quantum team. If the enemy doesn't have a Quantum weakness, you can use Silver Wolf to apply the missing Quantum weakness.",
-        "teamMembers": ["Sparkle", "Archer", "Cipher", "Gallagher"]
+        "name": "Sparkle Phainon Team",
+        "description": "Phainon needs lots of action to build up his transformation, and Sparkle, Bronya and Sunday give him extra turns, Skill Points and big Crit DMG buffs.",
+        "teamMembers": ["Sparkle", "Phainon", "Bronya", "Sunday"]
       },
       {
-        "name": "Sparkle Hypercarry Team",
-        "description": "This Sparkle team uses Imbibitor Lunae to deal as much DMG as possible by feeding him Skill Points. Tingyun can restore energy for Imbibitor Lunae so he can use his Ultimate more frequently.\n\nLuocha is the best sustain unit for this team since he doesn't have to consume Skill Points to provide healing.",
-        "teamMembers": ["Sparkle", "Dan Heng • Imbibitor Lunae", "Tingyun", "Luocha"]
+        "name": "Sparkle Mono-Quantum Team",
+        "description": "Sparkle's Quantum bonus and Skill Point supply make Archer hit as often as possible. Silver Wolf shreds the enemy's defences and can add a Quantum weakness, while Gallagher heals.",
+        "teamMembers": ["Sparkle", "Archer", "Silver Wolf", "Gallagher"]
       }
     ]
   },
@@ -3465,10 +3511,16 @@
         "priority": 2
       },
       {
-        "name": "Earthly Escapade",
-        "rarity": 5,
-        "description": "Increases the wearer's CRIT DMG by 32%/39%/46%/53%/60%. At the start of the battle, the wearer gains Mask, lasting for 3 turn(s). While the wearer has Mask, the wearer's allies have their CRIT Rate increased by 10%/11%/12%/13%/14% and their CRIT DMG increased by 28%/35%/42%/49%/56%. For every 1 Skill Point the wearer recovers (including Skill Points that exceed the limit), they gain 1 stack of Radiant Flame. And when the wearer has 4 stacks of Radiant Flame, all the stacks are removed, and they gain Mask, lasting for 4 turn(s).",
+        "name": "Past and Future",
+        "rarity": 4,
+        "description": "When the wearer uses their Skill, the next ally taking action (except the wearer) deals 16%/20%/24%/28%/32% increased DMG for 1 turn(s).",
         "priority": 3
+      },
+      {
+        "name": "Dance! Dance! Dance!",
+        "rarity": 4,
+        "description": "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by 16%/18%/20%/22%/24%.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -3480,8 +3532,8 @@
     ],
     "planarSets": [
       {
-        "name": "Broken Keel",
-        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+        "name": "Lushaka, the Sunken Seas",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increases the ATK of the first character in the team lineup by 12%.",
         "priority": 1
       }
     ],
@@ -3492,7 +3544,7 @@
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["Crit DMG", "SPD", "Effect RES%", "HP%"]
+      "priority": ["SPD", "Crit DMG", "Effect RES%", "HP% / DEF%"]
     },
     "teams": [
       {
@@ -3501,19 +3553,19 @@
         "teamMembers": ["Sunday", "Any DPS", "Asta", "Lynx"]
       },
       {
-        "name": "Sunday Summons Team",
-        "description": "Since Sunday can also Advance Forward Summons, this makes him a great support for DPS characters who rely on Summons like Aglaea or Jing Yuan. He also provides them with offensive buffs and restores their Energy.\n\nRobin provides more offensive buffs and another Advance Forward on her Ultimate, which results in even more turns. Huohuo can restore the party's energy with her Ult and provide healing with her kit.",
-        "teamMembers": ["Sunday", "Aglaea", "Robin", "Huohuo"]
+        "name": "Sunday Phainon Team",
+        "description": "Phainon gains the most from extra turns, so Sunday and Bronya push him forward again and again while Cerydra adds her own buffs to his attacks.",
+        "teamMembers": ["Sunday", "Phainon", "Bronya", "Cerydra"]
       },
       {
-        "name": "Sunday Hypercarry Team",
-        "description": "Since Sunday is a universal Harmony character, you can put him in with any Hypercarry team composition and make it work thanks to his utility and offensive buffs.\n\nYou can use any Hypercarry DPS like Mydei, Seele, Jingliu, and many others. However, Sunday falls off with Break or DoT characters since there are better supports for them.",
-        "teamMembers": ["Sunday", "Mydei", "Tribbie", "Luocha"]
+        "name": "Sunday Phainon Sustain Team",
+        "description": "A safer take on the Phainon team: Huohuo replaces Bronya to heal the team and refill Phainon's Energy, while Sunday and Cerydra keep buffing him.",
+        "teamMembers": ["Sunday", "Phainon", "Cerydra", "Huohuo"]
       },
       {
-        "name": "Sunday Dual DPS Team",
-        "description": "Sunday can also enable a double DPS team setup since he can give the main DPS extra turns, offensive buffs, and restore their Energy. This allows the main DPS to act more and activate their partner like Jade.",
-        "teamMembers": ["Sunday", "Himeko", "Jade", "Aventurine"]
+        "name": "Sunday Phainon Robin Team",
+        "description": "Robin swaps in for Cerydra to give Phainon a large ATK boost and pull the whole team forward with her Ultimate, alongside Sunday and Bronya.",
+        "teamMembers": ["Sunday", "Phainon", "Bronya", "Robin"]
       }
     ]
   },
@@ -3521,46 +3573,52 @@
     "charName": "Sushang",
     "lightCones": [
       {
-        "name": "In the Night",
+        "name": "Sailing Towards a Second Life",
         "rarity": 5,
-        "description": "Increases the wearer's CRIT Rate by 18%/21%/24%/27%/30%. While the wearer is in battle, for every 10 SPD that exceeds 100, the DMG of the wearer's Basic ATK and Skill is increased by 6%/7%/8%/9%/10% and the CRIT DMG of their Ultimate is increased by 12%/14%/16%/18%/20%. This effect can stack up to 6 time(s).",
+        "description": "Increases the wearer's Break Effect by 60%/70%/80%/90%/100%. The Break DMG dealt by the wearer ignores 20%/23%/26%/28%/32% of the target's DEF. When the wearer's Break Effect in battle is at 150% or greater, increases their SPD by 12%/14%/16%/18%/20%.",
         "priority": 1
-      },
-      {
-        "name": "Cruising in the Stellar Sea",
-        "rarity": 5,
-        "description": "Increases the wearer's CRIT rate by 8%/10%/12%/14%/16%, and increases their CRIT rate against enemies with HP less than or equal to 50% by an additional 8%/10%/12%/14%/16%. When the wearer defeats an enemy, increase their ATK by 20%/25%/30%/35%/40% for 2 turn(s).",
-        "priority": 2
       },
       {
         "name": "Swordplay",
         "rarity": 4,
         "description": "For each time the wearer hits the same target, DMG dealt increases by 8%/10%/12%/14%/16%, stacking up to 5 time(s). The stack effect will be reset when the wearer changes targets.",
+        "priority": 2
+      },
+      {
+        "name": "Cruising in the Stellar Sea",
+        "rarity": 5,
+        "description": "Increases the wearer's CRIT rate by 8%/10%/12%/14%/16%, and increases their CRIT rate against enemies with HP less than or equal to 50% by an additional 8%/10%/12%/14%/16%. When the wearer defeats an enemy, increase their ATK by 20%/25%/30%/35%/40% for 2 turn(s).",
         "priority": 3
+      },
+      {
+        "name": "Only Silence Remains",
+        "rarity": 4,
+        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. If there are 2 or fewer enemies on the field, increases wearer's CRIT Rate by 12%/15%/18%/21%/24%.",
+        "priority": 4
       }
     ],
     "relicSets": [
       {
-        "name": "Scholar Lost in Erudition",
-        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Ultimate and Skill by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "name": "Champion of Streetwise Boxing",
+        "description": "2-pc: Increases Physical DMG by 10%. 4-pc: After the wearer attacks or is hit, their ATK increases by 5% for the rest of the battle. This effect can stack up to 5 time(s).",
         "priority": 1
       }
     ],
     "planarSets": [
       {
-        "name": "Firmament Frontline: Glamoth",
-        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
+        "name": "Talia: Kingdom of Banditry",
+        "description": "Increases the wearer's Break Effect by 16%. When the wearer's SPD reaches 145 or higher, the wearer's Break Effect increases by an extra 20%.",
         "priority": 1
       }
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "ATK% / SPD",
-      "sphere": "Physical DMG Boost",
-      "rope": "ATK%"
+      "feet": "SPD / ATK%",
+      "sphere": "Physical DMG Boost / ATK%",
+      "rope": "Break Effect / ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
+      "priority": ["SPD", "Break Effect", "Crit Rate / Crit DMG", "ATK%"]
     },
     "teams": [
       {
@@ -3585,9 +3643,9 @@
         "priority": 1
       },
       {
-        "name": "Flowing Nightglow",
-        "rarity": 5,
-        "description": "Every time an ally attacks, the wearer gains 1 stack of Cantillation. Each stack of Cantillation increases the wearer's Energy Regeneration Rate by 3.0%/3.5%/4.0%/4.5%/5.0%, stacking up to 5 time(s). When the wearer uses their Ultimate, removes Cantillation and gains Cadenza. Cadenza increases the Wearer's ATK by 48%/60%/72%/84%/96% and increases all allies' DMG dealt by 24%/28%/32%/36%/40%, lasting for 1 turn(s).",
+        "name": "Memories of the Past",
+        "rarity": 4,
+        "description": "Increases the wearer's Break Effect by 28%/35%/42%/49%/56%. When the wearer attacks, additionally regenerates 4/5/6/7/8 Energy. This effect cannot be repeatedly triggered in a single turn.",
         "priority": 2
       },
       {
@@ -3618,7 +3676,7 @@
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["ATK%", "SPD", "HP%", "Effect RES%"]
+      "priority": ["SPD", "ATK%", "HP% / DEF%", "Effect RES%"]
     },
     "teams": [
       {
@@ -3643,16 +3701,22 @@
         "priority": 1
       },
       {
-        "name": "Cruising in the Stellar Sea",
-        "rarity": 5,
-        "description": "Increases the wearer's CRIT rate by 8%/10%/12%/14%/16%, and increases their CRIT rate against enemies with HP less than or equal to 50% by an additional 8%/10%/12%/14%/16%. When the wearer defeats an enemy, increase their ATK by 20%/25%/30%/35%/40% for 2 turn(s).",
+        "name": "Swordplay",
+        "rarity": 4,
+        "description": "For each time the wearer hits the same target, DMG dealt increases by 8%/10%/12%/14%/16%, stacking up to 5 time(s). This effect will be dispelled when the wearer changes targets.",
         "priority": 2
       },
       {
-        "name": "See You at the End",
-        "rarity": 4,
-        "description": "Increases the wearer's CRIT DMG by 24%. The Skill DMG and Follow-up ATK DMG dealt by the wearer increase by 24%.",
+        "name": "Cruising in the Stellar Sea",
+        "rarity": 5,
+        "description": "Increases the wearer's CRIT rate by 8%/10%/12%/14%/16%, and increases their CRIT rate against enemies with HP less than or equal to 50% by an additional 8%/10%/12%/14%/16%. When the wearer defeats an enemy, increase their ATK by 20%/25%/30%/35%/40% for 2 turn(s).",
         "priority": 3
+      },
+      {
+        "name": "Only Silence Remains",
+        "rarity": 4,
+        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. If there are 2 or fewer enemies on the field, increases wearer's CRIT Rate by 12%/15%/18%/21%/24%.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -3672,11 +3736,11 @@
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
       "feet": "SPD / ATK%",
-      "sphere": "Fire DMG Boost",
+      "sphere": "Fire DMG Boost / ATK%",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit DMG", "Crit Rate", "ATK%", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "teams": [
       {
@@ -3685,14 +3749,14 @@
         "teamMembers": ["Topaz", "March 7th (Imaginary)", "Asta", "Natasha"]
       },
       {
-        "name": "Topaz Follow-Up Attack Team",
-        "description": "In these team comps, Topaz will act as a Sub-DPS that can use her Skill to increase the enemy's DMG from Follow-up Attacks. Feixiao and Dr. Ratio are the best DPS units to be paired up with Topaz as most of their DMG comes from Follow-up attack DMG.\n\nIf you have Aventurine in a Dr. Ratio team, you can use Robin as your second Support unit since she can increase Follow-up attack DMG. Otherwise, use Silver Wolf to implant a lot of debuffs on the enemy.",
-        "teamMembers": ["Topaz", "Feixiao / Dr. Ratio", "Robin / Silver Wolf", "Aventurine / Luocha"]
+        "name": "Topaz Feixiao Team",
+        "description": "Feixiao and Topaz both attack with follow-ups, so Topaz's Proof of Debt mark and Robin's buffs stack on every hit. Aventurine shields the team and adds his own follow-up attacks.",
+        "teamMembers": ["Topaz", "Feixiao", "Robin", "Aventurine"]
       },
       {
-        "name": "Topaz Fire-Quantum Team",
-        "description": "This team comp is viable in certain content where the enemy is weak to Quantum but not to Fire. Silver Wolf is a must-have for this team as she can implant the missing Fire Weakness on an enemy.\n\nTopaz can help break the Weakness of tougher enemies so that Himeko can do Follow-up attacks more frequently.",
-        "teamMembers": ["Topaz", "Himeko", "Silver Wolf", "Fu Xuan"]
+        "name": "Topaz Dr. Ratio Team",
+        "description": "Dr. Ratio's follow-ups also benefit from Topaz's mark, while Robin raises the team's damage and Aventurine's shields help Dr. Ratio keep his debuff count up.",
+        "teamMembers": ["Topaz", "Dr. Ratio", "Robin", "Aventurine"]
       }
     ]
   },
@@ -5030,10 +5094,16 @@
         "priority": 2
       },
       {
+        "name": "Lies Dance on the Breeze",
+        "rarity": 5,
+        "description": "Increases the wearer's SPD by 18%/21%/24%/27%/30%. After the wearer uses an attack, there is a 120% base chance to inflict the \"Bamboozle\" state on every enemy target. While under the \"Bamboozle\" state, enemy targets have their DEF decreased by 16%/18%/20%/22%/24% for 2 turn(s). If the wearer's SPD is higher than or equal to 170, there is a 120% base chance to inflict the \"Theft\" state on every enemy target. While under the \"Theft\" state, enemy targets have their DEF decreased by 8%/9%/10%/11%/12% for 2 turn(s). When \"Bamboozle\" or \"Theft\" is repeatedly inflicted, only the most recently inflicted instance takes effect.",
+        "priority": 3
+      },
+      {
         "name": "Resolution Shines As Pearls of Sweat",
         "rarity": 4,
         "description": "When the wearer hits an enemy and if the hit enemy is not already Ensnared, then there is a 60%/70%/80%/90%/100% base chance to Ensnare the hit enemy. Ensnared enemies' DEF decreases by 12%/13%/14%/15%/16% for 1 turn(s).",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -5051,13 +5121,13 @@
       }
     ],
     "mainStats": {
-      "body": "HP% / DEF% / Effect Hit%",
+      "body": "HP% / Effect Hit%",
       "feet": "SPD",
       "sphere": "HP% / DEF%",
-      "rope": "Break Effect / Energy Regen"
+      "rope": "Energy Regen / Break Effect"
     },
     "subStats": {
-      "priority": ["Break Effect", "SPD", "HP% / DEF%", "Effect Hit%"]
+      "priority": ["SPD", "Break Effect", "HP% / DEF%", "Effect RES%"]
     },
     "teams": [
       {
@@ -5088,10 +5158,16 @@
         "priority": 2
       },
       {
-        "name": "Geniuses' Repose",
-        "rarity": 4,
-        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. When the wearer defeats an enemy, the wearer's CRIT DMG increases by 24%/30%/36%/42%/48% for 3 turn(s).",
+        "name": "Night on the Milky Way",
+        "rarity": 5,
+        "description": "For every enemy on the field, increases the wearer's ATK by 9.0%/10.5%/12.0%/13.5%/15.0%, up to 5 stacks. When an enemy is inflicted with Weakness Break, the DMG dealt by the wearer increases by 30%/35%/40%/45%/50% for 1 turn.",
         "priority": 3
+      },
+      {
+        "name": "Before Dawn",
+        "rarity": 5,
+        "description": "Increases the wearer's CRIT DMG by 36%/42%/48%/54%/60%. Increases DMG dealt by the wearer's Skill and Ultimate by 18%/21%/24%/27%/30%. After the wearer uses Skill or Ultimate, gains \"Somnus Corpus.\" Upon triggering a Follow-Up ATK, consumes \"Somnus Corpus,\" and increases DMG dealt by Follow-Up ATK by 48%/56%/64%/72%/80%.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -5111,11 +5187,11 @@
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
       "feet": "SPD / ATK%",
-      "sphere": "Ice DMG Boost",
-      "rope": "ATK%"
+      "sphere": "Ice DMG Boost / ATK%",
+      "rope": "ATK% / Energy Regen"
     },
     "subStats": {
-      "priority": ["Crit DMG", "Crit Rate", "ATK%", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "teams": [
       {
