@@ -3165,8 +3165,8 @@
     ],
     "planarSets": [
       {
-        "name": "Revelry by the Sea",
-        "description": "Increases the wearer's ATK by 12%. When the wearer's ATK is higher than or equal to 2,400/3,600, increases the DoT DMG dealt by 12%/24%.",
+        "name": "Firmament Frontline: Glamoth",
+        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
         "priority": 1
       }
     ],
