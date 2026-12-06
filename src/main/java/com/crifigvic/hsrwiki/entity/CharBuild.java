@@ -29,6 +29,14 @@ public class CharBuild {
     @JsonProperty("subStats")
     private SubStats subStats;
 
+    /** Stat targets for endgame (HP 3100+, SPD 134+...), in the order the guide lists them. */
+    @JsonProperty("recommendedStats")
+    private List<RecommendedStat> recommendedStats;
+
+    /** Guide the recommended stats come from (Icy Veins, Prydwen). */
+    @JsonProperty("recommendedStatsSource")
+    private String recommendedStatsSource;
+
     @JsonProperty("teams")
     private List<TeamCompositions> teams;
 
@@ -80,6 +88,15 @@ public class CharBuild {
     @Builder
     public static class SubStats {
         private List<String> priority;
+    }
+
+    @Data
+    @AllArgsConstructor
+    @NoArgsConstructor
+    @Builder
+    public static class RecommendedStat {
+        private String stat;
+        private String value;
     }
 
     @Data

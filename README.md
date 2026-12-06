@@ -44,7 +44,7 @@ All game data is generated ahead of time by a small Python pipeline from public 
 
 - **Complete game data, up to version 4.7:** 99 characters (including enhanced kits, Memosprite and Elation skills), 172 light cones, 34 relic sets and 30 planar ornament sets, and 865 items with descriptions and what uses them.
 - **Character lore:** the in-game Character Archive (details, stories and voice actors) for every character.
-- **Build guides:** hand-written recommended light cones, relic sets, main and sub stats, and team compositions.
+- **Build guides:** hand-written recommended light cones, relic sets, main and sub stats, endgame stat targets (HP, SPD, CRIT... copied from Icy Veins or Prydwen, with the source named) and team compositions.
 - **Player showcase:** `GET /api/profile/{uid}` reads a public showcase from Enka.Network, computes the exact relic stats and checks each character against the recommended build. Each response is cached for the time Enka.Network asks (at least 60 seconds).
 - **Planner and calculator data:** ascension, trace and EXP costs, base stats per ascension phase, always-on bonuses from traces, light cones and sets, and relic main stat values.
 - **Endgame modes:** the current and upcoming phases of Memory of Chaos, Pure Fiction, Apocalyptic Shadow and Anomaly Arbitration, with dates, phase effects, buffs to choose from and the enemies of every stage (name, level, weaknesses), plus recommended teams written from public guides.
@@ -183,7 +183,7 @@ python data-pipeline/update_all.py
 5. `update_planner_data.py`: planner and stat calculator data
 6. `update_endgame.py`: endgame phases from the game data dump (new phases are also noted in the changelog)
 
-The scripts download only the files they need (a sparse, blob-less git clone kept in `data-pipeline/.cache/`, which is ignored by git). Recommended builds live in `src/main/resources/data/character_builds.json` and are written by hand, so new characters show up with all their data and lore but without a build until one is added. The same goes for the recommended endgame teams in `endgame_teams.json` (each phase with the guide it comes from); `data-pipeline/check_builds.py` checks the names in both files.
+The scripts download only the files they need (a sparse, blob-less git clone kept in `data-pipeline/.cache/`, which is ignored by git). Recommended builds live in `src/main/resources/data/character_builds.json` and are written by hand, so new characters show up with all their data and lore but without a build until one is added. The same goes for the recommended endgame teams in `endgame_teams.json` (each phase with the guide it comes from); `data-pipeline/check_builds.py` checks the names in both files, checks each build's recommended endgame stats (`recommendedStats`, with the guide in `recommendedStatsSource`) and lists the builds that still have none.
 
 ## Deployment
 

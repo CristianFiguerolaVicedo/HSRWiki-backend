@@ -7,6 +7,10 @@ same spelling, otherwise the frontend can't show its image or link. Team members
 character name, an alternative written as "A / B", "Trailblazer (Path)" or a generic slot
 (anything starting with "Any", plus a few role words). Exits with an error if something is wrong.
 
+Recommended stats ("recommendedStats", endgame targets such as SPD 134+) must name a known stat,
+have a value and say which guide they come from ("recommendedStatsSource"). Builds without them are
+listed, not reported as errors.
+
 It also checks endgame_teams.json (recommended endgame teams) with the same rules, and that each
 of its phases exists in endgame_data.json while that phase is still listed there.
 """
@@ -21,6 +25,9 @@ DATA = os.path.join(ROOT, "src", "main", "resources", "data")
 GENERIC = re.compile(r"^(Any\b|Main DPS|Sub-DPS|Support|Sustain|Healer|Shielder|.* Unit$)", re.I)
 ALIASES = {"Topaz": "Topaz & Numby", "Permansor Terrae": "Dan Heng • Permansor Terrae"}
 SLOTS = ("body", "feet", "sphere", "rope")
+# Stats a "recommendedStats" entry may name (endgame targets copied from a build guide)
+TARGET_STATS = {"HP", "ATK", "DEF", "SPD", "CRIT Rate", "CRIT DMG", "Break Effect", "Effect Hit Rate",
+                "Effect RES", "Energy Regeneration Rate", "Outgoing Healing Boost", "Elation"}
 
 
 def load(name):
@@ -65,6 +72,15 @@ def main():
         missing = [k for k in SLOTS if not (b.get("mainStats") or {}).get(k)]
         if missing:
             errors.append(f"{where} main stats missing for {', '.join(missing)}")
+        targets = b.get("recommendedStats")
+        if targets is not None:
+            if not b.get("recommendedStatsSource"):
+                errors.append(f"{where} recommendedStats without recommendedStatsSource")
+            for t in targets:
+                if t.get("stat") not in TARGET_STATS:
+                    errors.append(f"{where} unknown recommended stat '{t.get('stat')}'")
+                if not str(t.get("value") or "").strip():
+                    errors.append(f"{where} recommended stat '{t.get('stat')}' has no value")
         for team in b.get("teams") or []:
             for m in team.get("teamMembers") or []:
                 if not member_ok(m):
@@ -101,6 +117,8 @@ def main():
     without = sorted(c for c in chars if c not in builds)
     print(f"{len(builds)} builds checked, {len(errors)} problems")
     print("Characters without a build: " + (", ".join(without) if without else "none"))
+    no_targets = sorted({b.get("charName", n) for n, b in builds.items() if not b.get("recommendedStats")})
+    print("Builds without recommended stats: " + (", ".join(no_targets) if no_targets else "none"))
     for e in errors:
         print("  - " + e)
     sys.exit(1 if errors else 0)
