@@ -1,6 +1,28 @@
 {
  "entries": [
   {
+   "date": "2026-12-07",
+   "version": "4.7.0",
+   "sections": [
+    {
+     "type": "builds",
+     "items": [
+      {
+       "text": "Recommended endgame stats added to the builds of all 97 characters, copied from Game8's Recommended Stat Values tables"
+      }
+     ]
+    },
+    {
+     "type": "site",
+     "items": [
+      {
+       "text": "New section in every character's build: Recommended Endgame Stats, with the stat targets Game8 recommends (HP, ATK, SPD, CRIT...)"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "version": "4.7.0",
    "sections": [
