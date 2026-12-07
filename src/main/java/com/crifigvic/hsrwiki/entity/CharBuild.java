@@ -33,7 +33,7 @@ public class CharBuild {
     @JsonProperty("recommendedStats")
     private List<RecommendedStat> recommendedStats;
 
-    /** Guide the recommended stats come from (Icy Veins, Prydwen). */
+    /** Guide the recommended stats come from (Game8; the build name is added when Game8 has more than one). */
     @JsonProperty("recommendedStatsSource")
     private String recommendedStatsSource;
 

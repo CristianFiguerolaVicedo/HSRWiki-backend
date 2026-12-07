@@ -45,14 +45,12 @@
       "priority": ["SPD", "Break Effect", "Crit Rate / Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3400+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "3000+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "130%+"},
-      {"stat": "CRIT Rate", "value": "70%+"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2400 or above"},
+      {"stat": "SPD", "value": "100 or 135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Destruction) Team",
@@ -112,14 +110,12 @@
       "priority": ["SPD", "Break Effect", "Crit Rate / Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3400+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "3000+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "130%+"},
-      {"stat": "CRIT Rate", "value": "70%+"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2400 or above"},
+      {"stat": "SPD", "value": "100 or 135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Destruction) Team",
@@ -185,13 +181,9 @@
       "priority": ["SPD", "Break Effect", "HP% / DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3500-4500+"},
-      {"stat": "DEF", "value": "950-1350+"},
-      {"stat": "SPD", "value": "134-145+ (if using Talia)"},
-      {"stat": "Break Effect", "value": "150-250%+ (excluding Ultimate buff)"},
-      {"stat": "Energy Regeneration Rate", "value": "0-19.44%+"}
+      {"stat": "SPD", "value": "145 for the Talia set, 134 otherwise"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Harmony) Team",
@@ -262,13 +254,9 @@
       "priority": ["SPD", "Break Effect", "HP% / DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3500-4500+"},
-      {"stat": "DEF", "value": "950-1350+"},
-      {"stat": "SPD", "value": "134-145+ (if using Talia)"},
-      {"stat": "Break Effect", "value": "150-250%+ (excluding Ultimate buff)"},
-      {"stat": "Energy Regeneration Rate", "value": "0-19.44%+"}
+      {"stat": "SPD", "value": "145 for the Talia set, 134 otherwise"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Harmony) Team",
@@ -333,12 +321,12 @@
       "priority": ["DEF%", "SPD", "Effect RES", "Effect Hit %"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2000+"},
-      {"stat": "DEF", "value": "3000+"},
+      {"stat": "DEF", "value": "2500-3500"},
       {"stat": "SPD", "value": "134+"},
-      {"stat": "Effect RES", "value": "30%"}
+      {"stat": "Effect RES", "value": "30% or above"},
+      {"stat": "Effect Hit Rate", "value": "30% or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Preservation) Team",
@@ -393,12 +381,12 @@
       "priority": ["DEF%", "SPD", "Effect RES", "Effect Hit %"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2000+"},
-      {"stat": "DEF", "value": "3000+"},
+      {"stat": "DEF", "value": "2500-3500"},
       {"stat": "SPD", "value": "134+"},
-      {"stat": "Effect RES", "value": "30%"}
+      {"stat": "Effect RES", "value": "30% or above"},
+      {"stat": "Effect Hit Rate", "value": "30% or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Preservation) Team",
@@ -453,14 +441,12 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3100+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "ATK", "value": "3650-3750+"},
-      {"stat": "SPD", "value": "Base SPD"},
-      {"stat": "CRIT DMG", "value": "180-200%+"},
-      {"stat": "CRIT Rate", "value": "70%+"}
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "CRIT DMG", "value": "160%+"},
+      {"stat": "ATK", "value": "3000+"},
+      {"stat": "SPD", "value": "Base or 135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Acheron F2P Team",
@@ -525,14 +511,12 @@
       "priority": ["Crit DMG", "Crit Rate", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3100+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "ATK", "value": "3000+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "160%+"},
-      {"stat": "CRIT Rate", "value": "70%+"}
+      {"stat": "CRIT Rate", "value": "60% or above"},
+      {"stat": "CRIT DMG", "value": "150% or above"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "SPD", "value": "110 or 135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Argenti F2P Team",
@@ -597,14 +581,12 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3200+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2700+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "124%+"},
-      {"stat": "CRIT Rate", "value": "90%+"}
+      {"stat": "CRIT Rate", "value": "60% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "SPD", "value": "135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Arlan F2P Team",
@@ -664,12 +646,11 @@
       "priority": ["SPD", "HP%", "DEF%", "Effect RES%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3600-4400+"},
-      {"stat": "DEF", "value": "900-1100+"},
-      {"stat": "SPD", "value": "134 / 143 (recommended) / 160+"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"}
+      {"stat": "SPD", "value": "134 or above"},
+      {"stat": "HP", "value": "3800 or above"},
+      {"stat": "DEF", "value": "1000 or above"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Asta Mono-Fire Team",
@@ -724,13 +705,10 @@
       "priority": ["DEF%", "Crit DMG", "SPD", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "4000+"},
-      {"stat": "CRIT Rate", "value": "30-52%"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "100%+"}
+      {"stat": "DEF", "value": "4000"},
+      {"stat": "SPD", "value": "134 or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Aventurine F2P Team",
@@ -795,12 +773,11 @@
       "priority": ["HP%", "SPD", "Effect RES%", "HP"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "5600-6400+"},
-      {"stat": "DEF", "value": "800-1100+"},
-      {"stat": "SPD", "value": "134 (recommended) / 143 / 160"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"}
+      {"stat": "HP", "value": "5000-6000+"},
+      {"stat": "DEF", "value": "800-1200+"},
+      {"stat": "SPD", "value": "Any SPD breakpoint above 135"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Any Team",
@@ -855,13 +832,11 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "3600+"},
       {"stat": "Effect Hit Rate", "value": "120%"},
-      {"stat": "SPD", "value": "Base SPD"}
+      {"stat": "ATK", "value": "3600 or above"},
+      {"stat": "SPD", "value": "135-160 (higher than Kafka's)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Black Swan F2P Team",
@@ -921,13 +896,12 @@
       "priority": ["HP%", "Crit DMG", "Crit Rate", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "5000-7000+"},
-      {"stat": "DEF", "value": "800-900+"},
-      {"stat": "CRIT Rate", "value": "75-85%+ (including 4-pc Longevous)"},
-      {"stat": "CRIT DMG", "value": "150-170%+"},
-      {"stat": "SPD", "value": "Base SPD / 134 / 135 (with Bronya)"}
+      {"stat": "HP", "value": "7000 or above"},
+      {"stat": "CRIT Rate", "value": "70-80% (out of combat)"},
+      {"stat": "CRIT DMG", "value": "150% or above"},
+      {"stat": "SPD", "value": "Base SPD, 1 above Sunday/Bronya"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Blade F2P Team",
@@ -992,13 +966,12 @@
       "priority": ["Break Effect", "SPD", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3400+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "1800+"},
-      {"stat": "SPD", "value": "170+"},
-      {"stat": "Break Effect", "value": "240%+"}
+      {"stat": "Break Effect", "value": "200% and above"},
+      {"stat": "SPD", "value": "135 / 145 / 160"},
+      {"stat": "CRIT Rate", "value": "40-55%+ (out of combat)"},
+      {"stat": "CRIT DMG", "value": "50%+ (out of combat)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Boothill F2P Team",
@@ -1063,13 +1036,10 @@
       "priority": ["Crit DMG", "SPD", "HP% / DEF%", "Effect RES%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000-4000+"},
-      {"stat": "DEF", "value": "800-1100+"},
-      {"stat": "SPD", "value": "1-2 slower than the carry, or 160+ with a 0-SPD carry"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"},
-      {"stat": "CRIT DMG", "value": "175-210%+"}
+      {"stat": "CRIT DMG", "value": "150% or above"},
+      {"stat": "SPD", "value": "160+"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8 (Fast Bronya Build)",
     "teams": [
       {
         "name": "Bronya F2P Team",
@@ -1134,14 +1104,11 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3400+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "4000+"},
-      {"stat": "SPD", "value": "90"},
-      {"stat": "CRIT DMG", "value": "150%+"},
-      {"stat": "CRIT Rate", "value": "90%+"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "140% or above"},
+      {"stat": "ATK", "value": "2500 or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Clara F2P Team",
@@ -1201,14 +1168,12 @@
       "priority": ["Crit DMG", "Crit Rate", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "2400+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT Rate", "value": "95%+"},
-      {"stat": "CRIT DMG", "value": "130%+"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2400 or above"},
+      {"stat": "SPD", "value": "135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Dan Heng F2P Team",
@@ -1273,14 +1238,12 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3300+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "3000+"},
-      {"stat": "SPD", "value": "114+"},
-      {"stat": "CRIT DMG", "value": "160%+"},
-      {"stat": "CRIT Rate", "value": "100%"}
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "CRIT DMG", "value": "150% or above (outside of combat)"},
+      {"stat": "ATK", "value": "2700+"},
+      {"stat": "SPD", "value": "Base or 135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Dan Heng - Imbibitor Lunae F2P Team",
@@ -1345,14 +1308,12 @@
       "priority": ["Crit DMG", "Crit Rate", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "1200+"},
-      {"stat": "ATK", "value": "3000+"},
-      {"stat": "SPD", "value": "135+"},
-      {"stat": "CRIT DMG", "value": "140%"},
-      {"stat": "CRIT Rate", "value": "70%"}
+      {"stat": "CRIT Rate", "value": "70% or above (outside of combat)"},
+      {"stat": "CRIT DMG", "value": "150% or above (outside of combat)"},
+      {"stat": "ATK", "value": "2600 or above"},
+      {"stat": "SPD", "value": "134"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Dr. Ratio F2P Team",
@@ -1417,14 +1378,12 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2700+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2600+"},
-      {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "SPD", "value": "134-151 or 160+"},
-      {"stat": "CRIT DMG", "value": "110%+"}
+      {"stat": "CRIT Rate", "value": "70-80%+"},
+      {"stat": "CRIT DMG", "value": "140% or more"},
+      {"stat": "SPD", "value": "134, 143 or 160+"},
+      {"stat": "ATK", "value": "2900 or more"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Feixiao F2P Team",
@@ -1484,12 +1443,11 @@
       "priority": ["Break Effect", "ATK%", "SPD", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "ATK", "value": "2500+"},
-      {"stat": "SPD", "value": "154+ on the stats page (210+ in combat during Ultimate)"},
-      {"stat": "Break Effect", "value": "235%+"}
+      {"stat": "Break Effect", "value": "360% or above (during combat)"},
+      {"stat": "ATK", "value": "2600 or above"},
+      {"stat": "SPD", "value": "150 / 164 (with Ruan Mei) / 178-188 (with The Dahlia)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Firefly F2P Team",
@@ -1554,12 +1512,12 @@
       "priority": ["HP%", "SPD", "Effect RES", "DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "6500+"},
-      {"stat": "DEF", "value": "1600+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "Energy Regeneration Rate", "value": "20%"}
+      {"stat": "HP", "value": "7000 or above"},
+      {"stat": "DEF", "value": "1500 or above"},
+      {"stat": "SPD", "value": "134"},
+      {"stat": "Effect RES", "value": "30% or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Fu Xuan F2P Team",
@@ -1629,12 +1587,11 @@
       "priority": ["Break Effect", "SPD", "Effect Hit%", "Effect RES"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "Break Effect", "value": "180%+"},
-      {"stat": "Effect Hit Rate", "value": "38%+"}
+      {"stat": "Break Effect", "value": "220% or above (during combat)"},
+      {"stat": "Effect Hit Rate", "value": "67%"},
+      {"stat": "SPD", "value": "Any SPD breakpoint above 145"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Fugue F2P Team",
@@ -1699,12 +1656,10 @@
       "priority": ["Break Effect", "SPD", "HP%", "Effect RES"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "4500+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "Break Effect", "value": "60%"}
+      {"stat": "Break Effect", "value": "150%"},
+      {"stat": "SPD", "value": "Any SPD breakpoint (145 if using Talia)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Gallagher F2P Team",
@@ -1780,12 +1735,12 @@
       "priority": ["DEF%", "SPD", "Effect Hit%", "Effect RES%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000-3500+"},
-      {"stat": "DEF", "value": "2400-2900+"},
-      {"stat": "SPD", "value": "100 / 121 / 134 (best)"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"}
+      {"stat": "DEF", "value": "2300 or above"},
+      {"stat": "HP", "value": "3000 or above"},
+      {"stat": "Effect Hit Rate", "value": "50%"},
+      {"stat": "SPD", "value": "134+"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Gepard F2P Team",
@@ -1840,13 +1795,11 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "Break Effect"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "2500+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "Effect Hit Rate", "value": "70%+"}
+      {"stat": "Effect Hit Rate", "value": "67%"},
+      {"stat": "ATK", "value": "2400/3600 or above"},
+      {"stat": "SPD", "value": "135+ (higher than Kafka's)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Guinaifen F2P Team",
@@ -1905,13 +1858,6 @@
     "subStats": {
       "priority": ["SPD", "HP%", "DEF%", "Effect RES%"]
     },
-    "recommendedStats": [
-      {"stat": "HP", "value": "3600+"},
-      {"stat": "DEF", "value": "1100+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "Energy Regeneration Rate", "value": "20%+"}
-    ],
-    "recommendedStatsSource": "Icy Veins",
     "teams": [
       {
         "name": "Hanya F2P Team",
@@ -1976,14 +1922,9 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800-3000+"},
-      {"stat": "DEF", "value": "900-1100+"},
-      {"stat": "ATK", "value": "2000-2400+"},
-      {"stat": "CRIT Rate", "value": "65-70%+"},
-      {"stat": "CRIT DMG", "value": "130-150%+"},
-      {"stat": "SPD", "value": "Base SPD (pure follow-up build) / 134+"}
+      {"stat": "SPD", "value": "At least 134"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Herta F2P Team",
@@ -2043,14 +1984,12 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800-3000+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2500-2900+"},
-      {"stat": "CRIT Rate", "value": "65-70%+"},
-      {"stat": "CRIT DMG", "value": "130-140%+"},
-      {"stat": "SPD", "value": "Base SPD / 134 (recommended) / 143 / 160"}
+      {"stat": "ATK", "value": "2700+"},
+      {"stat": "SPD", "value": "135 / 143 / 160"},
+      {"stat": "CRIT Rate", "value": "60-70%+"},
+      {"stat": "CRIT DMG", "value": "120-140%+"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Himeko F2P Team",
@@ -2120,14 +2059,12 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3700+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2500+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "120%"},
-      {"stat": "CRIT Rate", "value": "80%"}
+      {"stat": "ATK", "value": "2300-2700+"},
+      {"stat": "CRIT Rate", "value": "60-70%+"},
+      {"stat": "CRIT DMG", "value": "120-140%+"},
+      {"stat": "SPD", "value": "134 / 143 / 160"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Hook F2P Team",
@@ -2192,11 +2129,10 @@
       "priority": ["SPD", "HP%", "Effect RES", "DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "6000+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "SPD", "value": "160+"}
+      {"stat": "HP", "value": "6000 or above"},
+      {"stat": "SPD", "value": "135 or any SPD breakpoint"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Huohuo F2P Team",
@@ -2260,6 +2196,13 @@
     "subStats": {
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
+    "recommendedStats": [
+      {"stat": "CRIT Rate", "value": "70% or more"},
+      {"stat": "CRIT DMG", "value": "100% or more"},
+      {"stat": "ATK", "value": "2600 or more"},
+      {"stat": "SPD", "value": "120 for Vonwacq / 134 / any SPD breakpoint"}
+    ],
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Jade F2P Team",
@@ -2329,13 +2272,9 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "Effect RES"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "4000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "4000+"},
-      {"stat": "SPD", "value": "160+ (as much as possible)"},
-      {"stat": "Effect Hit Rate", "value": "140%+"}
+      {"stat": "Effect Hit Rate", "value": "At least 140% (180% with Those Many Springs)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Jiaoqiu F2P Team",
@@ -2406,14 +2345,12 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "ATK", "value": "3400+"},
-      {"stat": "DEF", "value": "1100+"},
-      {"stat": "SPD", "value": "135+"},
-      {"stat": "CRIT Rate", "value": "85%+ (less with Sunday)"},
-      {"stat": "CRIT DMG", "value": "170%+"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "140% or above (outside of combat)"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "SPD", "value": "135 or base SPD"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Jing Yuan F2P Team",
@@ -2473,13 +2410,12 @@
       "priority": ["Crit DMG", "HP%", "SPD", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "6000-7400+"},
-      {"stat": "DEF", "value": "800-900+"},
-      {"stat": "CRIT Rate", "value": "50% (without Talent, with team buffs)"},
-      {"stat": "CRIT DMG", "value": "110-150%+ (before Trace buff)"},
-      {"stat": "SPD", "value": "135 (or 1 faster than your booster)"}
+      {"stat": "CRIT Rate", "value": "40-50%"},
+      {"stat": "CRIT DMG", "value": "150% or above"},
+      {"stat": "HP", "value": "6000 or above"},
+      {"stat": "SPD", "value": "Base SPD or 135+"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Jingliu F2P Team",
@@ -2544,13 +2480,11 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2600+"},
-      {"stat": "Effect Hit Rate", "value": "75%"},
-      {"stat": "SPD", "value": "154+"}
+      {"stat": "SPD", "value": "Any SPD breakpoint from 156 and above (170 with Lies Dance on the Breeze)"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "Effect Hit Rate", "value": "75% or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8 (DoT Support Build)",
     "teams": [
       {
         "name": "Kafka F2P Team",
@@ -2615,13 +2549,10 @@
       "priority": ["Break Effect", "SPD", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2300+"},
-      {"stat": "SPD", "value": "150+"},
-      {"stat": "Break Effect", "value": "100%"}
+      {"stat": "Break Effect", "value": "200% during combat (250% with Iron Cavalry)"},
+      {"stat": "SPD", "value": "134 / 143 / 160+ (145 with Talia)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Lingsha F2P Team",
@@ -2691,14 +2622,9 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "Break Effect"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2700+"},
-      {"stat": "DEF", "value": "1400+"},
-      {"stat": "ATK", "value": "2500+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "Effect Hit Rate", "value": "70%+"},
-      {"stat": "Break Effect", "value": "150%+"}
+      {"stat": "Effect Hit Rate", "value": "67%"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Luka F2P Team",
@@ -2763,12 +2689,10 @@
       "priority": ["SPD", "ATK%", "Effect RES%", "HP%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3500+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "2600+"},
-      {"stat": "SPD", "value": "134+"}
+      {"stat": "ATK", "value": "2400 or above"},
+      {"stat": "SPD", "value": "Any SPD breakpoint above 135"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Luocha F2P Team",
@@ -2833,12 +2757,11 @@
       "priority": ["HP%", "SPD", "Effect RES%", "DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "6000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "Energy Regeneration Rate", "value": "20%"}
+      {"stat": "HP", "value": "5000 or above"},
+      {"stat": "DEF", "value": "1000-1200+"},
+      {"stat": "SPD", "value": "Any SPD breakpoint above 135"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Lynx F2P Team",
@@ -2946,14 +2869,12 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "1200+"},
-      {"stat": "ATK", "value": "2000+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "150%+"},
-      {"stat": "CRIT Rate", "value": "75%+"}
+      {"stat": "CRIT Rate", "value": "70% or more"},
+      {"stat": "CRIT DMG", "value": "140% or more"},
+      {"stat": "SPD", "value": "124"},
+      {"stat": "ATK", "value": "2500 or more"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8 (CRIT DPS Build)",
     "teams": [
       {
         "name": "March 7th (Imaginary) Follow-Up Attack Team",
@@ -3023,14 +2944,12 @@
       "priority": ["Crit Dmg", "Crit Rate", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "800-1000+"},
-      {"stat": "ATK", "value": "2000-2400+"},
-      {"stat": "CRIT Rate", "value": "65-70%+"},
-      {"stat": "CRIT DMG", "value": "120-130%+"},
-      {"stat": "SPD", "value": "Base SPD (hyperspeed Sparkle/Bronya) / 134 (recommended) / 143 / 161"}
+      {"stat": "SPD", "value": "135+"},
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2200 or above"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Misha F2P Team",
@@ -3100,14 +3019,11 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2500+"},
-      {"stat": "DEF", "value": "700+"},
-      {"stat": "ATK", "value": "2400+"},
-      {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "SPD", "value": "120+"},
-      {"stat": "CRIT DMG", "value": "120%+"}
+      {"stat": "CRIT Rate", "value": "80% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2800 or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Moze F2P Team",
@@ -3166,13 +3082,6 @@
     "subStats": {
       "priority": ["HP%", "SPD", "Effect RES%", "HP"]
     },
-    "recommendedStats": [
-      {"stat": "HP", "value": "5200-6100+"},
-      {"stat": "DEF", "value": "800-1000+"},
-      {"stat": "SPD", "value": "134 (recommended) / 143 / 160"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"}
-    ],
-    "recommendedStatsSource": "Prydwen",
     "teams": [
       {
         "name": "Natasha General Team",
@@ -3227,13 +3136,12 @@
       "priority": ["Effect Hit%", "SPD", "Effect RES%", "HP%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3500-4000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "SPD", "value": "134 / 143 (recommended) / 160+"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"},
-      {"stat": "Effect Hit Rate", "value": "67% (including Bonus Ability)"}
+      {"stat": "Effect Hit Rate", "value": "67% or above"},
+      {"stat": "SPD", "value": "134 / 143 / 160"},
+      {"stat": "HP", "value": "3600 or above"},
+      {"stat": "DEF", "value": "1000 or above"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Pela F2P Team",
@@ -3298,14 +3206,12 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "1200+"},
-      {"stat": "ATK", "value": "3000+"},
-      {"stat": "SPD", "value": "Base SPD"},
-      {"stat": "CRIT DMG", "value": "125%"},
-      {"stat": "CRIT Rate", "value": "80%"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "SPD", "value": "98 or 135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Qingque F2P Team",
@@ -3370,13 +3276,11 @@
       "priority": ["Break Effect", "SPD", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "3200 (fully buffed in combat, optional)"},
-      {"stat": "Break Effect", "value": "160-240%+ (before team buffs)"},
-      {"stat": "SPD", "value": "145-150+"}
+      {"stat": "ATK", "value": "3200 or above (during combat)"},
+      {"stat": "Break Effect", "value": "250% or above (during combat)"},
+      {"stat": "SPD", "value": "Any SPD breakpoint above 145"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Rappa F2P Team",
@@ -3441,13 +3345,10 @@
       "priority": ["ATK%", "HP%", "DEF%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3200+"},
-      {"stat": "ATK", "value": "3000-4400+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "SPD", "value": "120+ (a bit more if she isn't first to act)"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"}
+      {"stat": "ATK", "value": "3500-4000"},
+      {"stat": "SPD", "value": "121 or above"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Robin F2P Team",
@@ -3517,11 +3418,12 @@
       "priority": ["Break Effect", "SPD", "HP%", "DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "SPD", "value": "134 or 160+"},
-      {"stat": "Break Effect", "value": "140%+"}
+      {"stat": "Break Effect", "value": "160% (outside of combat)"},
+      {"stat": "SPD", "value": "134 or above"},
+      {"stat": "HP", "value": "3800 or above"},
+      {"stat": "DEF", "value": "1000 or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Ruan Mei F2P Team",
@@ -3602,13 +3504,11 @@
       "priority": ["SPD", "Effect Hit%", "ATK%", "Break Effect"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "700-800+"},
-      {"stat": "ATK", "value": "2900-3100+"},
-      {"stat": "SPD", "value": "134 / 143"},
-      {"stat": "Effect Hit Rate", "value": "75% / 100%"}
+      {"stat": "Effect Hit Rate", "value": "67%"},
+      {"stat": "ATK", "value": "2600 or above"},
+      {"stat": "SPD", "value": "135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Sampo F2P Team",
@@ -3668,14 +3568,12 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2900+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "3400+"},
-      {"stat": "SPD", "value": "115"},
-      {"stat": "CRIT DMG", "value": "150%+"},
-      {"stat": "CRIT Rate", "value": "90%+ (ideally 100%)"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "150% or above"},
+      {"stat": "ATK", "value": "2600 or above"},
+      {"stat": "SPD", "value": "Base SPD or more"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Seele F2P Team",
@@ -3746,14 +3644,12 @@
       "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800-3000+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2200-2600+"},
-      {"stat": "CRIT Rate", "value": "65-75%+"},
-      {"stat": "CRIT DMG", "value": "130-150%+"},
-      {"stat": "SPD", "value": "Base SPD / 134 (recommended) / 143 / 160"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "140% or above"},
+      {"stat": "ATK", "value": "2400 or above"},
+      {"stat": "SPD", "value": "135+"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Serval F2P Team",
@@ -3829,14 +3725,10 @@
       "priority": ["Effect Hit%", "SPD", "Crit Rate / Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2950+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "ATK", "value": "2380+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "CRIT DMG", "value": "90%+"},
-      {"stat": "CRIT Rate", "value": "50%+"}
+      {"stat": "Effect Hit Rate", "value": "67% or above"},
+      {"stat": "SPD", "value": "160+ (170 with Lies Dance on the Breeze)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Silver Wolf F2P Team",
@@ -3907,12 +3799,11 @@
       "priority": ["SPD", "Crit DMG", "Effect RES%", "HP% / DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3600+"},
-      {"stat": "DEF", "value": "950+"},
-      {"stat": "SPD", "value": "150+"},
-      {"stat": "CRIT DMG", "value": "150%+"}
+      {"stat": "CRIT DMG", "value": "200% or above"},
+      {"stat": "Effect RES", "value": "30% or above"},
+      {"stat": "SPD", "value": "160 (fast Sparkle) / 134 (slow Sparkle)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Sparkle F2P Team",
@@ -3983,12 +3874,10 @@
       "priority": ["SPD", "Crit DMG", "Effect RES%", "HP% / DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "950+"},
-      {"stat": "SPD", "value": "1 below the main DPS, or 161+"},
-      {"stat": "CRIT DMG", "value": "140%+"}
+      {"stat": "CRIT DMG", "value": "200% or above"},
+      {"stat": "SPD", "value": "1 slower than the DPS, or 160"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Sunday F2P Team",
@@ -4064,13 +3953,12 @@
       "priority": ["SPD", "Break Effect", "Crit Rate / Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3200+"},
-      {"stat": "DEF", "value": "1100+"},
-      {"stat": "ATK", "value": "2000+"},
-      {"stat": "SPD", "value": "134 / 143"},
-      {"stat": "Break Effect", "value": "150%+"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "140% or above"},
+      {"stat": "ATK", "value": "2400 or above"},
+      {"stat": "SPD", "value": "135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Sushang F2P Team",
@@ -4130,13 +4018,11 @@
       "priority": ["SPD", "ATK%", "HP% / DEF%", "Effect RES%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000-3500+"},
-      {"stat": "DEF", "value": "900-1100+"},
-      {"stat": "ATK", "value": "2400-2600+"},
-      {"stat": "SPD", "value": "134 / 143 (recommended) / 160+"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"}
+      {"stat": "ATK", "value": "2400 or above"},
+      {"stat": "SPD", "value": "146 / 156 / 160+"},
+      {"stat": "HP", "value": "3000 or above"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Tingyun F2P Team",
@@ -4202,14 +4088,12 @@
       "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "ATK", "value": "2900+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "150%"},
-      {"stat": "CRIT Rate", "value": "90%"}
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "140% or above"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "SPD", "value": "134"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Topaz F2P Team",
@@ -4274,15 +4158,13 @@
       "priority": ["Effect Hit%", "Crit Rate", "Crit DMG", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "1200+"},
-      {"stat": "ATK", "value": "2900+"},
-      {"stat": "SPD", "value": "134-160"},
-      {"stat": "CRIT DMG", "value": "120%+"},
-      {"stat": "CRIT Rate", "value": "70%+"},
-      {"stat": "Effect Hit Rate", "value": "80%"}
+      {"stat": "SPD", "value": "135 / base SPD (with turn advancer)"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "CRIT Rate", "value": "90% or above (in combat)"},
+      {"stat": "CRIT DMG", "value": "120%+ (before combat)"},
+      {"stat": "Effect Hit Rate", "value": "80% or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8 (DPS Build)",
     "teams": [
       {
         "name": "Welt F2P Team",
@@ -4347,15 +4229,13 @@
       "priority": ["Break Effect", "SPD", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3300+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "2500+"},
-      {"stat": "SPD", "value": "145+"},
-      {"stat": "CRIT DMG", "value": "120%"},
-      {"stat": "CRIT Rate", "value": "70%"},
-      {"stat": "Break Effect", "value": "150%+"}
+      {"stat": "Break Effect", "value": "150-250%"},
+      {"stat": "SPD", "value": "145 / 160+"},
+      {"stat": "CRIT Rate", "value": "70% or above"},
+      {"stat": "CRIT DMG", "value": "120% or above"},
+      {"stat": "ATK", "value": "2100-2300+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Xueyi F2P Team",
@@ -4425,14 +4305,12 @@
       "priority": ["Crit DMG", "ATK%", "Crit Rate", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "2500+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "CRIT Rate", "value": "30% (stats page)"},
-      {"stat": "CRIT DMG", "value": "170%"}
+      {"stat": "CRIT Rate", "value": "20% (outside of combat)"},
+      {"stat": "CRIT DMG", "value": "180% or above"},
+      {"stat": "ATK", "value": "2500 or above"},
+      {"stat": "SPD", "value": "135+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Yanqing F2P Team",
@@ -4507,11 +4385,11 @@
       "priority": ["SPD", "HP%", "DEF%", "Effect RES"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3800+"},
-      {"stat": "DEF", "value": "1400+"},
-      {"stat": "SPD", "value": "1 more than the DPS she buffs"}
+      {"stat": "SPD", "value": "1 or 2 faster than the DPS"},
+      {"stat": "HP", "value": "3800 or above"},
+      {"stat": "DEF", "value": "1000 or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Yukong F2P Team",
@@ -4576,14 +4454,11 @@
       "priority": ["Crit Rate", "ATK%", "Crit DMG", "Effect RES%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3400+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "3200-3400+"},
-      {"stat": "CRIT Rate", "value": "90-100%+"},
-      {"stat": "CRIT DMG", "value": "100-120%+ (about 200% in combat)"},
-      {"stat": "SPD", "value": "94 (base SPD)"}
+      {"stat": "CRIT Rate", "value": "90-100%"},
+      {"stat": "CRIT DMG", "value": "120% or more"},
+      {"stat": "ATK", "value": "3000 or more"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Yunli F2P Team",
@@ -4648,13 +4523,10 @@
       "priority": ["Crit DMG", "SPD", "HP%", "Effect RED%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000-3800+"},
-      {"stat": "DEF", "value": "1000-1400+"},
-      {"stat": "CRIT DMG", "value": "180-220%+"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44-24.44%+"},
-      {"stat": "SPD", "value": "160+ or as fast as possible"}
+      {"stat": "CRIT DMG", "value": "200% or above"},
+      {"stat": "SPD", "value": "160"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Remembrance) Team",
@@ -4719,13 +4591,10 @@
       "priority": ["Crit DMG", "SPD", "HP%", "Effect RED%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000-3800+"},
-      {"stat": "DEF", "value": "1000-1400+"},
-      {"stat": "CRIT DMG", "value": "180-220%+"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44-24.44%+"},
-      {"stat": "SPD", "value": "160+ or as fast as possible"}
+      {"stat": "CRIT DMG", "value": "200% or above"},
+      {"stat": "SPD", "value": "160"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "F2P TB (Remembrance) Team",
@@ -4790,14 +4659,12 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "700+"},
-      {"stat": "ATK", "value": "1800+"},
-      {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "SPD", "value": "102/116 (base), 145-155 or 164+"},
-      {"stat": "CRIT DMG", "value": "130-180%+"}
+      {"stat": "SPD", "value": "134/135 or any SPD breakpoint above, 1 above Sunday"},
+      {"stat": "CRIT Rate", "value": "Try to get 100%"},
+      {"stat": "CRIT DMG", "value": "120%+"},
+      {"stat": "ATK", "value": "2600 or more"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Aglaea F2P Team",
@@ -4857,14 +4724,12 @@
       "priority": ["Crit Rate", "SPD", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "ATK", "value": "2800+"},
       {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "CRIT DMG", "value": "110%+"},
-      {"stat": "SPD", "value": "SPD breakpoint"}
+      {"stat": "CRIT DMG", "value": "100% or above outside of combat"},
+      {"stat": "SPD", "value": "134/135 or any SPD breakpoint above"},
+      {"stat": "ATK", "value": "2500 or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Anaxa F2P Team",
@@ -4929,14 +4794,11 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2700+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "ATK", "value": "2800+"},
-      {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "SPD", "value": "Base SPD"},
-      {"stat": "CRIT DMG", "value": "110%+"}
+      {"stat": "CRIT Rate", "value": "Try to get 100%"},
+      {"stat": "CRIT DMG", "value": "120% or above (without buffs)"},
+      {"stat": "ATK", "value": "2600+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Archer F2P Team",
@@ -4996,14 +4858,11 @@
       "priority": ["HP%", "Crit Rate", "Crit DMG", "HP"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "9000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "1500+"},
-      {"stat": "SPD", "value": "95 or less (base SPD)"},
-      {"stat": "CRIT DMG", "value": "180%+"},
-      {"stat": "CRIT Rate", "value": "99%"}
+      {"stat": "HP", "value": "7000+"},
+      {"stat": "CRIT Rate", "value": "Try to get 100% during combat"},
+      {"stat": "CRIT DMG", "value": "150%+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Castorice F2P Team",
@@ -5068,12 +4927,10 @@
       "priority": ["ATK%", "SPD", "Crit DMG", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "950+"},
-      {"stat": "ATK", "value": "4000+ (in combat)"},
-      {"stat": "SPD", "value": "160+ (in combat)"}
+      {"stat": "ATK", "value": "4000 (outside of combat)"},
+      {"stat": "SPD", "value": "140 (outside of combat)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Cerydra F2P Team",
@@ -5133,15 +4990,12 @@
       "priority": ["SPD", "Crit DMG", "Effect Hit%", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2200+ / 2600+ (ATK% rope)"},
-      {"stat": "Effect Hit Rate", "value": "38.8%+ (Acheron teams only)"},
-      {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "SPD", "value": "170+"},
-      {"stat": "CRIT DMG", "value": "100%+"}
+      {"stat": "Effect Hit Rate", "value": "38% or 67% (with Resolution Shines As Pearls of Sweat)"},
+      {"stat": "SPD", "value": "170 or above"},
+      {"stat": "CRIT Rate", "value": "40-45% outside of combat"},
+      {"stat": "CRIT DMG", "value": "150% or above outside of combat"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Cipher F2P Team",
@@ -5216,12 +5070,11 @@
       "priority": ["SPD", "HP%", "Crit DMG", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "5000+"},
-      {"stat": "SPD", "value": "180+"},
-      {"stat": "CRIT Rate", "value": "50%"},
-      {"stat": "CRIT DMG", "value": "100%+"}
+      {"stat": "SPD", "value": "180 / 200+"},
+      {"stat": "CRIT Rate", "value": "As close to 50%"},
+      {"stat": "HP", "value": "4000+"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Cyrene F2P Team",
@@ -5281,11 +5134,10 @@
       "priority": ["SPD", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "ATK", "value": "3400+"},
-      {"stat": "SPD", "value": "134+"}
+      {"stat": "ATK", "value": "3000 or above"},
+      {"stat": "SPD", "value": "134 SPD"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Permansor Terrae F2P Team",
@@ -5350,13 +5202,11 @@
       "priority": ["Crit Rate", "Crit DMG", "HP%", "HP"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "6500+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "CRIT Rate", "value": "100% in combat"},
-      {"stat": "CRIT DMG", "value": "250%+ in combat"},
-      {"stat": "SPD", "value": "110+ (137+ with SPD boots)"}
+      {"stat": "CRIT Rate", "value": "65% outside of combat"},
+      {"stat": "CRIT DMG", "value": "200%"},
+      {"stat": "HP", "value": "7000 or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Evernight F2P Team",
@@ -5421,11 +5271,10 @@
       "priority": ["SPD", "HP%", "Crit DMG", "HP"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "5000+"},
-      {"stat": "SPD", "value": "180 minimum, ideally 200+ in combat"},
-      {"stat": "CRIT DMG", "value": "80%+"}
+      {"stat": "HP", "value": "4500+ outside combat"},
+      {"stat": "CRIT DMG", "value": "Any amount above 50%"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Hyacine F2P Team",
@@ -5485,13 +5334,11 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "ATK"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "3400+"},
       {"stat": "Effect Hit Rate", "value": "120%"},
-      {"stat": "SPD", "value": "120+, ideally 134+ (126-129 with signature)"}
+      {"stat": "ATK", "value": "3600 (during combat)"},
+      {"stat": "SPD", "value": "129 (with Why Does the Ocean Sing) or 135+, 1 above Kafka"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Hysilens F2P Team",
@@ -5556,14 +5403,12 @@
       "priority": ["HP%", "Crit Rate", "SPD", "Crit DMG"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "8000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "1400+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT DMG", "value": "160%"},
-      {"stat": "CRIT Rate", "value": "60%"}
+      {"stat": "HP", "value": "8000 or above outside of combat"},
+      {"stat": "CRIT Rate", "value": "90-100% during combat"},
+      {"stat": "CRIT DMG", "value": "150% or above"},
+      {"stat": "SPD", "value": "134/135 or any SPD breakpoint above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Mydei F2P Team",
@@ -5628,13 +5473,10 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "1200+"},
-      {"stat": "ATK", "value": "3200+"},
-      {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "SPD", "value": "Base SPD or 137"}
+      {"stat": "CRIT Rate", "value": "Close to 100%"},
+      {"stat": "CRIT DMG", "value": "150% without buffs"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Phainon F2P Team",
@@ -5699,14 +5541,12 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "ATK", "value": "2400+ (SPD boots) / 2800+ (ATK boots)"},
-      {"stat": "CRIT Rate", "value": "60-80% (stats page)"},
-      {"stat": "SPD", "value": "Base SPD / 134+"},
-      {"stat": "CRIT DMG", "value": "140%+"}
+      {"stat": "CRIT Rate", "value": "80% outside of combat / 60% with Sunday"},
+      {"stat": "CRIT DMG", "value": "120% or above (without buffs)"},
+      {"stat": "ATK", "value": "2500+"},
+      {"stat": "SPD", "value": "135+ / 1 above Sunday or Bronya"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Saber F2P Team",
@@ -5772,11 +5612,11 @@
       "priority": ["SPD", "Break Effect", "HP% / DEF%", "Effect RES%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "SPD", "value": "140+"},
-      {"stat": "Break Effect", "value": "180%+"}
+      {"stat": "Break Effect", "value": "150% or above"},
+      {"stat": "SPD", "value": "145 or more"},
+      {"stat": "Effect Hit Rate", "value": "68% (with Resolution Shines As Pearls of Sweat)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "The Dahlia F2P Team",
@@ -5842,14 +5682,12 @@
       "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "ATK", "value": "3500+"},
-      {"stat": "SPD", "value": "Base SPD"},
-      {"stat": "CRIT DMG", "value": "120%"},
-      {"stat": "CRIT Rate", "value": "90%"}
+      {"stat": "CRIT Rate", "value": "80-90%+"},
+      {"stat": "CRIT DMG", "value": "120% or more"},
+      {"stat": "SPD", "value": "134 or any SPD breakpoint above"},
+      {"stat": "ATK", "value": "2600 or more"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "The Herta F2P Team",
@@ -5909,13 +5747,12 @@
       "priority": ["Crit Rate", "HP%", "Crit DMG", "HP"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "6500+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "SPD", "value": "95"},
-      {"stat": "CRIT DMG", "value": "200-250%+"},
-      {"stat": "CRIT Rate", "value": "80%+"}
+      {"stat": "CRIT Rate", "value": "80-90% during combat"},
+      {"stat": "CRIT DMG", "value": "150% or above"},
+      {"stat": "HP", "value": "5000 or above"},
+      {"stat": "SPD", "value": "Base SPD"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8 (Slow Tribbie Build)",
     "teams": [
       {
         "name": "Tribbie F2P Team",
@@ -6002,14 +5839,12 @@
       "priority": ["ATK%", "Crit Rate", "Crit DMG", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "ATK", "value": "3600 (in battle)"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "SPD", "value": "107 (base) or 134-151"},
-      {"stat": "CRIT Rate", "value": "95-100%"},
-      {"stat": "CRIT DMG", "value": "140-180%+"}
+      {"stat": "ATK", "value": "3600 or more"},
+      {"stat": "CRIT Rate", "value": "As close to 100%"},
+      {"stat": "CRIT DMG", "value": "150% or above (before combat)"},
+      {"stat": "SPD", "value": "Base SPD as main DPS, 134+ with Silver Wolf LV.999"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Sparxie Elation Team",
@@ -6090,12 +5925,10 @@
       "priority": ["SPD", "Crit Rate", "Crit DMG", "HP% / DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "SPD", "value": "180+ (signature) or 160+"},
-      {"stat": "CRIT Rate", "value": "72% (signature) or 82%"},
-      {"stat": "CRIT DMG", "value": "80%+"}
+      {"stat": "CRIT Rate", "value": "As close to 100%"},
+      {"stat": "CRIT DMG", "value": "90% or above (before combat)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Yao Guang Elation Team",
@@ -6181,10 +6014,11 @@
       "priority": ["DEF%", "SPD", "Effect RES", "DEF"]
     },
     "recommendedStats": [
-      {"stat": "DEF", "value": "2400+"},
-      {"stat": "SPD", "value": "160+"}
+      {"stat": "SPD", "value": "160 or higher"},
+      {"stat": "DEF", "value": "3500 or higher"},
+      {"stat": "Effect RES", "value": "50% (before combat)"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Pearl Elation Team",
@@ -6275,6 +6109,12 @@
     "subStats": {
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
+    "recommendedStats": [
+      {"stat": "CRIT DMG", "value": "200% or above"},
+      {"stat": "CRIT Rate", "value": "As close to 100%"},
+      {"stat": "SPD", "value": "Any breakpoint between 134-160"}
+    ],
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Evanescia Elation Team",
@@ -6361,14 +6201,11 @@
       "priority": ["SPD", "Crit Rate", "Crit DMG", "HP% / DEF%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3400+"},
-      {"stat": "ATK", "value": "1000+"},
-      {"stat": "DEF", "value": "1200+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "CRIT Rate", "value": "95-100%"},
-      {"stat": "CRIT DMG", "value": "100-120%+"}
+      {"stat": "SPD", "value": "160-200+ during combat (200+ with Welcome to the Cosmic City)"},
+      {"stat": "CRIT Rate", "value": "80-90%"},
+      {"stat": "CRIT DMG", "value": "As close to 100%"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Silver Wolf LV.999 Elation Team",
@@ -6461,14 +6298,11 @@
       "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "ATK", "value": "1400+"},
-      {"stat": "DEF", "value": "1200+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "CRIT Rate", "value": "90-100%"},
-      {"stat": "CRIT DMG", "value": "120-160%+"}
+      {"stat": "CRIT DMG", "value": "100% or higher (before combat)"},
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "SPD", "value": "160 or higher"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Waveflair Elation Team",
@@ -6570,14 +6404,9 @@
       "priority": ["SPD", "ATK%", "Crit DMG", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2200+"},
-      {"stat": "CRIT Rate", "value": "As high as possible"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "CRIT DMG", "value": "As high as possible without sacrificing other stats"}
+      {"stat": "SPD", "value": "160 or more"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Elation Trailblazer with Sparxie",
@@ -6663,14 +6492,11 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2700+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2000+"},
-      {"stat": "CRIT Rate", "value": "90-100%"},
-      {"stat": "SPD", "value": "135+"},
-      {"stat": "CRIT DMG", "value": "100%+"}
+      {"stat": "ATK", "value": "3000 or more"},
+      {"stat": "CRIT Rate", "value": "As close to 100%"},
+      {"stat": "CRIT DMG", "value": "150% or above"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Ashveil Follow-Up Team",
@@ -6763,14 +6589,10 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "HP%"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "6500+"},
-      {"stat": "DEF", "value": "900+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "Effect Hit Rate", "value": "28% / 67% (depends on Light Cone)"},
-      {"stat": "CRIT Rate", "value": "90-100%"},
-      {"stat": "CRIT DMG", "value": "160-220%+"}
+      {"stat": "CRIT DMG", "value": "At least 120%"},
+      {"stat": "CRIT Rate", "value": "As close to 100% in combat"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Mortenax Blade with Acheron",
@@ -6878,14 +6700,10 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2500+"},
-      {"stat": "ATK", "value": "3600+"},
-      {"stat": "DEF", "value": "200+"},
-      {"stat": "SPD", "value": "111+"},
-      {"stat": "CRIT Rate", "value": "90-100%"},
-      {"stat": "CRIT DMG", "value": "120-160%+"}
+      {"stat": "CRIT DMG", "value": "At least 120%"},
+      {"stat": "CRIT Rate", "value": "As close to 100% in combat"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Himeko • Nova Hypercarry",
@@ -6993,14 +6811,11 @@
       "priority": ["HP%", "SPD", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "5000+"},
-      {"stat": "DEF", "value": "1000+"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "CRIT Rate", "value": "90%+"},
-      {"stat": "CRIT DMG", "value": "100%+"},
-      {"stat": "Energy Regeneration Rate", "value": "100%+"}
+      {"stat": "HP", "value": "6000 or above"},
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "SPD", "value": "160 or higher"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Summeretto ATK Team",
@@ -7103,12 +6918,10 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "ATK", "value": "2400+"},
-      {"stat": "SPD", "value": "134+"},
-      {"stat": "CRIT Rate", "value": "80-100%"},
-      {"stat": "CRIT DMG", "value": "120-160%+"}
+      {"stat": "SPD", "value": "At least 140 (160 in combat with Ladylike Poise)"},
+      {"stat": "CRIT DMG", "value": "140%"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Rin Tohsaka with Archer",
@@ -7210,6 +7023,11 @@
     "subStats": {
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
+    "recommendedStats": [
+      {"stat": "CRIT Rate", "value": "As close to 100% in combat"},
+      {"stat": "SPD", "value": "Base SPD"}
+    ],
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Gilgamesh with Saber",
@@ -7290,13 +7108,11 @@
       "priority": ["SPD", "DEF%", "Effect Hit Rate", "Effect RES"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "3000+"},
-      {"stat": "DEF", "value": "1800-2200+ (EHR build) / 2800-3400+ (no freeze build)"},
-      {"stat": "SPD", "value": "134 (recommended) / 143 / 160"},
-      {"stat": "Energy Regeneration Rate", "value": "19.44%+"},
-      {"stat": "Effect Hit Rate", "value": "64-92% (0% for the no-freeze build)"}
+      {"stat": "Effect Hit Rate", "value": "0% for DEF build, 67% for Freeze build"},
+      {"stat": "DEF", "value": "2200-2800"},
+      {"stat": "SPD", "value": "134+"}
     ],
-    "recommendedStatsSource": "Prydwen",
+    "recommendedStatsSource": "Game8",
     "teams": []
   },
   "TrailblazerElation#M": {
@@ -7377,14 +7193,9 @@
       "priority": ["SPD", "ATK%", "Crit DMG", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "HP", "value": "2800+"},
-      {"stat": "DEF", "value": "800+"},
-      {"stat": "ATK", "value": "2200+"},
-      {"stat": "CRIT Rate", "value": "As high as possible"},
-      {"stat": "SPD", "value": "160+"},
-      {"stat": "CRIT DMG", "value": "As high as possible without sacrificing other stats"}
+      {"stat": "SPD", "value": "160 or more"}
     ],
-    "recommendedStatsSource": "Icy Veins",
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Elation Trailblazer with Sparxie",
@@ -7469,6 +7280,12 @@
     "subStats": {
       "priority": ["SPD", "Crit Rate", "Crit DMG", "HP%"]
     },
+    "recommendedStats": [
+      {"stat": "SPD", "value": "160 SPD or higher"},
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "CRIT DMG", "value": "140%+ (before combat)"}
+    ],
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Aha Elation Team",

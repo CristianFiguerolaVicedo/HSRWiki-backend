@@ -44,7 +44,7 @@ All game data is generated ahead of time by a small Python pipeline from public 
 
 - **Complete game data, up to version 4.7:** 99 characters (including enhanced kits, Memosprite and Elation skills), 172 light cones, 34 relic sets and 30 planar ornament sets, and 865 items with descriptions and what uses them.
 - **Character lore:** the in-game Character Archive (details, stories and voice actors) for every character.
-- **Build guides:** hand-written recommended light cones, relic sets, main and sub stats, endgame stat targets (HP, SPD, CRIT... copied from Icy Veins or Prydwen, with the source named) and team compositions.
+- **Build guides:** hand-written recommended light cones, relic sets, main and sub stats, endgame stat targets (only the stats Game8 recommends for each character) and team compositions.
 - **Player showcase:** `GET /api/profile/{uid}` reads a public showcase from Enka.Network, computes the exact relic stats and checks each character against the recommended build. Each response is cached for the time Enka.Network asks (at least 60 seconds).
 - **Planner and calculator data:** ascension, trace and EXP costs, base stats per ascension phase, always-on bonuses from traces, light cones and sets, and relic main stat values.
 - **Endgame modes:** the current and upcoming phases of Memory of Chaos, Pure Fiction, Apocalyptic Shadow and Anomaly Arbitration, with dates, phase effects, buffs to choose from and the enemies of every stage (name, level, weaknesses), plus recommended teams written from public guides.
