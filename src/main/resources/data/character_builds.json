@@ -5271,6 +5271,7 @@
       "priority": ["SPD", "HP%", "Crit DMG", "HP"]
     },
     "recommendedStats": [
+      {"stat": "SPD", "value": "200+ during combat"},
       {"stat": "HP", "value": "4500+ outside combat"},
       {"stat": "CRIT DMG", "value": "Any amount above 50%"}
     ],
@@ -5473,8 +5474,10 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "CRIT Rate", "value": "Close to 100%"},
-      {"stat": "CRIT DMG", "value": "150% without buffs"}
+      {"stat": "ATK", "value": "2500+"},
+      {"stat": "SPD", "value": "Base SPD / 1 above Sunday or Bronya"},
+      {"stat": "CRIT Rate", "value": "Try to get 100%"},
+      {"stat": "CRIT DMG", "value": "150% or above (without buffs)"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -5925,6 +5928,7 @@
       "priority": ["SPD", "Crit Rate", "Crit DMG", "HP% / DEF%"]
     },
     "recommendedStats": [
+      {"stat": "SPD", "value": "160 or more"},
       {"stat": "CRIT Rate", "value": "As close to 100%"},
       {"stat": "CRIT DMG", "value": "90% or above (before combat)"}
     ],
