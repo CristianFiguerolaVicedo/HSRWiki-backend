@@ -1928,7 +1928,10 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "SPD", "value": "At least 134"}
+      {"stat": "ATK", "value": "2200-2500+"},
+      {"stat": "CRIT Rate", "value": "60% or above"},
+      {"stat": "CRIT DMG", "value": "100% or above (outside of combat)"},
+      {"stat": "SPD", "value": "134 / 143 / 160+"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -2278,7 +2281,8 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "Effect RES"]
     },
     "recommendedStats": [
-      {"stat": "Effect Hit Rate", "value": "At least 140% (180% with Those Many Springs)"}
+      {"stat": "Effect Hit Rate", "value": "140% (180% with Those Many Springs)"},
+      {"stat": "SPD", "value": "Any SPD breakpoint, as long as it's higher than the DPS"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -2628,7 +2632,9 @@
       "priority": ["Effect Hit%", "SPD", "ATK%", "Break Effect"]
     },
     "recommendedStats": [
-      {"stat": "Effect Hit Rate", "value": "67%"}
+      {"stat": "Effect Hit Rate", "value": "67%"},
+      {"stat": "ATK", "value": "2600 or above"},
+      {"stat": "SPD", "value": "135+ (higher than Kafka's)"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -6419,7 +6425,9 @@
       "priority": ["SPD", "ATK%", "Crit DMG", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "SPD", "value": "160 or more"}
+      {"stat": "ATK", "value": "2000+"},
+      {"stat": "CRIT Rate", "value": "80%+ (in combat)"},
+      {"stat": "SPD", "value": "160+"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -7216,7 +7224,9 @@
       "priority": ["SPD", "ATK%", "Crit DMG", "Crit Rate"]
     },
     "recommendedStats": [
-      {"stat": "SPD", "value": "160 or more"}
+      {"stat": "ATK", "value": "2000+"},
+      {"stat": "CRIT Rate", "value": "80%+ (in combat)"},
+      {"stat": "SPD", "value": "160+"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
