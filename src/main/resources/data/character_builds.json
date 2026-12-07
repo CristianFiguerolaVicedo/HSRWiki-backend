@@ -1858,6 +1858,12 @@
     "subStats": {
       "priority": ["SPD", "HP%", "DEF%", "Effect RES%"]
     },
+    "recommendedStats": [
+      {"stat": "SPD", "value": "147-160+"},
+      {"stat": "HP", "value": "3800 or above"},
+      {"stat": "DEF", "value": "1000 or above"}
+    ],
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Hanya F2P Team",
@@ -3082,6 +3088,11 @@
     "subStats": {
       "priority": ["HP%", "SPD", "Effect RES%", "HP"]
     },
+    "recommendedStats": [
+      {"stat": "HP", "value": "5000 or above"},
+      {"stat": "SPD", "value": "Any SPD breakpoint above 135"}
+    ],
+    "recommendedStatsSource": "Game8",
     "teams": [
       {
         "name": "Natasha General Team",
