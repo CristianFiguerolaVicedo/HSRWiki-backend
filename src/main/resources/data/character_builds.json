@@ -6593,8 +6593,10 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "HP%"]
     },
     "recommendedStats": [
-      {"stat": "CRIT DMG", "value": "At least 120%"},
-      {"stat": "CRIT Rate", "value": "As close to 100% in combat"}
+      {"stat": "HP", "value": "6000 or above"},
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "CRIT DMG", "value": "120% or above (before combat)"},
+      {"stat": "SPD", "value": "Any breakpoint between 134-160"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -6704,8 +6706,10 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "CRIT DMG", "value": "At least 120%"},
-      {"stat": "CRIT Rate", "value": "As close to 100% in combat"}
+      {"stat": "ATK", "value": "3000 or above"},
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "CRIT DMG", "value": "120% or above (before combat)"},
+      {"stat": "SPD", "value": "Base SPD / 135 (with turn advancer)"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -6922,8 +6926,10 @@
       "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
     },
     "recommendedStats": [
-      {"stat": "SPD", "value": "At least 140 (160 in combat with Ladylike Poise)"},
-      {"stat": "CRIT DMG", "value": "140%"}
+      {"stat": "SPD", "value": "140+ as Sub-DPS (before combat)"},
+      {"stat": "SPD", "value": "120+ as Main DPS (before combat)"},
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "CRIT DMG", "value": "140% or above (before combat)"}
     ],
     "recommendedStatsSource": "Game8",
     "teams": [
@@ -7028,7 +7034,9 @@
       "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
-      {"stat": "CRIT Rate", "value": "As close to 100% in combat"},
+      {"stat": "ATK", "value": "2600 to 3000+"},
+      {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
+      {"stat": "CRIT DMG", "value": "120% or above (before combat)"},
       {"stat": "SPD", "value": "Base SPD"}
     ],
     "recommendedStatsSource": "Game8",
