@@ -30,148 +30,6 @@
       ],
       "teams": []
     },
-    "story:2027": {
-      "source": {
-        "name": "Game8",
-        "url": "https://game8.co/games/Honkai-Star-Rail/archives/438899"
-      },
-      "picks": [
-        {
-          "for": "First half",
-          "characters": [
-            "Seele",
-            "The Herta",
-            "Aglaea",
-            "Anaxa",
-            "Archer",
-            "Cerydra",
-            "Dan Heng • Permansor Terrae",
-            "Rin Tohsaka"
-          ],
-          "note": "Lightning and Ice are what this half is weak to."
-        },
-        {
-          "for": "Second half",
-          "characters": [
-            "Fu Xuan",
-            "Silver Wolf",
-            "Acheron",
-            "Jiaoqiu",
-            "Cipher",
-            "Ashveil",
-            "Evanescia",
-            "Mortenax Blade"
-          ],
-          "note": "Imaginary and Fire hit the most enemies, and Elation characters help against King Pom-Pom."
-        },
-        {
-          "for": "Starward Mode",
-          "characters": [
-            "Firefly",
-            "Lingsha",
-            "Fugue",
-            "The Herta",
-            "Anaxa",
-            "Phainon",
-            "Cerydra",
-            "The Dahlia"
-          ],
-          "note": "Defeat Argenti's summons first: they shield him and boost his damage. Ice and Physical area damage works best."
-        }
-      ],
-      "teams": [
-        {
-          "name": "Castorice",
-          "members": [
-            "Castorice",
-            "Evernight",
-            "Robin • Summeretto",
-            "Hyacine"
-          ]
-        },
-        {
-          "name": "Aventurine • Waveflair",
-          "members": [
-            "Aventurine • Waveflair",
-            "Ashveil",
-            "Mortenax Blade",
-            "Hyacine"
-          ]
-        },
-        {
-          "name": "Ashveil",
-          "members": [
-            "Ashveil",
-            "Mortenax Blade",
-            "Robin • Summeretto",
-            "Huohuo"
-          ]
-        },
-        {
-          "name": "Silver Wolf LV.999",
-          "members": [
-            "Silver Wolf LV.999",
-            "Sparxie",
-            "Yao Guang",
-            "Pearl"
-          ]
-        },
-        {
-          "name": "Sparxie",
-          "members": [
-            "Sparxie",
-            "Sparkle",
-            "Yao Guang",
-            "Pearl"
-          ]
-        },
-        {
-          "name": "Mydei",
-          "members": [
-            "Mydei",
-            "Cyrene",
-            "Cerydra",
-            "Luocha"
-          ]
-        },
-        {
-          "name": "Himeko • Nova",
-          "members": [
-            "Himeko • Nova",
-            "Robin • Summeretto",
-            "Welt",
-            "Dan Heng • Permansor Terrae"
-          ]
-        },
-        {
-          "name": "Hysilens (DoT)",
-          "members": [
-            "Hysilens",
-            "Kafka",
-            "Black Swan",
-            "Dan Heng • Permansor Terrae"
-          ]
-        },
-        {
-          "name": "Evanescia",
-          "members": [
-            "Evanescia",
-            "Trailblazer (Elation)",
-            "Yao Guang",
-            "Pearl"
-          ]
-        },
-        {
-          "name": "Silver Wolf LV.999 (free-to-play)",
-          "members": [
-            "Silver Wolf LV.999",
-            "Trailblazer (Elation)",
-            "Asta",
-            "Huohuo"
-          ]
-        }
-      ]
-    },
     "boss:3022": {
       "source": {
         "name": "Mythossian",
@@ -387,6 +245,86 @@
             "Mortenax Blade",
             "Robin • Summeretto",
             "Hyacine"
+          ]
+        }
+      ]
+    },
+    "story:2028": {
+      "source": {
+        "name": "GachaFans",
+        "url": "https://gachafans.com/hsr/guides/pure-fiction-guide"
+      },
+      "picks": [
+        {
+          "for": "First half",
+          "characters": [
+            "Evanescia",
+            "Yao Guang",
+            "Aeon ★ Aha",
+            "Pearl"
+          ],
+          "note": "Gepard's side is weak to Physical and Lightning. Elation teams do well here: take out the Furbo Journalists first for extra Punchlines, and break Gepard's shield with area hits before using Ultimates."
+        },
+        {
+          "for": "Second half",
+          "characters": [
+            "Himeko • Nova",
+            "Robin • Summeretto",
+            "Welt",
+            "Dan Heng • Permansor Terrae"
+          ],
+          "note": "Cocolia's side is weak to Fire and Quantum. Clear the small enemies quickly, since some of them delay your turns."
+        },
+        {
+          "for": "Starward Mode",
+          "characters": [
+            "Silver Wolf LV.999",
+            "Aeon ★ Aha",
+            "Yao Guang",
+            "Pearl"
+          ],
+          "note": "Physical and Imaginary hit the most enemies against the Illwish Archlotus. Defeat the lotuses to stop the HP drain, and save Ultimates for Surging Grit, when enemies take extra damage."
+        }
+      ],
+      "teams": [
+        {
+          "name": "Evanescia",
+          "for": "First half",
+          "members": [
+            "Evanescia",
+            "Yao Guang",
+            "Aeon ★ Aha",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Himeko • Nova",
+          "for": "Second half",
+          "members": [
+            "Himeko • Nova",
+            "Robin • Summeretto",
+            "Welt",
+            "Dan Heng • Permansor Terrae"
+          ]
+        },
+        {
+          "name": "Silver Wolf LV.999",
+          "for": "Starward Mode",
+          "members": [
+            "Silver Wolf LV.999",
+            "Aeon ★ Aha",
+            "Yao Guang",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Silver Wolf LV.999 (free-to-play)",
+          "for": "Starward Mode",
+          "members": [
+            "Silver Wolf LV.999",
+            "Trailblazer (Elation)",
+            "Asta",
+            "Huohuo"
           ]
         }
       ]

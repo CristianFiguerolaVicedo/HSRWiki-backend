@@ -1,6 +1,345 @@
 {
  "entries": [
   {
+   "date": "2026-12-09",
+   "version": "4.7.0",
+   "sections": [
+    {
+     "type": "builds",
+     "items": [
+      {
+       "text": "Substat priority: DEF% > SPD > Effect RES > Effect Hit % → Effect RES > SPD > DEF% > HP%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerPreservation#F"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > HP% > Crit DMG > HP → Crit Rate > Crit DMG > HP% > HP",
+       "ref": {
+        "kind": "character",
+        "name": "Tribbie"
+       }
+      },
+      {
+       "text": "Team: Tribbie Dual-DPS Team → Tribbie Follow-Up Team (Ashveil, Sunday, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Tribbie"
+       }
+      },
+      {
+       "text": "Light cones: In the Name of the World / Along the Passing Shore / Boundless Choreo → Along the Passing Shore / Incessant Rain / Good Night and Sleep Well / In the Name of the World",
+       "ref": {
+        "kind": "character",
+        "name": "Welt"
+       }
+      },
+      {
+       "text": "Planar set: Pan-Cosmic Commercial Enterprise → Izumo Gensei and Takama Divine Realm",
+       "ref": {
+        "kind": "character",
+        "name": "Welt"
+       }
+      },
+      {
+       "text": "Substat priority: Effect Hit% > Crit Rate > Crit DMG > SPD → SPD > Effect Hit% > Crit Rate > Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Welt"
+       }
+      },
+      {
+       "text": "Light cones: Whereabouts Should Dreams Rest / On the Fall of an Aeon / Indelible Promise → On the Fall of an Aeon / The Moles Welcome You / Under the Blue Sky / Indelible Promise",
+       "ref": {
+        "kind": "character",
+        "name": "Xueyi"
+       }
+      },
+      {
+       "text": "Body main stat: Crit Rate / Effect Hit% → Crit Rate / Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Xueyi"
+       }
+      },
+      {
+       "text": "Sphere main stat: Quantum DMG Boost → ATK% / Quantum DMG Boost",
+       "ref": {
+        "kind": "character",
+        "name": "Xueyi"
+       }
+      },
+      {
+       "text": "Substat priority: Break Effect > SPD > Crit Rate > Crit DMG → SPD > Break Effect > Crit Rate > Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Xueyi"
+       }
+      },
+      {
+       "text": "Light cones: In the Night / Sleep Like the Dead / I Venture Forth to Hunt → In the Night / Swordplay / Only Silence Remains / Cruising in the Stellar Sea",
+       "ref": {
+        "kind": "character",
+        "name": "Yanqing"
+       }
+      },
+      {
+       "text": "Substat priority: Crit DMG > ATK% > Crit Rate > SPD → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Yanqing"
+       }
+      },
+      {
+       "text": "Light cones: Memories of the Past / Dance! Dance! Dance! / Carve the Moon, Weave the Clouds → Memories of the Past / But the Battle Isn't Over / Meshing Cogs",
+       "ref": {
+        "kind": "character",
+        "name": "Yukong"
+       }
+      },
+      {
+       "text": "Relic set: Wastelander of Banditry Desert / Musketeer of Wild Wheat → Messenger Traversing Hackerspace",
+       "ref": {
+        "kind": "character",
+        "name": "Yukong"
+       }
+      },
+      {
+       "text": "Body main stat: HP% / DEF% → Crit Rate / Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Yukong"
+       }
+      },
+      {
+       "text": "Sphere main stat: HP% / DEF% → Imaginary DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Yukong"
+       }
+      },
+      {
+       "text": "Light cones: Dance at Sunset / The Unreachable Side / On the Fall of an Aeon → Dance at Sunset / The Unreachable Side / Brighter Than the Sun / On the Fall of an Aeon",
+       "ref": {
+        "kind": "character",
+        "name": "Yunli"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > ATK% > Crit DMG > Effect RES% → Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Yunli"
+       }
+      },
+      {
+       "text": "Team: Yunli Dual DPS Team → Yunli Sparkle Team (Sparkle, Tingyun, Huohuo)",
+       "ref": {
+        "kind": "character",
+        "name": "Yunli"
+       }
+      },
+      {
+       "text": "Light cones: Along the Passing Shore / Boundless Choreo / Good Night and Sleep Well → Along the Passing Shore / Incessant Rain / Good Night and Sleep Well / Boundless Choreo",
+       "ref": {
+        "kind": "character",
+        "name": "Acheron"
+       }
+      },
+      {
+       "text": "Feet main stat: SPD / ATK% → ATK% / SPD",
+       "ref": {
+        "kind": "character",
+        "name": "Acheron"
+       }
+      },
+      {
+       "text": "Sphere main stat: Lightning DMG Boost / ATK% → ATK% / Lightning DMG Boost",
+       "ref": {
+        "kind": "character",
+        "name": "Acheron"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > SPD > ATK% → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Acheron"
+       }
+      },
+      {
+       "text": "Team: Acheron Hypercarry Team → Acheron Jiaoqiu Team (Jiaoqiu, Sunday, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Acheron"
+       }
+      },
+      {
+       "text": "Team: Acheron E2 Team → Acheron Double Nihility Team (Cipher, Silver Wolf, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Acheron"
+       }
+      },
+      {
+       "text": "Light cones: Time Woven Into Gold / Sweat Now, Cry Less / Geniuses' Greetings → Time Woven Into Gold / Sweat Now, Cry Less / Reminiscence / Geniuses' Greetings",
+       "ref": {
+        "kind": "character",
+        "name": "Aglaea"
+       }
+      },
+      {
+       "text": "Feet main stat: SPD / ATK% → ATK% / SPD",
+       "ref": {
+        "kind": "character",
+        "name": "Aglaea"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > SPD > ATK% → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Aglaea"
+       }
+      },
+      {
+       "text": "Team: Aglaea Hypercarry Team now (Robin, Sunday, Huohuo)",
+       "ref": {
+        "kind": "character",
+        "name": "Aglaea"
+       }
+      },
+      {
+       "text": "Relic set: Genius of Brilliant Stars → Eagle of Twilight Line",
+       "ref": {
+        "kind": "character",
+        "name": "Anaxa"
+       }
+      },
+      {
+       "text": "Planar set: Rutilant Arena → Izumo Gensei and Takama Divine Realm",
+       "ref": {
+        "kind": "character",
+        "name": "Anaxa"
+       }
+      },
+      {
+       "text": "Sphere main stat: Wind DMG Boost → ATK% / Wind DMG Boost",
+       "ref": {
+        "kind": "character",
+        "name": "Anaxa"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > SPD > Crit DMG > ATK% → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Anaxa"
+       }
+      },
+      {
+       "text": "Team: Anaxa Hypercarry Team now (Cerydra, Sunday, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Anaxa"
+       }
+      },
+      {
+       "text": "Team: Anaxa and The Herta Team now (The Herta, Tribbie, Aventurine)",
+       "ref": {
+        "kind": "character",
+        "name": "Anaxa"
+       }
+      },
+      {
+       "text": "Light cones: The Hell Where Ideals Burn / Baptism of Pure Thought / Worrisome, Blissful → The Hell Where Ideals Burn / Baptism of Pure Thought / Cruising in the Stellar Sea / See You at the End",
+       "ref": {
+        "kind": "character",
+        "name": "Archer"
+       }
+      },
+      {
+       "text": "Planar set: Tengoku@Livestream → Rutilant Arena",
+       "ref": {
+        "kind": "character",
+        "name": "Archer"
+       }
+      },
+      {
+       "text": "Team: Archer Generalist Team → Archer Sparkle Team (Sparkle, Yao Guang, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Archer"
+       }
+      },
+      {
+       "text": "Substat priority: Crit DMG > Crit Rate > ATK% > SPD → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Argenti"
+       }
+      },
+      {
+       "text": "Light cones: Something Irreplaceable / The Unreachable Side / On the Fall of an Aeon → On the Fall of an Aeon / The Unreachable Side / A Secret Vow",
+       "ref": {
+        "kind": "character",
+        "name": "Arlan"
+       }
+      },
+      {
+       "text": "Planar set: Firmament Frontline: Glamoth → Rutilant Arena",
+       "ref": {
+        "kind": "character",
+        "name": "Arlan"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > SPD > ATK% → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Arlan"
+       }
+      },
+      {
+       "text": "Planar sets: Duran, Dynasty of Running Wolves / Izumo Gensei and Takama Divine Realm → City of Converging Stars / Duran, Dynasty of Running Wolves",
+       "ref": {
+        "kind": "character",
+        "name": "Ashveil"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > SPD > ATK% → Crit Rate > Crit DMG > ATK% > SPD",
+       "ref": {
+        "kind": "character",
+        "name": "Ashveil"
+       }
+      },
+      {
+       "text": "Team: Ashveil Follow-Up Team → Ashveil Hypercarry Team (Sunday, Tribbie, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Ashveil"
+       }
+      },
+      {
+       "text": "Team: Ashveil with Gilgamesh → Ashveil Remembrance Team (Trailblazer (Remembrance), Tribbie, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Ashveil"
+       }
+      },
+      {
+       "text": "Weekly review: 15 builds checked against Game8 and Prydwen (Trailblazer (Preservation), Trailblazer (Remembrance), Tribbie, Welt, Xueyi, Yanqing, Yukong, Yunli, Acheron, Aglaea, Anaxa, Archer, Argenti, Arlan, Ashveil); where they disagreed, Prydwen's pick was used"
+      },
+      {
+       "text": "Endgame: recommended teams for Pure Fiction – Fiction Made Truth"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "version": "4.7.0",
    "sections": [

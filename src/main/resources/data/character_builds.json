@@ -318,7 +318,7 @@
       "rope": "DEF% / Energy Regen"
     },
     "subStats": {
-      "priority": ["DEF%", "SPD", "Effect RES", "Effect Hit %"]
+      "priority": ["Effect RES", "SPD", "DEF%", "HP%"]
     },
     "recommendedStats": [
       {"stat": "DEF", "value": "2500-3500"},
@@ -378,7 +378,7 @@
       "rope": "DEF% / Energy Regen"
     },
     "subStats": {
-      "priority": ["DEF%", "SPD", "Effect RES", "Effect Hit %"]
+      "priority": ["Effect RES", "SPD", "DEF%", "HP%"]
     },
     "recommendedStats": [
       {"stat": "DEF", "value": "2500-3500"},
@@ -405,9 +405,9 @@
         "priority": 1
       },
       {
-        "name": "Boundless Choreo",
-        "rarity": 4,
-        "description": "Increase the wearer's CRIT Rate by 8%/10%/12%/14%/16%. The wearer deals 24%/30%/36%/42%/48% more CRIT DMG to enemies that are currently DEF reduced or Slowed.",
+        "name": "Incessant Rain",
+        "rarity": 5,
+        "description": "Increases the wearer’s Effect Hit Rate by 24%/28%/32%/36%/40%. When the wearer deals DMG to an enemy that currently has 3 or more debuffs, increases the wearer’s CRIT Rate by 12%/14%/16%/18%/20%. After the wearer uses their Basic ATK, Skill, or Ultimate, there is a 100% base chance to implant Aether Code on a random hit target that does not yet have it. Targets with Aether Code receive 12%/14%/16%/18%/20% increased DMG for 1 turn.",
         "priority": 2
       },
       {
@@ -415,6 +415,12 @@
         "rarity": 4,
         "description": "For every debuff the target enemy has, the DMG dealt by the wearer increases by 12%/15%/18%/21%/24%, stacking up to 3 time(s). This effect also applies to DoT.",
         "priority": 3
+      },
+      {
+        "name": "Boundless Choreo",
+        "rarity": 4,
+        "description": "Increase the wearer's CRIT Rate by 8%/10%/12%/14%/16%. The wearer deals 24%/30%/36%/42%/48% more CRIT DMG to enemies that are currently DEF reduced or Slowed.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -433,12 +439,12 @@
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "SPD / ATK%",
-      "sphere": "Lightning DMG Boost / ATK%",
+      "feet": "ATK% / SPD",
+      "sphere": "ATK% / Lightning DMG Boost",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "As close to 100% (in combat)"},
@@ -454,14 +460,14 @@
         "teamMembers": ["Acheron", "Asta", "Trailblazer (Preservation)", "Lynx"]
       },
       {
-        "name": "Acheron Hypercarry Team",
-        "description": "Acheron's best team at Eidolon 0 and 1 consists of two other Nihility units to max out the DMG buff from her Bonus Ability.\n\nJiaoqiu and Cipher can debuff the enemies on their turn to add stacks for Acheron's Slashed Dream. Cipher can equip Lies Dance on the Breeze or Resolution Shines As Pearls of Sweat to have more chances of applying debuffs on an enemy.\n\nAventurine can provide shields to the party and implant a debuff on the enemy with his Ultimate. Unless Jiaoqiu is in the team, Preservation units paired with Acheron should ideally equip Trend of the Universal Market to apply a fire DoT on enemies when attacked.",
-        "teamMembers": ["Acheron", "Jiaoqiu", "Cipher", "Aventurine"]
+        "name": "Acheron Jiaoqiu Team",
+        "description": "Jiaoqiu stacks debuffs that charge Acheron's Ultimate and raise the damage she deals, Sunday boosts her output, and Dan Heng • Permansor Terrae shields the team.",
+        "teamMembers": ["Acheron", "Jiaoqiu", "Sunday", "Dan Heng • Permansor Terrae"]
       },
       {
-        "name": "Acheron E2 Team",
-        "description": "If you unlocked Acheron's 2nd Eidolon, you can replace your second Nihility unit with a Harmony unit and still activate the full DMG buff from Acheron's Bonus Ability.",
-        "teamMembers": ["Acheron", "Jiaoqiu", "Sunday", "Aventurine"]
+        "name": "Acheron Double Nihility Team",
+        "description": "Cipher and Silver Wolf both apply debuffs, which feeds Acheron's stacks quickly and unlocks her Nihility bonus. Dan Heng • Permansor Terrae covers defense.",
+        "teamMembers": ["Acheron", "Cipher", "Silver Wolf", "Dan Heng • Permansor Terrae"]
       }
     ]
   },
@@ -508,7 +514,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit DMG", "Crit Rate", "ATK%", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "60% or above"},
@@ -539,9 +545,9 @@
     "charName": "Arlan",
     "lightCones": [
       {
-        "name": "Something Irreplaceable",
+        "name": "On the Fall of an Aeon",
         "rarity": 5,
-        "description": "Increases the wearer's ATK by 24%/28%/32%/36%/40%. When the wearer defeats an enemy or is hit, immediately restores HP equal to 8%/9%/10%/11%/12% of the wearer's ATK. At the same time, the wearer's DMG increases by 24%/28%/32%/36%/40% until the end of their next turn. This effect cannot stack and can only trigger 1 time per turn",
+        "description": "Whenever the wearer attacks, increase their ATK by 8%/10%/12%/14%/16% in this battle, up to 4 time(s). When the wearer inflicts Weakness Break on enemies, the wearer's DMG increases by 12%/15%/18%/21%/24% for 2 turns",
         "priority": 1
       },
       {
@@ -551,9 +557,9 @@
         "priority": 2
       },
       {
-        "name": "On the Fall of an Aeon",
-        "rarity": 5,
-        "description": "Whenever the wearer attacks, increase their ATK by 8%/10%/12%/14%/16% in this battle, up to 4 time(s). When the wearer inflicts Weakness Break on enemies, the wearer's DMG increases by 12%/15%/18%/21%/24% for 2 turns",
+        "name": "A Secret Vow",
+        "rarity": 4,
+        "description": "Increases DMG dealt by the wearer by 20%/25%/30%/35%/40%. The wearer also deals an extra 20%/25%/30%/35%/40% of DMG to enemies whose current HP percentage is equal to or higher than the wearer's current HP percentage.",
         "priority": 3
       }
     ],
@@ -566,8 +572,8 @@
     ],
     "planarSets": [
       {
-        "name": "Firmament Frontline: Glamoth",
-        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
+        "name": "Rutilant Arena",
+        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, the wearer's Basic ATK and Skill DMG increase by 20%.",
         "priority": 1
       }
     ],
@@ -578,7 +584,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "60% or above"},
@@ -4133,22 +4139,28 @@
     "charName": "Welt",
     "lightCones": [
       {
-        "name": "In the Name of the World",
-        "rarity": 5,
-        "description": "Increases the wearer's DMG to debuffed enemies by 24%/28%/32%/36%/40%. When the wearer uses their Skill, the Effect Hit Rate for this attack increases by 18%/21%/24%/27%/30%, and ATK increases by 24%/28%/32%/36%/40%.",
-        "priority": 1
-      },
-      {
         "name": "Along the Passing Shore",
         "rarity": 5,
         "description": "Increases the wearer's CRIT DMG by 36%/42%/48%/54%/60%. When the wearer hits an enemy target, inflicts Mirage Fizzle on the enemy, lasting for 1 turn. Each time the wearer attacks, this effect can only trigger 1 time on each target. The wearer deals 24%/28%/32%/36%/40% increased DMG to targets afflicted with Miragle Fizzle, and the DMG dealt by the wearer's Ultimate additionally increases by 24%/28%/32%/36%/40%.",
+        "priority": 1
+      },
+      {
+        "name": "Incessant Rain",
+        "rarity": 5,
+        "description": "Increases the wearer’s Effect Hit Rate by 24%/28%/32%/36%/40%. When the wearer deals DMG to an enemy that currently has 3 or more debuffs, increases the wearer’s CRIT Rate by 12%/14%/16%/18%/20%. After the wearer uses their Basic ATK, Skill, or Ultimate, there is a 100% base chance to implant Aether Code on a random hit target that does not yet have it. Targets with Aether Code receive 12%/14%/16%/18%/20% increased DMG for 1 turn.",
         "priority": 2
       },
       {
-        "name": "Boundless Choreo",
+        "name": "Good Night and Sleep Well",
         "rarity": 4,
-        "description": "Increase the wearer's CRIT Rate by 8%/10%/12%/14%/16%. The wearer deals 24%/30%/36%/42%/48% more CRIT DMG to enemies that are currently DEF reduced or Slowed.",
+        "description": "For every debuff the target enemy has, the DMG dealt by the wearer increases by 12%/15%/18%/21%/24%, stacking up to 3 time(s). This effect also applies to DoT.",
         "priority": 3
+      },
+      {
+        "name": "In the Name of the World",
+        "rarity": 5,
+        "description": "Increases the wearer's DMG to debuffed enemies by 24%/28%/32%/36%/40%. When the wearer uses their Skill, the Effect Hit Rate for this attack increases by 18%/21%/24%/27%/30%, and ATK increases by 24%/28%/32%/36%/40%.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -4160,8 +4172,8 @@
     ],
     "planarSets": [
       {
-        "name": "Pan-Cosmic Commercial Enterprise",
-        "description": "Increases the wearer's Effect Hit Rate by 10%. Meanwhile, the wearer's ATK increases by an amount that is equal to 25% of the current Effect Hit Rate, up to a maximum of 25%.",
+        "name": "Izumo Gensei and Takama Divine Realm",
+        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
         "priority": 1
       }
     ],
@@ -4172,7 +4184,7 @@
       "rope": "ATK% / Energy Regen"
     },
     "subStats": {
-      "priority": ["Effect Hit%", "Crit Rate", "Crit DMG", "SPD"]
+      "priority": ["SPD", "Effect Hit%", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
       {"stat": "SPD", "value": "135 / base SPD (with turn advancer)"},
@@ -4204,22 +4216,28 @@
     "charName": "Xueyi",
     "lightCones": [
       {
-        "name": "Whereabouts Should Dreams Rest",
-        "rarity": 5,
-        "description": "Increases the wearer's Break Effect by 60%/70%/80%/90%/100%. When the wearer deals Break DMG to an enemy target, inflicts Routed on the enemy, lasting for 2 turn(s). Targets afflicted with Routed receive 24.0%/28.0%/32.0%/36.0%/40.0% increased Break DMG from the wearer, and their SPD is lowered by 20%. Effects of the similar type cannot be stacked.",
-        "priority": 1
-      },
-      {
         "name": "On the Fall of an Aeon",
         "rarity": 5,
         "description": "Whenever the wearer attacks, increase their ATK by 8%/10%/12%/14%/16% in this battle, up to 4 time(s). When the wearer inflicts Weakness Break on enemies, the wearer's DMG increases by 12%/15%/18%/21%/24% for 2 turns",
+        "priority": 1
+      },
+      {
+        "name": "The Moles Welcome You",
+        "rarity": 4,
+        "description": "When the wearer uses Basic ATK, Skill, or Ultimate to attack enemies, the wearer gains one stack of Mischievous. Each stack increases the wearer's ATK by 12%/15%/18%/21%/24%.",
         "priority": 2
+      },
+      {
+        "name": "Under the Blue Sky",
+        "rarity": 4,
+        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. When the wearer defeats an enemy, the wearer's CRIT Rate increases by 12%/15%/18%/21%/24% for 3 turn(s).",
+        "priority": 3
       },
       {
         "name": "Indelible Promise",
         "rarity": 4,
         "description": "Increases the wearer's Break Effect by 28%/35%/42%/49%/56%. When the wearer uses their Ultimate, increases their CRIT Rate by 15%/18.75%/22.5%/26.25%/30%, lasting for 2 turn(s).",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -4237,13 +4255,13 @@
       }
     ],
     "mainStats": {
-      "body": "Crit Rate / Effect Hit%",
+      "body": "Crit Rate / Crit DMG",
       "feet": "SPD",
-      "sphere": "Quantum DMG Boost",
+      "sphere": "ATK% / Quantum DMG Boost",
       "rope": "Break Effect"
     },
     "subStats": {
-      "priority": ["Break Effect", "SPD", "Crit Rate", "Crit DMG"]
+      "priority": ["SPD", "Break Effect", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
       {"stat": "Break Effect", "value": "150-250%"},
@@ -4286,16 +4304,22 @@
         "priority": 1
       },
       {
-        "name": "Sleep Like the Dead",
-        "rarity": 5,
-        "description": "Increases the wearer's CRIT DMG by 30%/35%/40%/45%/50%. When the wearer's Basic ATK or Skill does not result in a CRIT Hit, increases their CRIT Rate by 36%/42%/48%/54%/60% for 1 turn(s). This effect can only be triggered 1 time every 3 turn(s).",
+        "name": "Swordplay",
+        "rarity": 4,
+        "description": "For each time the wearer hits the same target, DMG dealt increases by 8%/10%/12%/14%/16%, stacking up to 5 time(s). This effect will be dispelled when the wearer changes targets.",
         "priority": 2
       },
       {
-        "name": "I Venture Forth to Hunt",
-        "rarity": 5,
-        "description": "Increases the wearer's CRIT Rate by 15%/17.5%/20%/22.5%/25%. When the wearer launches a follow-up attack, they gain 1 stack of \"Luminflux\" to a max of 2 stacks. Each stack of \"Luminflux\" enables the Ultimate DMG dealt by the wearer to ignore 27%/30%/33%/36%/39% of the target's DEF. When the wearer's turn ends, removes 1 stack of \"Luminflux.\"",
+        "name": "Only Silence Remains",
+        "rarity": 4,
+        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. If there are 2 or fewer enemies on the field, increases wearer's CRIT Rate by 12%/15%/18%/21%/24%.",
         "priority": 3
+      },
+      {
+        "name": "Cruising in the Stellar Sea",
+        "rarity": 5,
+        "description": "Increases the wearer's CRIT rate by 8%/10%/12%/14%/16%, and increases their CRIT rate against enemies with HP less than or equal to 50% by an additional 8%/10%/12%/14%/16%. When the wearer defeats an enemy, increase their ATK by 20%/25%/30%/35%/40% for 2 turn(s).",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -4319,7 +4343,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit DMG", "ATK%", "Crit Rate", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "20% (outside of combat)"},
@@ -4361,27 +4385,22 @@
         "priority": 1
       },
       {
-        "name": "Dance! Dance! Dance!",
-        "rarity": 4,
-        "description": "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by 16%/18%/20%/22%/24%.",
+        "name": "But the Battle Isn't Over",
+        "rarity": 5,
+        "description": "Increases the wearer's Energy Regeneration Rate by 10%/12%/14%/16%/18% and regenerates 1 Skill Point when the wearer uses their Ultimate on an ally. This effect can be triggered after every 2 uses of the wearer's Ultimate. When the wearer uses their Skill, the next ally taking action deals 30%/35%/40%/45%/50% more DMG for 1 turn(s).",
         "priority": 2
       },
       {
-        "name": "Carve the Moon, Weave the Clouds",
-        "rarity": 4,
-        "description": "At the start of the battle and whenever the wearer's turn begins, one of the following effects is applied randomly: All allies' ATK increases by 10%/12.5%/15%/17.5%/20%, all allies' CRIT DMG increases by 12%/15%/18%/21%/24%, or all allies' Energy. Regeneration Rate increases by 6%/7.5%/9%/10.5%/12%. The applied effect cannot be identical to the last effect applied, and will replace the previous effect. The applied effect will be removed when the wearer has been knocked down. Effects of the similar type cannot be stacked.",
+        "name": "Meshing Cogs",
+        "rarity": 3,
+        "description": "After the wearer uses attacks or gets hit, additionally regenerates 4/5/6/7/8 Energy. This effect cannot be repeatedly triggered in a single turn.",
         "priority": 3
       }
     ],
     "relicSets": [
       {
-        "name": "Wastelander of Banditry Desert",
-        "description": "2-pc: Increases Imaginary DMG by 10%.",
-        "priority": 1
-      },
-      {
-        "name": "Musketeer of Wild Wheat",
-        "description": "2-pc: ATK increases by 12%.",
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%.",
         "priority": 1
       }
     ],
@@ -4393,9 +4412,9 @@
       }
     ],
     "mainStats": {
-      "body": "HP% / DEF%",
+      "body": "Crit Rate / Crit DMG",
       "feet": "SPD",
-      "sphere": "HP% / DEF%",
+      "sphere": "Imaginary DMG Boost / ATK%",
       "rope": "Energy Regen"
     },
     "subStats": {
@@ -4441,10 +4460,16 @@
         "priority": 2
       },
       {
+        "name": "Brighter Than the Sun",
+        "rarity": 5,
+        "description": "Increases the wearer's CRIT Rate by 18%/21%/24%/27%/30%. When the wearer uses Basic ATK, they will gain one stack of Dragon's Call for 2 turns. Each stack of Dragon's Call increases the wearer's ATK by 18%/21%/24%/27%/30% and Energy Regeneration Rate by 6%/7%/8%/9%/10%. Dragon's Call can be stacked up to 2 times.",
+        "priority": 3
+      },
+      {
         "name": "On the Fall of an Aeon",
         "rarity": 5,
         "description": "Whenever the wearer attacks, increase their ATK by 8%/10%/12%/14%/16% in this battle, up to 4 time(s). When the wearer inflicts Weakness Break on enemies, the wearer's DMG increases by 12%/15%/18%/21%/24% for 2 turns",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -4468,7 +4493,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "ATK%", "Crit DMG", "Effect RES%"]
+      "priority": ["Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "90-100%"},
@@ -4488,9 +4513,9 @@
         "teamMembers": ["Yunli", "Robin", "Tingyun", "Huohuo"]
       },
       {
-        "name": "Yunli Dual DPS Team",
-        "description": "Yunli can also work well with another DPS on the team, especially if they do Follow-up attacks. Yunli can use the Duran, Dynasty of Running Wolves relic set to increase her CRIT DMG for every Follow-up attack unleashed by the party.",
-        "teamMembers": ["Yunli", "Topaz", "Robin", "Huohuo"]
+        "name": "Yunli Sparkle Team",
+        "description": "Sparkle hands Yunli extra Skill Points and action advance so she reaches her Counter more often, while Tingyun fuels her Ultimate and Huohuo keeps her healthy enough to take hits.",
+        "teamMembers": ["Yunli", "Sparkle", "Tingyun", "Huohuo"]
       }
     ]
   },
@@ -4646,10 +4671,16 @@
         "priority": 2
       },
       {
+        "name": "Reminiscence",
+        "rarity": 3,
+        "description": "When memosprite's turn starts, the wearer and memosprite each gain 1 stack of \"Commemoration.\" Each stack increases DMG dealt by 8%/9%/10%/11%/12%, stacking up to 4 time(s). When memosprite disappears, removes \"Commemoration\" from the wearer and memosprite.",
+        "priority": 3
+      },
+      {
         "name": "Geniuses' Greetings",
         "rarity": 4,
         "description": "Increases the wearer's ATK by 16%. After the wearer uses their Ultimate, additionally increases the wearer and their memosprite's Basic ATK DMG dealt by 20% for 3 turns.",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -4668,12 +4699,12 @@
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "SPD / ATK%",
+      "feet": "ATK% / SPD",
       "sphere": "Lightning DMG Boost",
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "SPD", "value": "134/135 or any SPD breakpoint above, 1 above Sunday"},
@@ -4690,8 +4721,8 @@
       },
       {
         "name": "Aglaea Hypercarry Team",
-        "description": "Aglaea's best team consists of Support units that provide buffs to her and her Garmentmaker summon. Sunday and Cyrene will be Aglaea's best supports since their turn advance and damage buffs respectively can also affect the summon.\n\nPermansor Terrae is the best sustain unit for this team since he is a Chrysos Heir and can buff Aglaea's ATK.",
-        "teamMembers": ["Aglaea", "Sunday", "Cyrene", "Permansor Terrae"]
+        "description": "Robin and Sunday both push Aglaea and her memosprite forward and amplify their damage, while Huohuo keeps the team healed and topped up on Energy.",
+        "teamMembers": ["Aglaea", "Robin", "Sunday", "Huohuo"]
       }
     ]
   },
@@ -4719,26 +4750,26 @@
     ],
     "relicSets": [
       {
-        "name": "Genius of Brilliant Stars",
-        "description": "2-pc: Increases Quantum DMG by 10%. 4-pc: When the wearer deals DMG to the target enemy, ignores 10% DEF. If the target enemy has Quantum Weakness, the wearer additionally ignores 10% DEF.",
+        "name": "Eagle of Twilight Line",
+        "description": "2-pc: Increases Wind DMG by 10%. 4-pc: After the wearer uses their Ultimate, their action is Advanced Forward by 25%.",
         "priority": 1
       }
     ],
     "planarSets": [
       {
-        "name": "Rutilant Arena",
-        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, the wearer's Basic ATK and Skill DMG increase by 20%.",
+        "name": "Izumo Gensei and Takama Divine Realm",
+        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
         "priority": 1
       }
     ],
     "mainStats": {
       "body": "Crit Rate",
       "feet": "SPD",
-      "sphere": "Wind DMG Boost",
+      "sphere": "ATK% / Wind DMG Boost",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "SPD", "Crit DMG", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "80-100%"},
@@ -4755,13 +4786,13 @@
       },
       {
         "name": "Anaxa Hypercarry Team",
-        "description": "Anaxa can be played in a hypercarry team comp with two supports and one sustain. Cyrene and Cerydra provide True DMG and Skill-related buffs respectively to Anaxa.",
-        "teamMembers": ["Anaxa", "Cyrene", "Cerydra", "Permansor Terrae"]
+        "description": "Cerydra and Sunday focus all their buffs on Anaxa so his Skills hit as hard as possible, and Dan Heng • Permansor Terrae keeps the team shielded.",
+        "teamMembers": ["Anaxa", "Cerydra", "Sunday", "Dan Heng • Permansor Terrae"]
       },
       {
         "name": "Anaxa and The Herta Team",
-        "description": "Anaxa can also work well as a second DPS to The Herta's team. Both Anaxa and The Herta have Bonus Abilities that can increase the entire party's DMG.\n\nTribbie is the best buffer for this team since her buffs apply to both DPS units. Permansor is the best Sustain unit for this team due to his summon's high base SPD and AoE attacks.",
-        "teamMembers": ["Anaxa", "The Herta", "Tribbie", "Permansor Terrae"]
+        "description": "Two Erudition damage dealers clear groups of enemies together, Tribbie adds extra hits on every Ultimate, and Aventurine's shields keep the team safe.",
+        "teamMembers": ["Anaxa", "The Herta", "Tribbie", "Aventurine"]
       }
     ]
   },
@@ -4771,7 +4802,7 @@
       {
         "name": "The Hell Where Ideals Burn",
         "rarity": 5,
-        "description": "Increases the wearer's CRIT Rate by 16%. When entering battle and if the allies' Skill Points max limit is 6 or higher, increases the wearer's ATK by 40%. After the wearer uses a Skill, increases their ATK by 10%, stacking up to 4 time(s).",
+        "description": "Increases the wearer's CRIT Rate by 16%/20%/24%/28%/32%. When entering combat, if the allies' Skill Points limit is 6 or higher, increases the wearer's ATK by 40%/50%/60%/70%/80%. After each use of the wearer's Skill, increases the wearer's ATK by 10%/12%/15%/17%/20%, stacking up to 4 time(s).",
         "priority": 1
       },
       {
@@ -4781,10 +4812,16 @@
         "priority": 2
       },
       {
-        "name": "Worrisome, Blissful",
+        "name": "Cruising in the Stellar Sea",
         "rarity": 5,
-        "description": "Increase the wearer's CRIT Rate by 18%/21%/24%/27%/30% and their follow-up attacks' DMG by 30%/35%/40%/45%/50%. After the wearer uses a follow-up attack, apply the Tame state to the target, stacking up to 2 stacks. When allies hit enemy targets under the Tame state, every Tame stack increases the CRIT DMG dealt by 12%/14%/16%/18%/20%.",
+        "description": "Increases the wearer's CRIT rate by 8%/10%/12%/14%/16%, and increases their CRIT rate against enemies with HP less than or equal to 50% by an additional 8%/10%/12%/14%/16%. When the wearer defeats an enemy, increase their ATK by 20%/25%/30%/35%/40% for 2 turn(s).",
         "priority": 3
+      },
+      {
+        "name": "See You at the End",
+        "rarity": 4,
+        "description": "Increases the wearer's CRIT DMG by 24%/28%/32%/36%/40%. The Skill DMG and Follow-Up ATK DMG dealt by the wearer increase by 24%/28%/32%/36%/40%.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -4796,8 +4833,8 @@
     ],
     "planarSets": [
       {
-        "name": "Tengoku@Livestream",
-        "description": "Increases the wearer's CRIT DMG by 16%. If 3 or more Skill Points are consumed in the same turn, additionally increases CRIT DMG by 32% for 3 turns.",
+        "name": "Rutilant Arena",
+        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, the wearer's Basic ATK and Skill DMG increase by 20%.",
         "priority": 1
       }
     ],
@@ -4823,9 +4860,9 @@
         "teamMembers": ["Archer", "Trailblazer (Remembrance)", "Hanya", "Lynx"]
       },
       {
-        "name": "Archer Generalist Team",
-        "description": "Archer's best teams consist of allies that provide Skill Points and are generally SP-friendly. It should be noted that turn-advance Supports should have at least 160 SPD to bring the slow Archer in front of the turn order.\n\nSparkle is undoubtedly Archer's best Support since she provides both Skill Points and turn-advance. Since Archer will consume a lot of Skill Points, using SP-Positive Sustains like Permansor Terrae or Gallagher will make your gameplay comfortable.\n\nCipher is usually the best option for debuffs and addtional damage. If the enemy isn't weak to Quantum then Silver Wolf is the better option between the two.",
-        "teamMembers": ["Archer", "Sparkle", "Cipher", "Permansor Terrae"]
+        "name": "Archer Sparkle Team",
+        "description": "Sparkle refills the Skill Points Archer burns through, Yao Guang adds extra damage, and Dan Heng • Permansor Terrae keeps the team protected.",
+        "teamMembers": ["Archer", "Sparkle", "Yao Guang", "Dan Heng • Permansor Terrae"]
       }
     ]
   },
@@ -5764,7 +5801,7 @@
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["Crit Rate", "HP%", "Crit DMG", "HP"]
+      "priority": ["Crit Rate", "Crit DMG", "HP%", "HP"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "80-90% during combat"},
@@ -5780,9 +5817,9 @@
         "teamMembers": ["Tribbie", "Serval", "Herta", "Lynx"]
       },
       {
-        "name": "Tribbie Dual-DPS Team",
-        "description": "Tribbie is best used in Dual DPS teams that focus on AoE DMG. The Herta has the best synergy with Tribbie since their kits can help restore each other's energy and damage.\n\nCharacters who can easily access their Ultimate' like Argenti and Serval (with S5 Passkey), can help Tribbie unleash her Follow-up attacks more frequently.\n\nCharacters who attack frequently like, Anaxa, Jade and Lingsha can help restore Tribbie's energy simply by hitting the enemy.",
-        "teamMembers": ["Tribbie", "The Herta", "Anaxa", "Lingsha"]
+        "name": "Tribbie Follow-Up Team",
+        "description": "Tribbie's extra hits and DMG boost stack well with Ashveil's follow-up attacks. Sunday speeds Ashveil up and Dan Heng • Permansor Terrae keeps everyone shielded.",
+        "teamMembers": ["Tribbie", "Ashveil", "Sunday", "Dan Heng • Permansor Terrae"]
       },
       {
         "name": "Tribbie HP Team",
@@ -6495,13 +6532,13 @@
     ],
     "planarSets": [
       {
-        "name": "Duran, Dynasty of Running Wolves",
-        "description": "When an ally character uses a Follow-Up ATK, the wearer gains 1 stack of \"Merit,\" stacking up to 5 time(s). Each stack of \"Merit\" increases the DMG dealt by the wearer's Follow-Up ATKs by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%.",
+        "name": "City of Converging Stars",
+        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
         "priority": 1
       },
       {
-        "name": "Izumo Gensei and Takama Divine Realm",
-        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+        "name": "Duran, Dynasty of Running Wolves",
+        "description": "When allies use follow-up attacks, the wearer gains 1 stack of Merit, stacking up to 5 times. Each stack of Merit increases the DMG dealt by the wearer's follow-up attacks by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%.",
         "priority": 2
       }
     ],
@@ -6512,7 +6549,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "3000 or more"},
@@ -6522,14 +6559,14 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Ashveil Follow-Up Team",
-        "description": "Ashveil and Mortenax Blade attack often, which suits Aventurine • Waveflair's follow-ups.",
-        "teamMembers": ["Ashveil", "Mortenax Blade", "Aventurine • Waveflair", "Huohuo"]
+        "name": "Ashveil Hypercarry Team",
+        "description": "Sunday speeds Ashveil up and boosts his damage, Tribbie adds extra hits on every Ultimate, and Dan Heng • Permansor Terrae shields the team.",
+        "teamMembers": ["Ashveil", "Sunday", "Tribbie", "Dan Heng • Permansor Terrae"]
       },
       {
-        "name": "Ashveil with Gilgamesh",
-        "description": "Ashveil supports Gilgamesh's hypercarry together with Mortenax Blade.",
-        "teamMembers": ["Gilgamesh", "Ashveil", "Mortenax Blade", "Huohuo"]
+        "name": "Ashveil Remembrance Team",
+        "description": "The Remembrance Trailblazer and Mem add true damage on top of Ashveil's attacks, Tribbie raises everyone's damage, and Dan Heng • Permansor Terrae provides shields.",
+        "teamMembers": ["Ashveil", "Trailblazer (Remembrance)", "Tribbie", "Dan Heng • Permansor Terrae"]
       }
     ]
   },
