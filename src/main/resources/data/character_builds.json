@@ -637,15 +637,25 @@
     ],
     "planarSets": [
       {
+        "name": "Sprightly Vonwacq",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
+        "priority": 1
+      },
+      {
+        "name": "Fleet of the Ageless",
+        "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
+        "priority": 2
+      },
+      {
         "name": "Broken Keel",
         "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
-        "priority": 1
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "HP% / DEF%",
       "feet": "SPD",
-      "sphere": "HP% / DEF%",
+      "sphere": "Fire DMG Boost / HP%",
       "rope": "Energy Regen"
     },
     "subStats": {
@@ -659,9 +669,9 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Asta Mono-Fire Team",
-        "description": "Asta and Himeko's passives synergize well, considering Asta will boost Himeko's Fire DMG by simply being in the party. Asta can use the Planetary Rendezvous to increase the Fire DMG of your DPS units.",
-        "teamMembers": ["Asta", "Himeko", "Topaz", "Fu Xuan"]
+        "name": "Asta Elation Team",
+        "description": "Asta's Fire buffs and SPD boost help a fast Elation lineup cycle its turns. Silver Wolf LV.999 and Sparxie deal the damage, while Pearl keeps everyone healthy.\n\nAsta can be swapped for another SPD support if the enemies are not weak to Fire.",
+        "teamMembers": ["Asta", "Silver Wolf LV.999", "Sparxie", "Pearl"]
       }
     ]
   },
@@ -708,7 +718,7 @@
       "rope": "DEF%"
     },
     "subStats": {
-      "priority": ["DEF%", "Crit DMG", "SPD", "Crit Rate"]
+      "priority": ["DEF%", "SPD", "Crit DMG", "Crit Rate"]
     },
     "recommendedStats": [
       {"stat": "DEF", "value": "4000"},
@@ -722,14 +732,14 @@
         "teamMembers": ["Aventurine", "Herta", "Asta", "Yukong"]
       },
       {
-        "name": "Aventurine Follow-Up ATK Team (1)",
-        "description": "Aventurine works best in a Follow-up attack team since they can help him unleash his own Follow-up attack. Aventurine works well with Dr. Ratio and Feixiao since his Follow-up attacks and debuff can help them deal the most amount of damage possible.\n\nTopaz can increase both Follow-up attack DMG taken by the enemy and Robin can increase everyone's CRIT DMG and Follow-up attack DMG. Cipher is also a great option for providing debuffs and frequent Follow-up attacks.",
-        "teamMembers": ["Aventurine", "Feixiao", "Cipher", "Robin"]
+        "name": "Aventurine Archer Team",
+        "description": "Aventurine shields the team while Archer spends Skill Points freely to chain his Skill. Rin Tohsaka and Sparkle feed him SP and damage buffs.\n\nAventurine's own follow-up hits add a bit of extra damage on the side.",
+        "teamMembers": ["Aventurine", "Archer", "Rin Tohsaka", "Sparkle"]
       },
       {
-        "name": "Aventurine Follow-Up ATK Team (2)",
-        "description": "Aventurine works best in a Follow-up attack team since they can help him unleash his own Follow-up attack. Aventurine works well with Dr. Ratio and Feixiao since his Follow-up attacks and debuff can help them deal the most amount of damage possible.\n\nTopaz can increase both Follow-up attack DMG taken by the enemy and Robin can increase everyone's CRIT DMG and Follow-up attack DMG. Cipher is also a great option for providing debuffs and frequent Follow-up attacks.",
-        "teamMembers": ["Aventurine", "Dr. Ratio", "Topaz", "Robin"]
+        "name": "Aventurine Elation Team",
+        "description": "A sturdy Elation lineup: Silver Wolf LV.999 is the main damage dealer, Aha and Yao Guang push Elation damage, and Aventurine's shields let the team play without a healer.",
+        "teamMembers": ["Aventurine", "Silver Wolf LV.999", "Aeon ★ Aha", "Yao Guang"]
       }
     ]
   },
@@ -764,19 +774,29 @@
     ],
     "planarSets": [
       {
-        "name": "Giant Tree of Rapt Brooding",
-        "description": "Increases the wearer's SPD by 6%. When the wearer's Speed is 135/180 or higher, increases the wearer and their memosprite's Outgoing Healing by 12%/20%.",
+        "name": "Fleet of the Ageless",
+        "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
         "priority": 1
+      },
+      {
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+        "priority": 2
+      },
+      {
+        "name": "Giant Tree of Rapt Brooding",
+        "description": "Increases the wearer's SPD by 6%. When the wearer's SPD is 135/180 or higher, the wearer and their memosprite's Outgoing Healing increases by 12%/20%.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "Outgoing Healing",
       "feet": "SPD",
       "sphere": "HP%",
-      "rope": "Energy Regen / HP%"
+      "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["HP%", "SPD", "Effect RES%", "HP"]
+      "priority": ["SPD", "HP%", "Effect RES%", "DEF%"]
     },
     "recommendedStats": [
       {"stat": "HP", "value": "5000-6000+"},
@@ -830,8 +850,8 @@
     ],
     "mainStats": {
       "body": "Effect Hit%",
-      "feet": "SPD",
-      "sphere": "Wind DMG Boost / ATK%",
+      "feet": "ATK%",
+      "sphere": "Wind DMG Boost",
       "rope": "ATK%"
     },
     "subStats": {
@@ -850,9 +870,9 @@
         "teamMembers": ["Black Swan", "Serval", "Asta", "Natasha"]
       },
       {
-        "name": "Black Swan DoT Team",
-        "description": "Black Swan shines in DoT-centric teams with Kafka as the Main DPS who can trigger her DoTs.\n\nRuan Mei can increase the party's Break Efficiency and delay the enemies' recovery from Break, which results in them taking in more DoTs before they manage to attack.",
-        "teamMembers": ["Black Swan", "Kafka", "Ruan Mei", "Huohuo"]
+        "name": "Black Swan Hysilens DoT Team",
+        "description": "Three DoT dealers stack their effects on the same enemies: Kafka triggers them early, Hysilens adds her own, and Black Swan's Arcana keeps growing. Huohuo heals and refills Energy.",
+        "teamMembers": ["Black Swan", "Hysilens", "Kafka", "Huohuo"]
       }
     ]
   },
@@ -893,13 +913,13 @@
       }
     ],
     "mainStats": {
-      "body": "Crit Rate / Crit DMG",
+      "body": "Crit DMG / Crit Rate",
       "feet": "SPD / HP%",
-      "sphere": "Wind DMG Boost",
+      "sphere": "Wind DMG Boost / HP%",
       "rope": "HP%"
     },
     "subStats": {
-      "priority": ["HP%", "Crit DMG", "Crit Rate", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "HP%"]
     },
     "recommendedStats": [
       {"stat": "HP", "value": "7000 or above"},
@@ -915,14 +935,14 @@
         "teamMembers": ["Blade", "Dan Heng", "Trailblazer (Remembrance)", "Lynx"]
       },
       {
-        "name": "Blade Hypercaryy Team",
+        "name": "Blade Hypercarry Team",
         "description": "This Blade team comp is focused on enhancing Blade to become the Hypercarry of the party. Tribbie provides an All-Type RES PEN buff and additional DMG while Sunday focuses on buffing Blade through his Skill and Ultimate.\n\nHyacine is a great healer here because she can increase the party's Max HP. Lynx can be a 4-star alternative as she can increase Blade's chances of getting hit with her Skill, allowing Blade to use his Follow-up Attacks quickly.",
         "teamMembers": ["Blade", "Sunday", "Tribbie", "Hyacine"]
       },
       {
-        "name": "Blade Sub-DPS Team",
-        "description": "Blade can be a great Sub-DPS to pair up with other DPS units that can drain his HP, which can lead to more Follow-up attacks. Blade's HP consumption can also benefit characters like Castorice, who needs to consume party HP for her Ultimate.",
-        "teamMembers": ["Blade", "Castorice", "Tribbie", "Gallagher"]
+        "name": "Blade Mortenax Team",
+        "description": "Mortenax Blade and Robin • Summeretto give Blade constant buffs and extra actions, and Hyacine heals the HP he spends on his attacks.",
+        "teamMembers": ["Blade", "Mortenax Blade", "Robin • Summeretto", "Hyacine"]
       }
     ]
   },
@@ -969,7 +989,7 @@
       "rope": "Break Effect"
     },
     "subStats": {
-      "priority": ["Break Effect", "SPD", "Crit Rate", "Crit DMG"]
+      "priority": ["SPD", "Break Effect", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
       {"stat": "Break Effect", "value": "200% and above"},
@@ -985,14 +1005,14 @@
         "teamMembers": ["Boothill", "Trailblazer (Harmony)", "Asta", "Natasha"]
       },
       {
-        "name": "Blade Break Team",
-        "description": "Boothill's ideal team comp is in a Break team since it provides him with more Break Effect, which means even more damage. Sunday is a great since he can give him bonus actions and Energy Restoration.\n\nIf being paired with Boothill, Sunday should have -1 or -2 SPD behind Boothill.\n\nSunday allows Boothill to do back-to-back Enhanced Basic ATKs which allows him to ramp up even faster. Ruan Mei gives a ton of Break Effect and other buffs like RES PEN, while Lingsha is a healer that also scales with Break Effect.",
-        "teamMembers": ["Boothill", "Sunday", "Ruan Mei", "Lingsha"]
+        "name": "Boothill Super Break Team",
+        "description": "Fugue and The Dahlia turn every hit into Super Break damage, which fits Boothill's fast Toughness shredding. Dan Heng • Permansor Terrae keeps the team safe; Lingsha also works here.",
+        "teamMembers": ["Boothill", "Fugue", "The Dahlia", "Dan Heng • Permansor Terrae / Lingsha"]
       },
       {
-        "name": "Boothill Super Break Team",
-        "description": "For this team, Boothill gets additional Super Break DMG on top of the Break DMG he deals thanks to Fugue and The Dahlia. They also give him more Break Effect, which just improves his Break DMG even more.\n\nFor healing, Lingsha is the best choice since she scales with Break Effect.",
-        "teamMembers": ["Boothill", "Fugue", "The Dahlia", "Lingsha"]
+        "name": "Boothill Double Break Support Team",
+        "description": "A damage-focused version with no sustain: Ruan Mei joins Fugue and The Dahlia to raise Break Effect and slow down enemy Toughness recovery.",
+        "teamMembers": ["Boothill", "Fugue", "Ruan Mei", "The Dahlia"]
       }
     ]
   },
@@ -1039,7 +1059,7 @@
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["Crit DMG", "SPD", "HP% / DEF%", "Effect RES%"]
+      "priority": ["SPD", "Crit DMG", "HP% / DEF%", "Effect RES%"]
     },
     "recommendedStats": [
       {"stat": "CRIT DMG", "value": "150% or above"},
@@ -1053,14 +1073,14 @@
         "teamMembers": ["Bronya", "Dan Heng", "Yukong", "Natasha"]
       },
       {
-        "name": "Bronya Generalist Team",
-        "description": "Bronya shines as long as you have a hard-hitting CRIT DPS in the team. She can fill up almost any team that needs a DMG buffer, and her advance forward mechanic can help defeat enemies faster.",
-        "teamMembers": ["Bronya", "Jingliu", "Ruan Mei", "Luocha"]
+        "name": "Bronya Himeko Nova Team",
+        "description": "Bronya's Action Advance and CRIT DMG buff go to Himeko • Nova, with Sunday as a second buffer and Dan Heng • Permansor Terrae for protection.",
+        "teamMembers": ["Bronya", "Himeko • Nova", "Sunday", "Dan Heng • Permansor Terrae"]
       },
       {
-        "name": "Bronya Break Team",
-        "description": "Bronya can also work as a Support for Boothill in Break Teams since he can also deal critical hits. Combining Bronya's turn advance and Break Effect buffs from other supports can help Boothill inflict Weakness Break faster and deal more Break DMG.",
-        "teamMembers": ["Bronya", "Boothill", "Fugue", "Lingsha"]
+        "name": "Bronya Phainon Team",
+        "description": "Bronya speeds Phainon up so he reaches his transformation sooner. Robin and Tribbie stack more damage buffs on top.",
+        "teamMembers": ["Bronya", "Phainon", "Robin", "Tribbie"]
       }
     ]
   },
@@ -1088,8 +1108,8 @@
     ],
     "relicSets": [
       {
-        "name": "Wavestrider Captain",
-        "description": "2-pc: CRIT DMG increases by 16%. 4-pc: When the wearer is the target of another ally target's ability, gains 1 stack of \"Help,\" stacking up to 2 times. When using Ultimate, if the unit possesses 2 stacks of \"Help,\" consumes all \"Help\" and increases the wearer's ATK by 48%, lasting 1 turn.",
+        "name": "Poet of Mourning Collapse",
+        "description": "2-pc: Increases Quantum DMG by 10%. 4-pc: Decreases the wearer's SPD by 8%. Before entering battle, if the wearer's SPD is lower than 110/95, increases the wearer's CRIT Rate by 20%/32%. This effect applies to the wearer's memosprite at the same time.",
         "priority": 1
       }
     ],
@@ -1103,11 +1123,11 @@
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
       "feet": "ATK%",
-      "sphere": "Physical DMG Boost",
-      "rope": "ATK% / Energy Regen"
+      "sphere": "Physical DMG Boost / ATK%",
+      "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "ATK%", "ATK"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "70% or above"},
@@ -1122,9 +1142,9 @@
         "teamMembers": ["Clara", "Trailblazer (Remembrance)", "Asta", "Lynx"]
       },
       {
-        "name": "Clara Follow-up Attack Team",
-        "description": "Funnel all buffs into Clara to increase her Follow-up attack damage. It's required to either have a healer or a shielder to keep Clara and the party alive.",
-        "teamMembers": ["Clara", "Topaz", "Tribbie", "Permansor Terrae"]
+        "name": "Clara Mortenax Team",
+        "description": "Clara counters every enemy hit while Mortenax Blade and Robin • Summeretto keep her buffed. Tribbie adds extra damage after each of her follow-ups.",
+        "teamMembers": ["Clara", "Mortenax Blade", "Robin • Summeretto", "Tribbie"]
       }
     ]
   },
@@ -1134,20 +1154,26 @@
       {
         "name": "In the Night",
         "rarity": 5,
-        "description": "Increases the wearer's CRIT Rate by 18%/21%/24%/27%/30%. While the wearer is in battle, for every 10 SPD that exceeds 100, the DMG of the wearer's Basic ATK and Skill is increased by 6%/7%/8%/9%/10% and the CRIT DMG of their Ultimate is increased by 12%/14%/16%/18%/20%. This effect can stack up to 6 time(s).",
+        "description": "Increases the wearer's CRIT Rate by 18%/21%/24%/27%/30%. While the wearer is in battle, for every 10 SPD that exceeds 100, increases DMG dealt by Basic ATK and Skill by 6%/7%/8%/9%/10%. At the same time, increases the CRIT DMG of Ultimate by 12%/14%/16%/18%/20%. This effect can stack up to 6 time(s).",
         "priority": 1
       },
       {
-        "name": "Sleep Like the Dead",
-        "rarity": 5,
-        "description": "Increases the wearer's CRIT DMG by 30%/35%/40%/45%/50%. When the wearer's Basic ATK or Skill does not result in a CRIT Hit, increases their CRIT Rate by 36%/42%/48%/54%/60% for 1 turn(s). This effect can only be triggered 1 time every 3 turn(s).",
+        "name": "Swordplay",
+        "rarity": 4,
+        "description": "For each time the wearer hits the same target, DMG dealt increases by 8%/10%/12%/14%/16%, stacking up to 5 time(s). This effect will be dispelled when the wearer changes targets.",
         "priority": 2
+      },
+      {
+        "name": "Only Silence Remains",
+        "rarity": 4,
+        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. If there are 2 or fewer enemies on the field, increases wearer's CRIT Rate by 12%/15%/18%/21%/24%.",
+        "priority": 3
       },
       {
         "name": "Cruising in the Stellar Sea",
         "rarity": 5,
-        "description": "Increases the wearer's CRIT rate by 8%/10%/12%/14%/16%, and increases their CRIT rate against enemies with HP less than or equal to 50% by an additional 8%/10%/12%/14%/16%. When the wearer defeats an enemy, increase their ATK by 20%/25%/30%/35%/40% for 2 turn(s).",
-        "priority": 3
+        "description": "Increases the wearer's CRIT Rate by 8%/10%/12%/14%/16%, and increases their CRIT Rate against enemies with HP percentage 50% or less by an extra 8%/10%/12%/14%/16%. When the wearer defeats an enemy, their ATK is increased by 20%/25%/30%/35%/40% for 2 turn(s).",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -1159,19 +1185,24 @@
     ],
     "planarSets": [
       {
+        "name": "Rutilant Arena",
+        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, DMG dealt by Basic ATK and Skill increases by 20%.",
+        "priority": 1
+      },
+      {
         "name": "Firmament Frontline: Glamoth",
         "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
-        "priority": 1
+        "priority": 2
       }
     ],
     "mainStats": {
       "body": "Crit Rate",
       "feet": "SPD / ATK%",
-      "sphere": "Wind DMG Boost",
+      "sphere": "Wind DMG Boost / ATK%",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit DMG", "Crit Rate", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "70% or above"},
@@ -1222,8 +1253,8 @@
     ],
     "relicSets": [
       {
-        "name": "Wastelander of Banditry Desert",
-        "description": "2-pc: Increases Imaginary DMG by 10%. 4-pc: When attacking debuffed enemies, the wearer's CRIT Rate increases by 10%, and their CRIT DMG increases by 20% against Imprisoned enemies.",
+        "name": "The Edacious Heretic",
+        "description": "2-pc: Increases CRIT DMG by 16%. 4-pc: Increases DMG dealt by the wearer's Basic ATK by 36%. When the wearer uses Basic ATK, increases the wearer's ATK by 20%, lasting for 2 turn(s).",
         "priority": 1
       }
     ],
@@ -1236,8 +1267,8 @@
     ],
     "mainStats": {
       "body": "Crit DMG / Crit Rate",
-      "feet": "SPD / ATK%",
-      "sphere": "Imaginary DMG Boost",
+      "feet": "ATK% / SPD",
+      "sphere": "Imaginary DMG Boost / ATK%",
       "rope": "ATK%"
     },
     "subStats": {
@@ -1257,14 +1288,14 @@
         "teamMembers": ["Dan Heng • Imbibitor Lunae", "Yukong", "Asta", "Natasha"]
       },
       {
-        "name": "Dan Heng - Imbibitor Lunae Hypercarry Team",
-        "description": "This team comp is focused on enhancing Dan Heng - Imbibitor Lunae to deal as much DMG as possible. Sparkle will be Imbibitor Lunae's best Support since she can feed him Skill Points and DMG buffs.\n\nTingyun can provide ATK buffs and energy so that Imbibitor Lunae can use his Ultimate. Aventurine can provide shields and increase the CRIT DMG taken by enemies with his Ultimate.",
-        "teamMembers": ["Dan Heng • Imbibitor Lunae", "Sparkle", "Tingyun", "Aventurine"]
+        "name": "Imbibitor Lunae Hypercarry Team",
+        "description": "Sparkle covers Imbibitor Lunae's heavy Skill Point use and Robin • Summeretto adds big damage buffs. Huohuo heals and helps him reach his Ultimate faster.",
+        "teamMembers": ["Dan Heng • Imbibitor Lunae", "Sparkle", "Robin • Summeretto", "Huohuo"]
       },
       {
-        "name": "Dan Heng - Imbibitor Lunae Mono-Imaginary Team",
-        "description": "As an Imaginary DPS, Dan Heng - Imbibitor Lunae can work well in a Mono-Imaginary team. Sparkle can provide extra Skill Points for Imbibitor Lunae to unleash a fully charged Basic ATK.\n\nSilver Wolf is a must for this team comp since she can add an Imaginary weakness if the enemy doesn't have one yet.",
-        "teamMembers": ["Dan Heng • Imbibitor Lunae", "Sparkle", "Silver Wolf", "Luocha"]
+        "name": "Imbibitor Lunae Sunday Team",
+        "description": "Two buffers back Imbibitor Lunae: Sparkle for Skill Points and Sunday for damage and extra turns. The last slot goes to Huohuo or Dan Heng • Permansor Terrae.",
+        "teamMembers": ["Dan Heng • Imbibitor Lunae", "Sparkle", "Sunday", "Huohuo / Dan Heng • Permansor Terrae"]
       }
     ]
   },
@@ -4903,13 +4934,13 @@
       }
     ],
     "mainStats": {
-      "body": "Crit DMG",
+      "body": "Crit DMG / HP%",
       "feet": "HP%",
       "sphere": "HP% / Quantum DMG Boost",
       "rope": "HP%"
     },
     "subStats": {
-      "priority": ["HP%", "Crit Rate", "Crit DMG", "HP"]
+      "priority": ["Crit Rate", "Crit DMG", "HP%", "HP"]
     },
     "recommendedStats": [
       {"stat": "HP", "value": "7000+"},
@@ -4929,9 +4960,9 @@
         "teamMembers": ["Castorice", "Evernight", "Cyrene", "Hyacine"]
       },
       {
-        "name": "Castorice Dual-DPS Team",
-        "description": "Castorice can also be used with another DPS that can consume their own HP. Characters like Mydei and Blade can help accumulate energy for Castorice's Ultimate.",
-        "teamMembers": ["Castorice", "Mydei", "Tribbie", "Gallagher"]
+        "name": "Castorice Summeretto Team",
+        "description": "Evernight adds a second memosprite to the field while Robin • Summeretto boosts the whole team's damage. Hyacine's healing refills the HP that Castorice turns into Newbud.",
+        "teamMembers": ["Castorice", "Evernight", "Robin • Summeretto", "Hyacine"]
       }
     ]
   },
@@ -4955,6 +4986,12 @@
         "rarity": 5,
         "description": "After the wearer uses Skill or Ultimate on one ally character, the wearer regenerates 6 Energy and the ability's target receives 1 stack of \"Hymn\" for 3 turn(s), stacking up to 3 time(s). Each stack of \"Hymn\" increases its holder's DMG dealt by 15%. After every 2 instance(s) of Skill or Ultimate the wearer uses on one ally character, recovers 1 Skill Point.",
         "priority": 3
+      },
+      {
+        "name": "The Forever Victual",
+        "rarity": 4,
+        "description": "Increases the wearer's ATK by 16%/20%/24%/28%/32%. After the wearer uses Skill, increases ATK by 8%/10%/12%/14%/16%, stacking up to 3 times.",
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -4975,10 +5012,10 @@
       "body": "ATK%",
       "feet": "SPD",
       "sphere": "ATK%",
-      "rope": "ATK% / Energy Regen"
+      "rope": "Energy Regen / ATK%"
     },
     "subStats": {
-      "priority": ["ATK%", "SPD", "Crit DMG", "ATK"]
+      "priority": ["SPD", "ATK%", "ATK", "HP% / DEF%"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "4000 (outside of combat)"},
@@ -4992,9 +5029,9 @@
         "teamMembers": ["Cerydra", "Trailblazer (Remembrance)", "Dan Heng", "Lynx"]
       },
       {
-        "name": "Cerydra Generalist Team",
-        "description": "Cerydra is best used with a DPS that mainly uses Skill DMG and scale with ATK. Phainon is the best DPS to be paired up with Cerydra since a lot of his DMG during his Enhanced State is Skill DMG.\n\nTeams with Cerydra will also need turn-advance units like Sunday or Bronya for faster Charge buildup. Huohuo is the best Sustain here since she can also buff ATK, and restore the energy of her allies.",
-        "teamMembers": ["Cerydra", "Phainon", "Sunday", "Huohuo"]
+        "name": "Cerydra Phainon Team",
+        "description": "Cerydra promotes Phainon with her Military Merit, Cyrene adds her own buffs and Robin • Summeretto completes a team built entirely around his damage.",
+        "teamMembers": ["Cerydra", "Phainon", "Cyrene", "Robin • Summeretto"]
       }
     ]
   },
@@ -5022,26 +5059,46 @@
     ],
     "relicSets": [
       {
-        "name": "Pioneer Diver of Dead Waters",
-        "description": "2-pc: Increases DMG dealt to enemies with debuff by 12%. 4-pc: Increases CRIT Rate by 4%. The wearer deals 8%/12% increased CRIT DMG to enemies with at least 2/3 debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by 100%, lasting for 1 turn(s).",
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%.",
         "priority": 1
+      },
+      {
+        "name": "Sacerdos' Relived Ordeal",
+        "description": "2-pc: Increases SPD by 6%.",
+        "priority": 1
+      },
+      {
+        "name": "Pioneer Diver of Dead Waters",
+        "description": "2-pc: Increases DMG dealt to enemies with debuffs by 12%. 4-pc: Increases CRIT Rate by 4%. The wearer deals 8%/12% increased CRIT DMG to enemies with at least 2/3 debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by 100%, lasting for 1 turn(s).",
+        "priority": 2
       }
     ],
     "planarSets": [
       {
+        "name": "Lushaka, the Sunken Seas",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increases the ATK of the first character in the team lineup by 12%.",
+        "priority": 1
+      },
+      {
+        "name": "Penacony, Land of the Dreams",
+        "description": "Increases wearer's Energy Regeneration Rate by 5%. Increases DMG by 10% for all other allies that are of the same Type as the wearer.",
+        "priority": 2
+      },
+      {
         "name": "Firmament Frontline: Glamoth",
         "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
-        "priority": 1
+        "priority": 3
       }
     ],
     "mainStats": {
-      "body": "Crit DMG",
+      "body": "Effect Hit Rate / Crit DMG",
       "feet": "SPD",
       "sphere": "Quantum DMG Boost / ATK%",
-      "rope": "ATK%"
+      "rope": "Energy Regen / ATK%"
     },
     "subStats": {
-      "priority": ["SPD", "Crit DMG", "Effect Hit%", "Crit Rate"]
+      "priority": ["SPD", "Effect Hit%", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
       {"stat": "Effect Hit Rate", "value": "38% or 67% (with Resolution Shines As Pearls of Sweat)"},
@@ -5058,18 +5115,18 @@
       },
       {
         "name": "Cipher Acheron Team",
-        "description": "Cipher can do great in an Acheron team as both a Sub-DPS and a speedy debuffer that can help buildup Slashed Dream. With E0 Acheron, you will need another Nihility character to unlock the full damage buff.\n\nIf Acheron is at E2, you can use a Harmony unit since she only needs one Nihility unit to activate the damage buff fully.",
-        "teamMembers": ["Cipher", "Acheron", "Jiaoqiu", "Aventurine"]
+        "description": "Cipher's debuffs feed Acheron's Slashed Dream while Mortenax Blade adds extra damage. Hyacine keeps the team alive.",
+        "teamMembers": ["Cipher", "Acheron", "Mortenax Blade", "Hyacine"]
       },
       {
-        "name": "Cipher Follow-Up Attack Team",
-        "description": "As a Follow-Up attacker, Cipher can be an excellent Sub-DPS to Feixiao or Dr. Ratio thanks to her frequent attacks and debuffs. Ideally, you'd want units that can provide debuffs to have the Pioneer Diver of Dead Waters at full uptime.",
-        "teamMembers": ["Cipher", "Feixiao", "Robin", "Aventurine"]
+        "name": "Cipher Himeko Nova Team",
+        "description": "Cipher weakens enemies and records part of the damage Himeko • Nova deals. Sunday buffs the main damage dealer and Dan Heng • Permansor Terrae protects the team.",
+        "teamMembers": ["Cipher", "Himeko • Nova", "Sunday", "Dan Heng • Permansor Terrae"]
       },
       {
         "name": "Cipher Quantum Team",
-        "description": "Cipher can also work as a Sub-DPS to Archer. Cipher can simply use her Basic Attacks to generate Skill Points that Archer can use.\n\nSparkle provides Skill Point generation to the party and Permansor Terrae can increase Archer's ATK with his shield.",
-        "teamMembers": ["Cipher", "Archer", "Sparkle", "Permansor Terrae"]
+        "description": "A Quantum lineup where Archer chains his Skill with Sparkle's Skill Point support, while Cipher adds debuffs and extra True DMG.",
+        "teamMembers": ["Cipher", "Archer", "Sparkle", "Dan Heng • Permansor Terrae"]
       }
     ]
   },
@@ -5105,6 +5162,11 @@
         "name": "Messenger Traversing Hackerspace",
         "description": "2-pc: Increases SPD by 6%.",
         "priority": 1
+      },
+      {
+        "name": "World-Remaking Deliverer",
+        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: After the wearer uses Basic ATK or Skill, if the wearer's memosprite is on the field, increases Max HP of the wearer and their memosprite by 24%, and increases all allies' DMG dealt by 15%, lasting until after the wearer's next use of Basic ATK or Skill.",
+        "priority": 2
       }
     ],
     "planarSets": [
@@ -5112,6 +5174,11 @@
         "name": "Sprightly Vonwacq",
         "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
         "priority": 1
+      },
+      {
+        "name": "Amphoreus, The Eternal Land",
+        "description": "Increases the wearer's CRIT Rate by 8%. While the wearer's memosprite is on the field, increases all allies' SPD by 8%. This effect cannot be stacked.",
+        "priority": 2
       }
     ],
     "mainStats": {
@@ -5121,7 +5188,7 @@
       "rope": "HP%"
     },
     "subStats": {
-      "priority": ["SPD", "HP%", "Crit DMG", "Crit Rate"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "HP%"]
     },
     "recommendedStats": [
       {"stat": "SPD", "value": "180 / 200+"},
@@ -6363,9 +6430,9 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Waveflair Elation Team",
-        "description": "The Elation core with Pearl as sustain. Dan Heng • Permansor Terrae or Huohuo can replace Pearl, and Silver Wolf LV.999 or Robin • Summeretto can replace the Elation Trailblazer.",
-        "teamMembers": ["Aventurine • Waveflair", "Yao Guang", "Trailblazer (Elation)", "Pearl"]
+        "name": "Waveflair Follow-Up Team",
+        "description": "Ashveil and Mortenax Blade attack often, which keeps Waveflair's Elation engine running. The healer slot can go to Hyacine or Huohuo depending on who you have.",
+        "teamMembers": ["Aventurine • Waveflair", "Ashveil", "Mortenax Blade", "Hyacine / Huohuo"]
       },
       {
         "name": "Waveflair F2P Team",
@@ -6373,14 +6440,14 @@
         "teamMembers": ["Aventurine • Waveflair", "Trailblazer (Elation)", "Yao Guang", "Huohuo"]
       },
       {
-        "name": "Waveflair Follow-Up Team",
-        "description": "When Waveflair is the only Elation character: Ashveil and Mortenax Blade add follow-up attacks. Robin • Summeretto, Tribbie or the Remembrance Trailblazer can take a support slot. With this team, Duran, Dynasty of Running Wolves is the best planar set.",
-        "teamMembers": ["Aventurine • Waveflair", "Ashveil", "Mortenax Blade", "Huohuo"]
+        "name": "Waveflair Aha Team",
+        "description": "Aha boosts Elation damage across the team while Ashveil adds steady follow-up hits. Dan Heng • Permansor Terrae protects the team and adds a little extra damage.",
+        "teamMembers": ["Aventurine • Waveflair", "Ashveil", "Aeon ★ Aha", "Dan Heng • Permansor Terrae"]
       },
       {
-        "name": "Waveflair with the Remembrance Trailblazer",
-        "description": "A cheaper follow-up team with the free Remembrance Trailblazer as support.",
-        "teamMembers": ["Aventurine • Waveflair", "Ashveil", "Trailblazer (Remembrance)", "Huohuo"]
+        "name": "Waveflair Double Elation Team",
+        "description": "Two Elation damage dealers share the same resources: Silver Wolf LV.999 joins Waveflair, with Aha or Yao Guang supporting both and Pearl as sustain.",
+        "teamMembers": ["Aventurine • Waveflair", "Silver Wolf LV.999", "Aeon ★ Aha / Yao Guang", "Pearl"]
       }
     ]
   },

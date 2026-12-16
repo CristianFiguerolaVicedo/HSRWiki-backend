@@ -1,6 +1,419 @@
 {
  "entries": [
   {
+   "date": "2026-12-16",
+   "version": "4.7.0",
+   "sections": [
+    {
+     "type": "builds",
+     "items": [
+      {
+       "text": "Planar set: Broken Keel → Sprightly Vonwacq / Fleet of the Ageless / Broken Keel",
+       "ref": {
+        "kind": "character",
+        "name": "Asta"
+       }
+      },
+      {
+       "text": "Sphere main stat: HP% / DEF% → Fire DMG Boost / HP%",
+       "ref": {
+        "kind": "character",
+        "name": "Asta"
+       }
+      },
+      {
+       "text": "Team: Asta Mono-Fire Team → Asta Elation Team (Silver Wolf LV.999, Sparxie, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "Asta"
+       }
+      },
+      {
+       "text": "Substat priority: DEF% > Crit DMG > SPD > Crit Rate → DEF% > SPD > Crit DMG > Crit Rate",
+       "ref": {
+        "kind": "character",
+        "name": "Aventurine"
+       }
+      },
+      {
+       "text": "Team: Aventurine Follow-Up ATK Team (1) → Aventurine Archer Team (Archer, Rin Tohsaka, Sparkle)",
+       "ref": {
+        "kind": "character",
+        "name": "Aventurine"
+       }
+      },
+      {
+       "text": "Team: Aventurine Follow-Up ATK Team (2) → Aventurine Elation Team (Silver Wolf LV.999, Aeon ★ Aha, Yao Guang)",
+       "ref": {
+        "kind": "character",
+        "name": "Aventurine"
+       }
+      },
+      {
+       "text": "Team: Waveflair Elation Team → Waveflair Follow-Up Team (Ashveil, Mortenax Blade, Hyacine / Huohuo)",
+       "ref": {
+        "kind": "character",
+        "name": "Aventurine • Waveflair"
+       }
+      },
+      {
+       "text": "Team: Waveflair Follow-Up Team → Waveflair Aha Team (Ashveil, Aeon ★ Aha, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Aventurine • Waveflair"
+       }
+      },
+      {
+       "text": "Team: Waveflair with the Remembrance Trailblazer → Waveflair Double Elation Team (Silver Wolf LV.999, Aeon ★ Aha / Yao Guang, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "Aventurine • Waveflair"
+       }
+      },
+      {
+       "text": "Planar set: Giant Tree of Rapt Brooding → Fleet of the Ageless / Broken Keel / Giant Tree of Rapt Brooding",
+       "ref": {
+        "kind": "character",
+        "name": "Bailu"
+       }
+      },
+      {
+       "text": "Rope main stat: Energy Regen / HP% → Energy Regen",
+       "ref": {
+        "kind": "character",
+        "name": "Bailu"
+       }
+      },
+      {
+       "text": "Substat priority: HP% > SPD > Effect RES% > HP → SPD > HP% > Effect RES% > DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "Bailu"
+       }
+      },
+      {
+       "text": "Feet main stat: SPD → ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Black Swan"
+       }
+      },
+      {
+       "text": "Sphere main stat: Wind DMG Boost / ATK% → Wind DMG Boost",
+       "ref": {
+        "kind": "character",
+        "name": "Black Swan"
+       }
+      },
+      {
+       "text": "Team: Black Swan DoT Team → Black Swan Hysilens DoT Team (Hysilens, Kafka, Huohuo)",
+       "ref": {
+        "kind": "character",
+        "name": "Black Swan"
+       }
+      },
+      {
+       "text": "Body main stat: Crit Rate / Crit DMG → Crit DMG / Crit Rate",
+       "ref": {
+        "kind": "character",
+        "name": "Blade"
+       }
+      },
+      {
+       "text": "Sphere main stat: Wind DMG Boost → Wind DMG Boost / HP%",
+       "ref": {
+        "kind": "character",
+        "name": "Blade"
+       }
+      },
+      {
+       "text": "Substat priority: HP% > Crit DMG > Crit Rate > SPD → SPD > Crit Rate > Crit DMG > HP%",
+       "ref": {
+        "kind": "character",
+        "name": "Blade"
+       }
+      },
+      {
+       "text": "Team: Blade Sub-DPS Team → Blade Mortenax Team (Mortenax Blade, Robin • Summeretto, Hyacine)",
+       "ref": {
+        "kind": "character",
+        "name": "Blade"
+       }
+      },
+      {
+       "text": "Substat priority: Break Effect > SPD > Crit Rate > Crit DMG → SPD > Break Effect > Crit Rate > Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Boothill"
+       }
+      },
+      {
+       "text": "Team: Blade Break Team → Boothill Super Break Team (Fugue, The Dahlia, Dan Heng • Permansor Terrae / Lingsha)",
+       "ref": {
+        "kind": "character",
+        "name": "Boothill"
+       }
+      },
+      {
+       "text": "Team: Boothill Super Break Team → Boothill Double Break Support Team (Fugue, Ruan Mei, The Dahlia)",
+       "ref": {
+        "kind": "character",
+        "name": "Boothill"
+       }
+      },
+      {
+       "text": "Substat priority: Crit DMG > SPD > HP% / DEF% > Effect RES% → SPD > Crit DMG > HP% / DEF% > Effect RES%",
+       "ref": {
+        "kind": "character",
+        "name": "Bronya"
+       }
+      },
+      {
+       "text": "Team: Bronya Generalist Team → Bronya Himeko Nova Team (Himeko • Nova, Sunday, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Bronya"
+       }
+      },
+      {
+       "text": "Team: Bronya Break Team → Bronya Phainon Team (Phainon, Robin, Tribbie)",
+       "ref": {
+        "kind": "character",
+        "name": "Bronya"
+       }
+      },
+      {
+       "text": "Body main stat: Crit DMG → Crit DMG / HP%",
+       "ref": {
+        "kind": "character",
+        "name": "Castorice"
+       }
+      },
+      {
+       "text": "Substat priority: HP% > Crit Rate > Crit DMG > HP → Crit Rate > Crit DMG > HP% > HP",
+       "ref": {
+        "kind": "character",
+        "name": "Castorice"
+       }
+      },
+      {
+       "text": "Team: Castorice Dual-DPS Team → Castorice Summeretto Team (Evernight, Robin • Summeretto, Hyacine)",
+       "ref": {
+        "kind": "character",
+        "name": "Castorice"
+       }
+      },
+      {
+       "text": "Light cones: Epoch Etched in Golden Blood / Flowing Nightglow / A Grounded Ascent → Epoch Etched in Golden Blood / Flowing Nightglow / A Grounded Ascent / The Forever Victual",
+       "ref": {
+        "kind": "character",
+        "name": "Cerydra"
+       }
+      },
+      {
+       "text": "Rope main stat: ATK% / Energy Regen → Energy Regen / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Cerydra"
+       }
+      },
+      {
+       "text": "Substat priority: ATK% > SPD > Crit DMG > ATK → SPD > ATK% > ATK > HP% / DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "Cerydra"
+       }
+      },
+      {
+       "text": "Team: Cerydra Generalist Team → Cerydra Phainon Team (Phainon, Cyrene, Robin • Summeretto)",
+       "ref": {
+        "kind": "character",
+        "name": "Cerydra"
+       }
+      },
+      {
+       "text": "Relic set: Pioneer Diver of Dead Waters → Messenger Traversing Hackerspace / Sacerdos' Relived Ordeal / Pioneer Diver of Dead Waters",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Planar set: Firmament Frontline: Glamoth → Lushaka, the Sunken Seas / Penacony, Land of the Dreams / Firmament Frontline: Glamoth",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Body main stat: Crit DMG → Effect Hit Rate / Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Rope main stat: ATK% → Energy Regen / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Substat priority: SPD > Crit DMG > Effect Hit% > Crit Rate → SPD > Effect Hit% > Crit Rate > Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Team: Cipher Acheron Team → Cipher Acheron Team (Acheron, Mortenax Blade, Hyacine)",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Team: Cipher Follow-Up Attack Team → Cipher Himeko Nova Team (Himeko • Nova, Sunday, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Team: Cipher Quantum Team → Cipher Quantum Team (Archer, Sparkle, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Cipher"
+       }
+      },
+      {
+       "text": "Relic set: Wavestrider Captain → Poet of Mourning Collapse",
+       "ref": {
+        "kind": "character",
+        "name": "Clara"
+       }
+      },
+      {
+       "text": "Sphere main stat: Physical DMG Boost → Physical DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Clara"
+       }
+      },
+      {
+       "text": "Rope main stat: ATK% / Energy Regen → ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Clara"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > ATK% > ATK → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Clara"
+       }
+      },
+      {
+       "text": "Team: Clara Follow-up Attack Team → Clara Mortenax Team (Mortenax Blade, Robin • Summeretto, Tribbie)",
+       "ref": {
+        "kind": "character",
+        "name": "Clara"
+       }
+      },
+      {
+       "text": "Relic set: Sacerdos' Relived Ordeal / Messenger Traversing Hackerspace → Sacerdos' Relived Ordeal / Messenger Traversing Hackerspace / World-Remaking Deliverer",
+       "ref": {
+        "kind": "character",
+        "name": "Cyrene"
+       }
+      },
+      {
+       "text": "Planar set: Sprightly Vonwacq → Sprightly Vonwacq / Amphoreus, The Eternal Land",
+       "ref": {
+        "kind": "character",
+        "name": "Cyrene"
+       }
+      },
+      {
+       "text": "Substat priority: SPD > HP% > Crit DMG > Crit Rate → SPD > Crit Rate > Crit DMG > HP%",
+       "ref": {
+        "kind": "character",
+        "name": "Cyrene"
+       }
+      },
+      {
+       "text": "Light cones: In the Night / Sleep Like the Dead / Cruising in the Stellar Sea → In the Night / Swordplay / Only Silence Remains / Cruising in the Stellar Sea",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng"
+       }
+      },
+      {
+       "text": "Planar set: Firmament Frontline: Glamoth → Rutilant Arena / Firmament Frontline: Glamoth",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng"
+       }
+      },
+      {
+       "text": "Sphere main stat: Wind DMG Boost → Wind DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng"
+       }
+      },
+      {
+       "text": "Substat priority: Crit DMG > Crit Rate > SPD > ATK% → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng"
+       }
+      },
+      {
+       "text": "Relic set: Wastelander of Banditry Desert → The Edacious Heretic",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng • Imbibitor Lunae"
+       }
+      },
+      {
+       "text": "Feet main stat: SPD / ATK% → ATK% / SPD",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng • Imbibitor Lunae"
+       }
+      },
+      {
+       "text": "Sphere main stat: Imaginary DMG Boost → Imaginary DMG Boost / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng • Imbibitor Lunae"
+       }
+      },
+      {
+       "text": "Team: Dan Heng - Imbibitor Lunae Hypercarry Team → Imbibitor Lunae Hypercarry Team (Sparkle, Robin • Summeretto, Huohuo)",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng • Imbibitor Lunae"
+       }
+      },
+      {
+       "text": "Team: Dan Heng - Imbibitor Lunae Mono-Imaginary Team → Imbibitor Lunae Sunday Team (Sparkle, Sunday, Huohuo / Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Dan Heng • Imbibitor Lunae"
+       }
+      },
+      {
+       "text": "Weekly review: 15 builds checked against Game8 and Prydwen (Asta to Dan Heng • Imbibitor Lunae); where they disagreed, Prydwen's pick was used"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "version": "4.7.0",
    "sections": [
