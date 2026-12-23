@@ -1,34 +1,105 @@
 {
   "_about": "Recommended teams and characters for the endgame phases, written by hand from public guides (the game data has none). Key: '<mode>:<phase id>' as in endgame_data.json (memory, story, boss, peak). 'for' names the part of the phase: 'First half', 'Second half', 'Starward Mode' or an Anomaly Arbitration stage name; leave it out for the whole phase. Character names as in game_data.json; teamMembers accept the same forms as character_builds.json (e.g. 'Trailblazer (Elation)'). The website also suggests teams from the character guides automatically, by the weaknesses of each half.",
   "phases": {
-    "memory:1036": {
+    "memory:1037": {
       "source": {
-        "name": "GameMarket",
-        "url": "https://gamemarket.gg/news/honkai-star-rail/how-to-clear-hsr-memory-of-chaos-survival-of-the-fittest-stage-12"
+        "name": "BitTopup",
+        "url": "https://bittopup.com/article/hsr-moc-echo-of-darkness-teams-node-3-ellen"
       },
       "picks": [
         {
           "for": "First half",
           "characters": [
+            "Himeko • Nova",
             "Firefly",
-            "Feixiao",
-            "Anaxa"
+            "Saber",
+            "Gilgamesh"
           ],
-          "note": "Fire and Wind hit every enemy here. Pair one of these damage dealers with a support and a sustain."
+          "note": "Swarm Nightmare's side is weak to Physical and Fire. Fire carries like Himeko • Nova or Firefly with a Break team clear it fastest."
         },
         {
           "for": "Second half",
           "characters": [
-            "Archer",
             "Castorice",
-            "Seele",
-            "Dan Heng • Imbibitor Lunae",
-            "Dr. Ratio"
+            "Evernight",
+            "Acheron",
+            "Archer"
           ],
-          "note": "Quantum and Imaginary break the Pegasus, the Gryphon and Yabuli; any of these carries works as the main damage dealer."
+          "note": "The Giver's side is weak to Ice and Lightning. Remembrance teams with Castorice and Evernight are the most common pick here."
+        },
+        {
+          "for": "Starward Mode",
+          "characters": [
+            "Silver Wolf LV.999",
+            "Sparxie",
+            "Evanescia",
+            "Aeon ★ Aha"
+          ],
+          "note": "King Pom-Pom and his summons are weak to Fire and Imaginary and keep healing while corroded, so lower their max HP before trying to finish them. Elation teams with Aha do best here."
         }
       ],
-      "teams": []
+      "teams": [
+        {
+          "name": "Himeko • Nova",
+          "for": "First half",
+          "members": [
+            "Himeko • Nova",
+            "Sparkle",
+            "Sunday",
+            "Dan Heng • Permansor Terrae"
+          ]
+        },
+        {
+          "name": "Firefly",
+          "for": "First half",
+          "members": [
+            "Firefly",
+            "Fugue",
+            "The Dahlia",
+            "Lingsha"
+          ]
+        },
+        {
+          "name": "Castorice",
+          "for": "Second half",
+          "members": [
+            "Castorice",
+            "Evernight",
+            "Cyrene",
+            "Hyacine"
+          ]
+        },
+        {
+          "name": "Acheron",
+          "for": "Second half",
+          "members": [
+            "Acheron",
+            "Ashveil",
+            "Mortenax Blade",
+            "Hyacine"
+          ]
+        },
+        {
+          "name": "Silver Wolf LV.999",
+          "for": "Starward Mode",
+          "members": [
+            "Silver Wolf LV.999",
+            "Aeon ★ Aha",
+            "Yao Guang",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Sparxie",
+          "for": "Starward Mode",
+          "members": [
+            "Sparxie",
+            "Aeon ★ Aha",
+            "Yao Guang",
+            "Pearl"
+          ]
+        }
+      ]
     },
     "boss:3022": {
       "source": {

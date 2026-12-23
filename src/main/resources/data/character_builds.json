@@ -1326,6 +1326,16 @@
         "name": "Pioneer Diver of Dead Waters",
         "description": "2-pc: Increases DMG dealt to enemies with debuff by 12%. 4-pc: Increases CRIT Rate by 4%. The wearer deals 8%/12% increased CRIT DMG to enemies with at least 2/3 debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by 100%, lasting for 1 turn(s).",
         "priority": 1
+      },
+      {
+        "name": "Wastelander of Banditry Desert",
+        "description": "2-pc: Increases Imaginary DMG by 10%. 4-pc: When dealing DMG to debuffed enemy targets, the wearer has their CRIT Rate increased by 10%. And when they deal DMG to Imprisoned enemy targets, their CRIT DMG increases by 20%.",
+        "priority": 2
+      },
+      {
+        "name": "The Ashblazing Grand Duke",
+        "description": "2-pc: Increases follow-up attack DMG by 20%. 4-pc: When the wearer uses follow-up attacks against the target enemy, increase the wearer's ATK by 6% for every time the follow-up attack deals DMG. This effect can stack for a maximum of 8 times and lasts for 3 turns. This effect is removed the next time the wearer uses a follow-up attack.",
+        "priority": 3
       }
     ],
     "planarSets": [
@@ -1333,16 +1343,26 @@
         "name": "Duran, Dynasty of Running Wolves",
         "description": "When allies use follow-up attacks, the wearer gains 1 stack of Merit, stacking up to 5 times. Each stack of Merit increases the DMG dealt by the wearer's follow-up attacks by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%.",
         "priority": 1
+      },
+      {
+        "name": "Izumo Gensei and Takama Divine Realm",
+        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one other ally follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+        "priority": 2
+      },
+      {
+        "name": "Firmament Frontline: Glamoth",
+        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
       "feet": "SPD / ATK%",
-      "sphere": "Imaginary DMG Boost",
+      "sphere": "Imaginary DMG Boost / ATK%",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit DMG", "Crit Rate", "ATK%", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "70% or above (outside of combat)"},
@@ -1396,6 +1416,11 @@
         "name": "The Wind-Soaring Valorous",
         "description": "2-pc: ATK increases by 12%. 4-pc: Increases the wearer's CRIT Rate by 6%. After the wearer uses a follow-up attack, increases the DMG dealt by their Ultimate by 30%, lasting for 1 turn(s).",
         "priority": 1
+      },
+      {
+        "name": "The Ashblazing Grand Duke",
+        "description": "2-pc: Increases follow-up attack DMG by 20%. 4-pc: When the wearer uses follow-up attacks against the target enemy, increase the wearer's ATK by 6% for every time the follow-up attack deals DMG. This effect can stack for a maximum of 8 times and lasts for 3 turns. This effect is removed the next time the wearer uses a follow-up attack.",
+        "priority": 2
       }
     ],
     "planarSets": [
@@ -1403,16 +1428,26 @@
         "name": "Duran, Dynasty of Running Wolves",
         "description": "When allies use follow-up attacks, the wearer gains 1 stack of Merit, stacking up to 5 times. Each stack of Merit increases the DMG dealt by the wearer's follow-up attacks by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%.",
         "priority": 1
+      },
+      {
+        "name": "Izumo Gensei and Takama Divine Realm",
+        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one other ally follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+        "priority": 2
+      },
+      {
+        "name": "Inert Salsotto",
+        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 50% or higher, the wearer's Ultimate and follow-up attack DMG increases by 15%.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "SPD",
+      "feet": "SPD / ATK%",
       "sphere": "Wind DMG Boost / ATK%",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "70-80%+"},
@@ -1461,6 +1496,11 @@
         "name": "Iron Cavalry Against the Scourge",
         "description": "2-pc: Increases Break Effect by 16%. 4-pc: If the wearer's Break Effect is 150% or higher, ignores 10% of the enemy target's DEF when dealing Break DMG to them. When the wearer's Break Effect is 250% or higher, the Super Break DMG they deal to enemy targets additionally ignores 15% of the targets' DEF.",
         "priority": 1
+      },
+      {
+        "name": "Thief of Shooting Meteor",
+        "description": "2-pc: Increases Break Effect by 16%. 4-pc: Increases the wearer's Break Effect by 16%. After the wearer inflicts Weakness Break on an enemy, regenerates 3 Energy.",
+        "priority": 2
       }
     ],
     "planarSets": [
@@ -1468,6 +1508,11 @@
         "name": "Forge of the Kalpagni Lantern",
         "description": "Increases the wearer's SPD by 6%. When the wearer hits an enemy target that has Fire Weakness, the wearer's Break Effect increases by 40%, lasting for 1 turn(s).",
         "priority": 1
+      },
+      {
+        "name": "Talia: Kingdom of Banditry",
+        "description": "Increases the wearer's Break Effect by 16%. When the wearer's SPD reaches 145 or higher, the wearer's Break effect increases by an extra 20%.",
+        "priority": 2
       }
     ],
     "mainStats": {
@@ -1477,7 +1522,7 @@
       "rope": "Break Effect"
     },
     "subStats": {
-      "priority": ["Break Effect", "ATK%", "SPD", "ATK"]
+      "priority": ["SPD", "Break Effect", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "Break Effect", "value": "360% or above (during combat)"},
@@ -1522,31 +1567,37 @@
     ],
     "relicSets": [
       {
-        "name": "Longevous Disciple",
-        "description": "2-pc: Increases Max HP by 12%.",
+        "name": "Warrior Goddess of Sun and Thunder",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer and their memosprite provide healing to ally targets aside from themselves, the wearer gains \"Gentle Rain,\" which can be triggered up to 1 time per turn, lasting for 2 turns. When the wearer has \"Gentle Rain,\" increases SPD by 6%, and increases all allies' CRIT DMG by 15%. This effect cannot be stacked.",
         "priority": 1
       },
-      {
-        "name": "Guard of Wuthering Snow",
-        "description": "2-pc: Reduces DMG taken by 8%.",
-        "priority": 1
-      }
+      {"name": "Longevous Disciple", "description": "2-pc: Increases Max HP by 12%.", "priority": 2}
     ],
     "planarSets": [
       {
         "name": "Broken Keel",
         "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
         "priority": 1
+      },
+      {
+        "name": "Fleet of the Ageless",
+        "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
+        "priority": 2
+      },
+      {
+        "name": "Penacony, Land of the Dreams",
+        "description": "Increases wearer's Energy Regeneration Rate by 5%. Increases DMG by 10% for all other allies that are of the same Type as the wearer.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "HP%",
       "feet": "SPD",
       "sphere": "HP%",
-      "rope": "Energy Regen / HP%"
+      "rope": "Energy Regeneration Rate"
     },
     "subStats": {
-      "priority": ["HP%", "SPD", "Effect RES", "DEF%"]
+      "priority": ["SPD", "HP%", "DEF%", "Effect RES"]
     },
     "recommendedStats": [
       {"stat": "HP", "value": "7000 or above"},
@@ -1597,21 +1648,31 @@
     ],
     "relicSets": [
       {
-        "name": "Thief of Shooting Meteor",
-        "description": "2-pc: Increases Break Effect by 16%.",
+        "name": "Iron Cavalry Against the Scourge",
+        "description": "2-pc: Increases Break Effect by 16%. 4-pc: If the wearer's Break Effect is 150% or higher, ignores 10% of the enemy target's DEF when dealing Break DMG to them. When the wearer's Break Effect is 250% or higher, the Super Break DMG they deal to enemy targets additionally ignores 15% of the targets' DEF.",
         "priority": 1
       },
       {
-        "name": "Iron Cavalry Against the Scourge",
-        "description": "2-pc: Increases Break Effect by 16%.",
-        "priority": 1
+        "name": "Thief of Shooting Meteor",
+        "description": "2-pc: Increases Break Effect by 16%. 4-pc: Increases the wearer's Break Effect by 16%. After the wearer inflicts Weakness Break on an enemy, regenerates 3 Energy.",
+        "priority": 2
       }
     ],
     "planarSets": [
       {
+        "name": "Subspace ASC Center",
+        "description": "Increases the wearer's SPD by 6%. When the wearer's SPD reaches 145 or higher, increases all allies' Break Effect by 18% after entering combat. This effect cannot stack.",
+        "priority": 1
+      },
+      {
+        "name": "Forge of the Kalpagni Lantern",
+        "description": "Increases the wearer's SPD by 6%. When the wearer hits an enemy target that has Fire Weakness, the wearer's Break Effect increases by 40%, lasting for 1 turn(s).",
+        "priority": 2
+      },
+      {
         "name": "Talia: Kingdom of Banditry",
         "description": "Increases the wearer's Break Effect by 16%. When the wearer's SPD reaches 145 or higher, the wearer's Break effect increases by an extra 20%.",
-        "priority": 1
+        "priority": 3
       }
     ],
     "mainStats": {
@@ -1621,7 +1682,7 @@
       "rope": "Break Effect / Energy Regen"
     },
     "subStats": {
-      "priority": ["Break Effect", "SPD", "Effect Hit%", "Effect RES"]
+      "priority": ["Effect Hit%", "Break Effect", "SPD", "HP%"]
     },
     "recommendedStats": [
       {"stat": "Break Effect", "value": "220% or above (during combat)"},
@@ -1666,21 +1727,22 @@
     ],
     "relicSets": [
       {
-        "name": "Passerby of Wandering Cloud",
-        "description": "2-pc: Increases Outgoing Healing by 10%.",
+        "name": "Warrior Goddess of Sun and Thunder",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer and their memosprite provide healing to ally targets aside from themselves, the wearer gains \"Gentle Rain,\" which can be triggered up to 1 time per turn, lasting for 2 turns. When the wearer has \"Gentle Rain,\" increases SPD by 6%, and increases all allies' CRIT DMG by 15%. This effect cannot be stacked.",
         "priority": 1
       },
-      {
-        "name": "Messenger Traversing Hackerspace",
-        "description": "2-pc: Increases SPD by 6%.",
-        "priority": 1
-      }
+      {"name": "Messenger Traversing Hackerspace", "description": "2-pc: Increases SPD by 6%.", "priority": 2}
     ],
     "planarSets": [
       {
         "name": "Forge of the Kalpagni Lantern",
         "description": "Increases the wearer's SPD by 6%. When the wearer hits an enemy target that has Fire Weakness, the wearer's Break Effect increases by 40%, lasting for 1 turn(s).",
         "priority": 1
+      },
+      {
+        "name": "Talia: Kingdom of Banditry",
+        "description": "Increases the wearer's Break Effect by 16%. When the wearer's SPD reaches 145 or higher, the wearer's Break effect increases by an extra 20%.",
+        "priority": 2
       }
     ],
     "mainStats": {
@@ -1690,7 +1752,7 @@
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["Break Effect", "SPD", "HP%", "Effect RES"]
+      "priority": ["SPD", "Break Effect", "Effect RES", "HP%"]
     },
     "recommendedStats": [
       {"stat": "Break Effect", "value": "150%"},
@@ -1704,19 +1766,19 @@
         "teamMembers": ["Gallagher", "March 7th (Imaginary)", "Trailblazer (Harmony)", "Asta"]
       },
       {
-        "name": "Gallagher Break Effect Team",
-        "description": "Gallagher can work especially well with Supports that can increase the party's Break Effect. Fugue and Ruan Mei can help increase everyone's Break Effect and deal a lot of DMG on a Weakness Broken enemy.",
-        "teamMembers": ["Gallagher", "Firefly", "Fugue", "Ruan Mei"]
+        "name": "Gallagher Super Break Team",
+        "description": "Gallagher heals and spreads his Besotted debuff while Firefly breaks enemies, with Fugue and The Dahlia boosting the Super Break damage.",
+        "teamMembers": ["Gallagher", "Firefly", "Fugue", "The Dahlia"]
       },
       {
-        "name": "Gallagher Generalist Team",
-        "description": "Gallagher can be a great sustain option for DPS characters who perform better against debuffed enemies. Gallagher's debuffs can increase Acheron's Slashed Dream stacks and can provide Dr. Ratio more chances to unleash his Follow-Up Attacks.\n\nGallagher can also be a great sustain for DPS characters that need constant healing. Castorice in particular can benefit from Gallagher's healing, which helps provide healing for her Memosprite Skill.",
-        "teamMembers": ["Gallagher", "Acheron / Castorice", "Jiaoqiu / Trailblazer (Remembrance)", "Pela / Tribbie"]
+        "name": "Gallagher DoT Team",
+        "description": "Kafka, Black Swan and Hysilens stack damage over time, and Gallagher keeps them alive without needing many Skill Points.",
+        "teamMembers": ["Gallagher", "Kafka", "Black Swan", "Hysilens"]
       },
       {
-        "name": "Gallagher Fire-Quantum Team",
-        "description": "This team comp is viable in certain content where the enemy is weak to Quantum but not to Fire. Silver Wolf is a must-have for this team as she can implant the missing Fire Weakness on an enemy.",
-        "teamMembers": ["Gallagher", "Himeko", "Topaz", "Silver Wolf"]
+        "name": "Gallagher Nihility Team",
+        "description": "Acheron leads with Ashveil and Mortenax Blade applying debuffs and extra hits, while Gallagher handles healing.",
+        "teamMembers": ["Gallagher", "Acheron", "Ashveil", "Mortenax Blade"]
       }
     ]
   },
@@ -2881,30 +2943,30 @@
         "priority": 1
       },
       {
-        "name": "Pioneer Diver of Dead Waters",
-        "description": "2-pc: Increases DMG dealt to enemies with debuffs by 12%. 4-pc: Increases CRIT Rate by 4%. The wearer deals 8%/12% increased CRIT DMG to enemies with at least 2/3 debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by 100%, lasting for 1 turn(s).",
+        "name": "Wastelander of Banditry Desert",
+        "description": "2-pc: Increases Imaginary DMG by 10%. 4-pc: When dealing DMG to debuffed enemy targets, the wearer has their CRIT Rate increased by 10%. And when they deal DMG to Imprisoned enemy targets, their CRIT DMG increases by 20%.",
         "priority": 2
       },
       {
         "name": "Iron Cavalry Against the Scourge",
-        "description": "2-pc: Increases Break Effect by 16%. 4-pc: If the wearer's Break Effect is 150% or higher, the Break DMG dealt to the enemy target ignores 10% of their DEF. If the wearer's Break Effect is 250% or higher, the Super Break DMG dealt to the enemy target additionally ignores 15% of their DEF.",
+        "description": "2-pc: Increases Break Effect by 16%. 4-pc: If the wearer's Break Effect is 150% or higher, ignores 10% of the enemy target's DEF when dealing Break DMG to them. When the wearer's Break Effect is 250% or higher, the Super Break DMG they deal to enemy targets additionally ignores 15% of the targets' DEF.",
         "priority": 3
       }
     ],
     "planarSets": [
       {
         "name": "Rutilant Arena",
-        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, DMG dealt by Basic ATK and Skill increases by 20%.",
+        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, the wearer's Basic ATK and Skill DMG increase by 20%.",
         "priority": 1
       },
       {
         "name": "Izumo Gensei and Takama Divine Realm",
-        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one other ally follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
         "priority": 2
       },
       {
-        "name": "Talia: Kingdom of Banditry",
-        "description": "Increases the wearer's Break Effect by 16%. When the wearer's SPD reaches 145 or higher, the wearer's Break Effect increases by an extra 20%.",
+        "name": "Forge of the Kalpagni Lantern",
+        "description": "Increases the wearer's SPD by 6%. When the wearer hits an enemy target that has Fire Weakness, the wearer's Break Effect increases by 40%, lasting for 1 turn(s).",
         "priority": 3
       }
     ],
@@ -2915,7 +2977,7 @@
       "rope": "ATK% (Break Effect for a Break build)"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "70% or more"},
@@ -5243,16 +5305,26 @@
         "name": "Lushaka, the Sunken Seas",
         "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increase the ATK of the first character in the team lineup by 12%.",
         "priority": 1
+      },
+      {
+        "name": "City of Converging Stars",
+        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
+        "priority": 2
+      },
+      {
+        "name": "Penacony, Land of the Dreams",
+        "description": "Increases wearer's Energy Regeneration Rate by 5%. Increases DMG by 10% for all other allies that are of the same Type as the wearer.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "ATK%",
       "feet": "SPD",
       "sphere": "ATK%",
-      "rope": "Energy Regen / ATK%"
+      "rope": "Energy Regeneration Rate"
     },
     "subStats": {
-      "priority": ["SPD", "ATK%", "ATK"]
+      "priority": ["SPD", "ATK%", "ATK", "Effect RES"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "3000 or above"},
@@ -5266,14 +5338,14 @@
         "teamMembers": ["Permansor Terrae", "Yukong", "Asta", "Dan Heng"]
       },
       {
-        "name": "Permansor Terrae Single DPS Team",
-        "description": "Permansor Terrae is best used in a team that focuses on a single DPS, due to him only having one Bondmate at a time. That Bondmate should ideally be able to take multiple turns within a cycle for Permansor Terrae's energy generation.\n\nThe supports must also have ways to make the team take multiple turns within a cycle to fully utilize this team.",
-        "teamMembers": ["Permansor Terrae", "Anaxa", "Sunday", "Cerydra"]
+        "name": "Permansor Terrae with Himeko • Nova",
+        "description": "Permansor Terrae shields and boosts Himeko • Nova, while Sparkle and Sunday speed her up and stack extra buffs for big Ultimate turns.",
+        "teamMembers": ["Dan Heng • Permansor Terrae", "Himeko • Nova", "Sparkle", "Sunday"]
       },
       {
-        "name": "Permansor Terrae DoT Team",
-        "description": "Permansor Terrae can work well with characters that deal DoT damage due to their ATK scaling. The only downside would be the fact that only one character can be his Bondmate when a DoT team usually consists of 2 or more DoT characters.",
-        "teamMembers": ["Permansor Terrae", "Kafka", "Tribbie", "Hysilens"]
+        "name": "Permansor Terrae Archer Team",
+        "description": "Archer and Rin Tohsaka share the damage, with Sparkle refunding Skill Points and Permansor Terrae keeping everyone protected.",
+        "teamMembers": ["Dan Heng • Permansor Terrae", "Archer", "Rin Tohsaka", "Sparkle"]
       }
     ]
   },
@@ -5311,16 +5383,21 @@
         "name": "Bone Collection's Serene Demesne",
         "description": "Increases the wearer's Max HP by 12%. When the wearer's Max HP is 5000 or higher, increases the wearer's and their memosprite's CRIT DMG by 28%.",
         "priority": 1
+      },
+      {
+        "name": "Arcadia of Woven Dreams",
+        "description": "When there are currently more or less than 4 ally targets in battle, each additional/missing ally target increases the wearer and their memosprite's DMG by 9%/12%, up to a maximum of 4/3 stacks.",
+        "priority": 2
       }
     ],
     "mainStats": {
       "body": "Crit DMG",
       "feet": "HP%",
-      "sphere": "Ice DMG Boost",
+      "sphere": "Ice DMG Boost / HP%",
       "rope": "HP% / Energy Regen"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "HP%", "HP"]
+      "priority": ["Crit Rate", "Crit DMG", "HP%", "SPD"]
     },
     "recommendedStats": [
       {"stat": "CRIT Rate", "value": "65% outside of combat"},
@@ -5340,9 +5417,9 @@
         "teamMembers": ["Evernight", "Castorice", "Cyrene", "Hyacine"]
       },
       {
-        "name": "Evernight Main DPS Team",
-        "description": "Evernight can also work amazingly as a standalone DPS. You would still want at least two Remembrance Support units in this team to access the CRIT DMG buff.",
-        "teamMembers": ["Evernight", "Trailblazer (Remembrance)", "Cyrene", "Hyacine"]
+        "name": "Evernight with Cyrene and Robin • Summeretto",
+        "description": "Evernight takes the main damage role, with Cyrene and Robin • Summeretto stacking buffs on her and Hyacine healing.",
+        "teamMembers": ["Evernight", "Cyrene", "Robin • Summeretto", "Hyacine"]
       }
     ]
   },
@@ -6107,26 +6184,31 @@
         "priority": 1
       },
       {
-        "name": "Eagle of Twilight Line",
-        "description": "2-pc: Increases Wind DMG by 10%. 4-pc: After the wearer uses their Ultimate, their action is Advanced Forward by 25%.",
+        "name": "Diviner of Distant Reach",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: Before entering combat, if the wearer's SPD is greater than or equal to 120/160, increases the wearer's CRIT Rate by 10%/18%. When the wearer uses Elation Skill for the first time in each battle, increases all allies' Elation by 10%. This effect cannot stack.",
         "priority": 2
       },
       {
-        "name": "Diviner of Distant Reach",
-        "description": "2-pc: Increases SPD by 6%. 4-pc: Before entering combat, if the wearer's SPD is greater than or equal to 120/160, increases the wearer's CRIT Rate by 10%/18%. When the wearer uses Elation Skill for the first time in each battle, increases all allies' Elation by 10%. This effect cannot stack.",
+        "name": "Warrior Goddess of Sun and Thunder",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer and their memosprite provide healing to ally targets aside from themselves, the wearer gains \"Gentle Rain,\" which can be triggered up to 1 time per turn, lasting for 2 turns. When the wearer has \"Gentle Rain,\" increases SPD by 6%, and increases all allies' CRIT DMG by 15%. This effect cannot be stacked.",
         "priority": 3
       }
     ],
     "planarSets": [
       {
-        "name": "Sprightly Vonwacq",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
         "priority": 1
       },
       {
-        "name": "Broken Keel",
-        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+        "name": "Sprightly Vonwacq",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
         "priority": 2
+      },
+      {
+        "name": "God's Moment of Joy",
+        "description": "Increases the wearer's SPD by 6%. When the wearer's Elation stat reaches 40% or higher, advances the wearer's action by 40% immediately upon entering combat.",
+        "priority": 3
       }
     ],
     "mainStats": {
@@ -6136,7 +6218,7 @@
       "rope": "Energy Regeneration Rate"
     },
     "subStats": {
-      "priority": ["DEF%", "SPD", "Effect RES", "DEF"]
+      "priority": ["SPD", "DEF%", "Effect RES", "DEF"]
     },
     "recommendedStats": [
       {"stat": "SPD", "value": "160 or higher"},
@@ -6206,11 +6288,6 @@
         "name": "Ever-Glorious Magical Girl",
         "description": "2-pc: Increases CRIT DMG by 16%. 4-pc: The Elation DMG dealt by the wearer and their memosprites ignores 10% of targets' DEF. For every 5 accumulated Punchline allies gain, the Elation DMG dealt additionally ignores 1% of targets' DEF, stacking up to 10 time(s).",
         "priority": 1
-      },
-      {
-        "name": "Scholar Lost in Erudition",
-        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Skill and Ultimate by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
-        "priority": 2
       }
     ],
     "planarSets": [
@@ -6218,11 +6295,6 @@
         "name": "Punklorde Stage Zero",
         "description": "Increases the wearer's Elation by 8%. When Elation reaches 40%/80% for the first time in combat, increases the wearer's CRIT DMG by 20%/32%.",
         "priority": 1
-      },
-      {
-        "name": "Izumo Gensei and Takama Divine Realm",
-        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
-        "priority": 2
       }
     ],
     "mainStats": {
@@ -6242,9 +6314,9 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Evanescia Elation Team",
-        "description": "The full Elation core: the Elation Trailblazer and Yao Guang feed Evanescia's Elation Skills while Pearl keeps everyone alive and adds even more Elation. Sparkle, Sunday, Bronya, Tribbie or Tingyun can take a support slot, and Dan Heng • Permansor Terrae, Hyacine or Huohuo can replace Pearl.",
-        "teamMembers": ["Evanescia", "Trailblazer (Elation)", "Yao Guang", "Pearl"]
+        "name": "Evanescia with Aha",
+        "description": "Aha and Yao Guang power up Evanescia's Elation attacks while Pearl keeps the team healthy and adds more Elation.",
+        "teamMembers": ["Evanescia", "Aeon ★ Aha", "Yao Guang", "Pearl"]
       },
       {
         "name": "Evanescia F2P Team",
@@ -6687,6 +6759,11 @@
         "name": "Eagle of Twilight Line",
         "description": "2-pc: Increases Wind DMG by 10%. 4-pc: After the wearer uses their Ultimate, their action is Advanced Forward by 25%.",
         "priority": 2
+      },
+      {
+        "name": "Longevous Disciple",
+        "description": "2-pc: Increases Max HP by 12%. 4-pc: When the wearer is hit or has their HP consumed by an ally, their CRIT Rate increases by 8% for 2 turn(s) and up to 2 stacks.",
+        "priority": 3
       }
     ],
     "planarSets": [
@@ -6724,19 +6801,19 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
+        "name": "Mortenax Blade with Waveflair",
+        "description": "Aventurine • Waveflair and Ashveil deal the damage alongside Mortenax Blade's extra hits, with Hyacine healing the team.",
+        "teamMembers": ["Mortenax Blade", "Aventurine • Waveflair", "Ashveil", "Hyacine"]
+      },
+      {
         "name": "Mortenax Blade with Acheron",
-        "description": "Mortenax Blade's debuffs count for Acheron's Ultimate and Welt adds even more, while Dan Heng • Permansor Terrae shields the team. Archer, Ashveil or The Herta can take Acheron's place, and Sparkle or Robin can replace Welt.",
-        "teamMembers": ["Mortenax Blade", "Acheron", "Welt", "Dan Heng • Permansor Terrae"]
+        "description": "Acheron uses the debuffs from Ashveil and Mortenax Blade to charge her Ultimate quickly, while Hyacine keeps the team alive.",
+        "teamMembers": ["Mortenax Blade", "Acheron", "Ashveil", "Hyacine"]
       },
       {
-        "name": "Mortenax Blade Nihility Team",
-        "description": "An all-out damage version with no sustain: only for content where you can kill quickly. Jiaoqiu, Tribbie, Cipher, Dan Heng • Permansor Terrae or Hyacine fit the last slot for a safer team.",
-        "teamMembers": ["Mortenax Blade", "Acheron", "Welt", "Ashveil"]
-      },
-      {
-        "name": "Mortenax Blade Follow-Up Team",
-        "description": "Ashveil's follow-up attacks with Tribbie's extra damage. Feixiao, Aventurine • Waveflair, Robin, Topaz & Numby, Moze or Cipher can replace Tribbie, and Aventurine or Hyacine can replace Dan Heng • Permansor Terrae.",
-        "teamMembers": ["Mortenax Blade", "Ashveil", "Tribbie", "Dan Heng • Permansor Terrae"]
+        "name": "Mortenax Blade with Himeko • Nova",
+        "description": "Mortenax Blade supports Himeko • Nova together with Welt, and Huohuo heals and refills Energy.",
+        "teamMembers": ["Mortenax Blade", "Himeko • Nova", "Welt", "Huohuo"]
       },
       {
         "name": "Mortenax Blade Beginner Team",
@@ -6792,13 +6869,13 @@
         "priority": 1
       },
       {
-        "name": "Wavestrider Captain",
-        "description": "2-pc: Increases CRIT DMG by 16%. 4-pc: When the wearer becomes the target of another ally target's ability, gains 1 stack of \"Help,\" stacking up to 2 time(s). If there are 2 stack(s) of \"Help\" when the wearer uses their Ultimate, consumes all \"Help\" to increase the wearer's ATK by 48% for 1 turn(s).",
+        "name": "Scholar Lost in Erudition",
+        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Ultimate and Skill by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
         "priority": 2
       },
       {
-        "name": "Scholar Lost in Erudition",
-        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Skill and Ultimate by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "name": "Wavestrider Captain",
+        "description": "2-pc: CRIT DMG increases by 16%. 4-pc: When the wearer is the target of another ally target's ability, gains 1 stack of \"Help,\" stacking up to 2 times. When using Ultimate, if the unit possesses 2 stacks of \"Help,\" consumes all \"Help\" and increases the wearer's ATK by 48%, lasting 1 turn.",
         "priority": 3
       }
     ],
@@ -6822,7 +6899,7 @@
     "mainStats": {
       "body": "Crit Rate",
       "feet": "ATK%",
-      "sphere": "Fire DMG Boost / ATK%",
+      "sphere": "ATK% / Fire DMG Boost",
       "rope": "ATK%"
     },
     "subStats": {
@@ -6838,8 +6915,8 @@
     "teams": [
       {
         "name": "Himeko • Nova Hypercarry",
-        "description": "Two strong supports for Himeko • Nova. Sunday, the Remembrance Trailblazer, Cerydra, Tribbie or Mortenax Blade can replace a support, and Huohuo can replace Dan Heng • Permansor Terrae.",
-        "teamMembers": ["Himeko • Nova", "Robin • Summeretto", "Sparkle", "Dan Heng • Permansor Terrae"]
+        "description": "Sparkle and Sunday speed up Himeko • Nova and keep her Skill Points flowing, while Permansor Terrae shields and boosts her.",
+        "teamMembers": ["Himeko • Nova", "Sparkle", "Sunday", "Dan Heng • Permansor Terrae"]
       },
       {
         "name": "Himeko • Nova with Welt",
@@ -6847,9 +6924,9 @@
         "teamMembers": ["Himeko • Nova", "Welt", "Mortenax Blade", "Huohuo"]
       },
       {
-        "name": "Himeko • Nova Astral Express Team",
-        "description": "The free Remembrance Trailblazer and Welt as supports. Dan Heng • Permansor Terrae can replace Huohuo.",
-        "teamMembers": ["Himeko • Nova", "Trailblazer (Remembrance)", "Welt", "Huohuo"]
+        "name": "Himeko • Nova with Welt and Robin • Summeretto",
+        "description": "Welt slows and weakens enemies for Himeko • Nova, Robin • Summeretto buffs her damage and Permansor Terrae protects the team.",
+        "teamMembers": ["Himeko • Nova", "Robin • Summeretto", "Welt", "Dan Heng • Permansor Terrae"]
       },
       {
         "name": "Himeko • Nova Beginner Team",
@@ -7017,9 +7094,14 @@
         "priority": 1
       },
       {
-        "name": "Scholar Lost in Erudition",
-        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Skill and Ultimate by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "name": "The Ashblazing Grand Duke",
+        "description": "2-pc: Increases follow-up attack DMG by 20%. 4-pc: When the wearer uses follow-up attacks against the target enemy, increase the wearer's ATK by 6% for every time the follow-up attack deals DMG. This effect can stack for a maximum of 8 times and lasts for 3 turns. This effect is removed the next time the wearer uses a follow-up attack.",
         "priority": 2
+      },
+      {
+        "name": "Scholar Lost in Erudition",
+        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Ultimate and Skill by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "priority": 3
       }
     ],
     "planarSets": [
@@ -7029,24 +7111,24 @@
         "priority": 1
       },
       {
-        "name": "Tengoku@Livestream",
-        "description": "Increases the wearer's CRIT DMG by 16%. If 3 or more Skill Points are consumed in the same turn, additionally increases the wearer's CRIT DMG by 32%, lasting for 3 turns.",
+        "name": "City of Converging Stars",
+        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
         "priority": 2
       },
       {
-        "name": "City of Converging Stars",
-        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
+        "name": "Lushaka, the Sunken Seas",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increase the ATK of the first character in the team lineup by 12%.",
         "priority": 3
       }
     ],
     "mainStats": {
       "body": "Crit Rate",
       "feet": "SPD / ATK%",
-      "sphere": "Quantum DMG Boost / ATK%",
+      "sphere": "Quantum DMG Boost",
       "rope": "Energy Regeneration Rate / ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "SPD", "value": "140+ as Sub-DPS (before combat)"},
@@ -7062,9 +7144,9 @@
         "teamMembers": ["Rin Tohsaka", "Archer", "Sparkle", "Dan Heng • Permansor Terrae"]
       },
       {
-        "name": "Rin Tohsaka Main DPS Team",
-        "description": "Rin as the main damage dealer (ATK% Boots and Rope, Tengoku@Livestream). The Remembrance Trailblazer, Tribbie or Robin • Summeretto can replace a support.",
-        "teamMembers": ["Rin Tohsaka", "Sparkle", "Cerydra", "Huohuo"]
+        "name": "Rin Tohsaka with Archer and Huohuo",
+        "description": "Rin Tohsaka and Archer share the damage with Sparkle feeding Skill Points, while Huohuo heals and restores Energy.",
+        "teamMembers": ["Rin Tohsaka", "Archer", "Sparkle", "Huohuo"]
       },
       {
         "name": "Rin Tohsaka Beginner Team",
@@ -7137,13 +7219,13 @@
         "priority": 1
       },
       {
-        "name": "Izumo Gensei and Takama Divine Realm",
-        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+        "name": "City of Converging Stars",
+        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
         "priority": 2
       },
       {
-        "name": "City of Converging Stars",
-        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
+        "name": "Izumo Gensei and Takama Divine Realm",
+        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one other ally follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
         "priority": 3
       }
     ],
@@ -7170,9 +7252,9 @@
         "teamMembers": ["Gilgamesh", "Saber", "Robin • Summeretto", "Huohuo"]
       },
       {
-        "name": "Gilgamesh Follow-Up Team",
-        "description": "Gilgamesh as the main damage dealer with Ashveil and Mortenax Blade attacking alongside him. The Remembrance Trailblazer, Robin, Sunday or Tribbie can take one of their places.",
-        "teamMembers": ["Gilgamesh", "Ashveil", "Mortenax Blade", "Huohuo"]
+        "name": "Gilgamesh with Saber and the Remembrance Trailblazer",
+        "description": "Gilgamesh and Saber deal the damage together, the Remembrance Trailblazer adds buffs and extra hits, and Huohuo heals and restores Energy.",
+        "teamMembers": ["Gilgamesh", "Saber", "Trailblazer (Remembrance)", "Huohuo"]
       },
       {
         "name": "Gilgamesh F2P Team",
