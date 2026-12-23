@@ -5,6 +5,23 @@
    "version": "4.7.0",
    "sections": [
     {
+     "type": "data",
+     "items": [
+      {
+       "text": "New endgame phase: Anomaly Arbitration: Glee and Gloom"
+      },
+      {
+       "text": "New endgame phase: Apocalyptic Shadow: 3024 (from 2027-02-08)"
+      },
+      {
+       "text": "New endgame phase: Memory of Chaos: Lotus of Afterlife (from 2027-01-25)"
+      },
+      {
+       "text": "New endgame phase: Pure Fiction: Painted Mortal Realm (from 2027-01-11)"
+      }
+     ]
+    },
+    {
      "type": "builds",
      "items": [
       {
