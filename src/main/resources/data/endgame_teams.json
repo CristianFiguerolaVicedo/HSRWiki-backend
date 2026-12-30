@@ -120,206 +120,6 @@
       ],
       "teams": []
     },
-    "peak:11": {
-      "source": {
-        "name": "HSR Tier List",
-        "url": "https://hsrtierlist.net/anomaly-arbitration/4-7"
-      },
-      "picks": [
-        {
-          "for": "Knight (I)",
-          "characters": [],
-          "note": "Quantum and Imaginary work best. Every ally loses 500 HP at the start of their turn, so bring steady healing."
-        },
-        {
-          "for": "Knight (II)",
-          "characters": [],
-          "note": "Fire and Lightning work best. Enemies start with 20 stacks that cut the damage they take; each hit removes one, so many small hits help."
-        },
-        {
-          "for": "Knight (III)",
-          "characters": [],
-          "note": "Fire and Ice work best. Toughness can't be reduced and healing is cut by 70%: Break teams and healers are weak here."
-        },
-        {
-          "for": "King in Check",
-          "characters": [],
-          "note": "Fire, Wind and Imaginary work best. Everyone starts at half HP, so a sustain that heals or shields right away matters."
-        }
-      ],
-      "teams": [
-        {
-          "for": "Knight (I)",
-          "name": "Elation (Silver Wolf LV.999)",
-          "members": [
-            "Silver Wolf LV.999",
-            "Sparxie",
-            "Pearl",
-            "Aeon ★ Aha"
-          ]
-        },
-        {
-          "for": "Knight (I)",
-          "name": "Elation (Evanescia)",
-          "members": [
-            "Evanescia",
-            "Yao Guang",
-            "Pearl",
-            "Aeon ★ Aha"
-          ]
-        },
-        {
-          "for": "Knight (I)",
-          "name": "Castorice",
-          "members": [
-            "Castorice",
-            "Hyacine",
-            "Evernight",
-            "Robin • Summeretto"
-          ]
-        },
-        {
-          "for": "Knight (I)",
-          "name": "Himeko • Nova",
-          "members": [
-            "Himeko • Nova",
-            "Robin • Summeretto",
-            "Trailblazer (Remembrance)",
-            "Dan Heng • Permansor Terrae"
-          ]
-        },
-        {
-          "for": "Knight (II)",
-          "name": "Elation (Silver Wolf LV.999)",
-          "members": [
-            "Silver Wolf LV.999",
-            "Sparxie",
-            "Pearl",
-            "Aeon ★ Aha"
-          ]
-        },
-        {
-          "for": "Knight (II)",
-          "name": "Archer",
-          "members": [
-            "Archer",
-            "Sparkle",
-            "Rin Tohsaka",
-            "Huohuo"
-          ]
-        },
-        {
-          "for": "Knight (II)",
-          "name": "Firefly",
-          "members": [
-            "Firefly",
-            "The Dahlia",
-            "Fugue",
-            "Trailblazer (Harmony)"
-          ]
-        },
-        {
-          "for": "Knight (II)",
-          "name": "Phainon",
-          "members": [
-            "Phainon",
-            "Cyrene",
-            "Robin • Summeretto",
-            "Cerydra"
-          ]
-        },
-        {
-          "for": "Knight (III)",
-          "name": "Elation (Evanescia)",
-          "members": [
-            "Evanescia",
-            "Yao Guang",
-            "Pearl",
-            "Aeon ★ Aha"
-          ]
-        },
-        {
-          "for": "Knight (III)",
-          "name": "Saber",
-          "members": [
-            "Saber",
-            "Gilgamesh",
-            "Robin • Summeretto",
-            "Huohuo"
-          ]
-        },
-        {
-          "for": "Knight (III)",
-          "name": "Evernight",
-          "members": [
-            "Evernight",
-            "Cyrene",
-            "Hyacine",
-            "Robin • Summeretto"
-          ]
-        },
-        {
-          "for": "Knight (III)",
-          "name": "Acheron",
-          "members": [
-            "Acheron",
-            "Tribbie",
-            "Mortenax Blade",
-            "Gallagher"
-          ]
-        },
-        {
-          "for": "King in Check",
-          "name": "Elation (Silver Wolf LV.999), buff Supreme Joy",
-          "members": [
-            "Silver Wolf LV.999",
-            "Sparxie",
-            "Aeon ★ Aha",
-            "Pearl"
-          ]
-        },
-        {
-          "for": "King in Check",
-          "name": "Aventurine • Waveflair, buff Supreme Joy",
-          "members": [
-            "Aventurine • Waveflair",
-            "Ashveil",
-            "Aeon ★ Aha",
-            "Dan Heng • Permansor Terrae"
-          ]
-        },
-        {
-          "for": "King in Check",
-          "name": "Himeko • Nova, buff Hammer and Anvil",
-          "members": [
-            "Himeko • Nova",
-            "Robin • Summeretto",
-            "Welt",
-            "Dan Heng • Permansor Terrae"
-          ]
-        },
-        {
-          "for": "King in Check",
-          "name": "Dan Heng • Imbibitor Lunae, buff Hammer and Anvil",
-          "members": [
-            "Dan Heng • Imbibitor Lunae",
-            "Robin • Summeretto",
-            "Sparkle",
-            "Huohuo"
-          ]
-        },
-        {
-          "for": "King in Check",
-          "name": "Acheron, buff Hammer and Anvil",
-          "members": [
-            "Acheron",
-            "Mortenax Blade",
-            "Robin • Summeretto",
-            "Hyacine"
-          ]
-        }
-      ]
-    },
     "story:2028": {
       "source": {
         "name": "GachaFans",
@@ -396,6 +196,236 @@
             "Trailblazer (Elation)",
             "Asta",
             "Huohuo"
+          ]
+        }
+      ]
+    },
+    "boss:3023": {
+      "source": {
+        "name": "Timesaver",
+        "url": "https://timesaver.gg/blog/hsr-apocalyptic-shadow"
+      },
+      "picks": [
+        {
+          "for": "First half",
+          "characters": [
+            "Archer",
+            "Rin Tohsaka",
+            "Sparkle",
+            "Aventurine • Waveflair",
+            "Castorice"
+          ],
+          "note": "Nikador spends your Skill Points against you, but emptying his armor gives some back. Skill Point-hungry Archer teams post the best scores; Elation and Castorice teams also work."
+        },
+        {
+          "for": "Second half",
+          "characters": [
+            "Himeko • Nova",
+            "Acheron",
+            "Firefly"
+          ],
+          "note": "The Ebon Deer calls in summons: clear the Physical/Fire and Ice/Quantum adds first. The buffs favour Himeko • Nova, Acheron and Break teams."
+        },
+        {
+          "for": "Starward Mode",
+          "characters": [
+            "Silver Wolf LV.999",
+            "Aeon ★ Aha",
+            "Evanescia",
+            "Sparxie"
+          ],
+          "note": "SparxiCon's stage is a race against a countdown with side targets to break. One buff is made for Elation, and Elation teams clearly lead the scores."
+        }
+      ],
+      "teams": [
+        {
+          "name": "Archer",
+          "for": "First half",
+          "members": [
+            "Archer",
+            "Sparkle",
+            "Rin Tohsaka",
+            "Trailblazer (Remembrance)"
+          ]
+        },
+        {
+          "name": "Aventurine • Waveflair",
+          "for": "First half",
+          "members": [
+            "Aventurine • Waveflair",
+            "Mortenax Blade",
+            "Ashveil",
+            "Hyacine"
+          ]
+        },
+        {
+          "name": "Castorice",
+          "for": "First half",
+          "members": [
+            "Evernight",
+            "Cyrene",
+            "Hyacine",
+            "Robin • Summeretto"
+          ]
+        },
+        {
+          "name": "Himeko • Nova",
+          "for": "Second half",
+          "members": [
+            "Himeko • Nova",
+            "Robin • Summeretto",
+            "Welt",
+            "Tribbie"
+          ]
+        },
+        {
+          "name": "Acheron",
+          "for": "Second half",
+          "members": [
+            "Acheron",
+            "Mortenax Blade",
+            "Tribbie",
+            "Hyacine"
+          ]
+        },
+        {
+          "name": "Silver Wolf LV.999",
+          "for": "Starward Mode",
+          "members": [
+            "Silver Wolf LV.999",
+            "Aeon ★ Aha",
+            "Yao Guang",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Evanescia",
+          "for": "Starward Mode",
+          "members": [
+            "Evanescia",
+            "Yao Guang",
+            "Pearl",
+            "Aeon ★ Aha"
+          ]
+        },
+        {
+          "name": "Sparxie",
+          "for": "Starward Mode",
+          "members": [
+            "Sparxie",
+            "Yao Guang",
+            "Pearl",
+            "Aeon ★ Aha"
+          ]
+        }
+      ]
+    },
+    "peak:12": {
+      "source": {
+        "name": "All Things How",
+        "url": "https://allthings.how/honkai-star-rail-4-8-anomaly-arbitration/"
+      },
+      "picks": [
+        {
+          "for": "Knight (I)",
+          "characters": [],
+          "note": "Quantum and Lightning work best. Allies lose HP at the start of each turn, so bring a real healer."
+        },
+        {
+          "for": "Knight (II)",
+          "characters": [],
+          "note": "Ice works best. Memosprites lose a lot of CRIT DMG here, and breaking Malefic Ape stops its big attack."
+        },
+        {
+          "for": "Knight (III)",
+          "characters": [],
+          "note": "Physical and Imaginary work best. Elation teams with Silver Wolf LV.999 or Evanescia fit well; clear the lotuses quickly."
+        },
+        {
+          "for": "King in Check",
+          "characters": [],
+          "note": "Physical, Quantum and Imaginary work best against the Divine Skull. Watch which hand to hit and keep damage up to raise the healing cap in phase 2."
+        }
+      ],
+      "teams": [
+        {
+          "name": "Archer",
+          "for": "Knight (I)",
+          "members": [
+            "Archer",
+            "Rin Tohsaka",
+            "Sparkle",
+            "Huohuo"
+          ]
+        },
+        {
+          "name": "Castorice",
+          "for": "Knight (I)",
+          "members": [
+            "Castorice",
+            "Evernight",
+            "Robin • Summeretto",
+            "Hyacine"
+          ]
+        },
+        {
+          "name": "Firefly",
+          "for": "Knight (II)",
+          "members": [
+            "Firefly",
+            "The Dahlia",
+            "Fugue",
+            "Lingsha"
+          ]
+        },
+        {
+          "name": "Silver Wolf LV.999",
+          "for": "Knight (III)",
+          "members": [
+            "Silver Wolf LV.999",
+            "Yao Guang",
+            "Aeon ★ Aha",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Evanescia",
+          "for": "Knight (III)",
+          "members": [
+            "Evanescia",
+            "Yao Guang",
+            "Aeon ★ Aha",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Silver Wolf LV.999",
+          "for": "King in Check",
+          "members": [
+            "Silver Wolf LV.999",
+            "Yao Guang",
+            "Aeon ★ Aha",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Evanescia",
+          "for": "King in Check",
+          "members": [
+            "Evanescia",
+            "Yao Guang",
+            "Aeon ★ Aha",
+            "Pearl"
+          ]
+        },
+        {
+          "name": "Castorice",
+          "for": "King in Check",
+          "members": [
+            "Castorice",
+            "Evernight",
+            "Robin • Summeretto",
+            "Hyacine"
           ]
         }
       ]

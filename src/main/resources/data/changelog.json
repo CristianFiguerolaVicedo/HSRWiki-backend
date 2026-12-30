@@ -1,6 +1,453 @@
 {
  "entries": [
   {
+   "date": "2026-12-30",
+   "version": "4.7.0",
+   "sections": [
+    {
+     "type": "builds",
+     "items": [
+      {
+       "text": "Light cones: Rise and Sing / Memory's Curtain Never Falls / The Story's Next Page / Time Waits for No One / Long May Rainbows Adorn the Sky / To Evernight's Stars → Rise and Sing / Memory's Curtain Never Falls / The Story's Next Page / Long May Rainbows Adorn the Sky / Victory In a Blink",
+       "ref": {
+        "kind": "character",
+        "name": "Robin • Summeretto"
+       }
+      },
+      {
+       "text": "Relic set: World-Remaking Deliverer / Sacerdos' Relived Ordeal / Diviner of Distant Reach → World-Remaking Deliverer / Messenger Traversing Hackerspace",
+       "ref": {
+        "kind": "character",
+        "name": "Robin • Summeretto"
+       }
+      },
+      {
+       "text": "Planar set: Amphoreus, The Eternal Land / Sprightly Vonwacq / Lushaka, the Sunken Seas → Amphoreus, The Eternal Land / Lushaka, the Sunken Seas / Sprightly Vonwacq / Fleet of the Ageless",
+       "ref": {
+        "kind": "character",
+        "name": "Robin • Summeretto"
+       }
+      },
+      {
+       "text": "Substat priority: HP% > SPD > Crit Rate > Crit DMG → SPD > HP% > Crit Rate > Crit DMG",
+       "ref": {
+        "kind": "character",
+        "name": "Robin • Summeretto"
+       }
+      },
+      {
+       "text": "Team: Summeretto ATK Team → Summeretto with Himeko • Nova (Himeko • Nova, Sunday, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Robin • Summeretto"
+       }
+      },
+      {
+       "text": "Light cones: Welcome to the Cosmic City / A Little Getaway / Today's Good Luck / Mushy Shroomy's Adventures / Tomorrow, Together → Welcome to the Cosmic City / Mushy Shroomy's Adventures / Today's Good Luck / See You at the World's End! / A Little Getaway",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf LV.999"
+       }
+      },
+      {
+       "text": "Team: Silver Wolf LV.999 Elation Team → Silver Wolf LV.999 with Aha (Aeon ★ Aha, Yao Guang, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "Silver Wolf LV.999"
+       }
+      },
+      {
+       "text": "Light cones: Dazzled by a Flowery World / A Little Getaway / Today's Good Luck / Mushy Shroomy's Adventures / Tomorrow, Together → Dazzled by a Flowery World / Mushy Shroomy's Adventures / Today's Good Luck / Tomorrow, Together",
+       "ref": {
+        "kind": "character",
+        "name": "Sparxie"
+       }
+      },
+      {
+       "text": "Planar set: Tengoku@Livestream / Rutilant Arena → Tengoku@Livestream / Izumo Gensei and Takama Divine Realm / The Wondrous BananAmusement Park",
+       "ref": {
+        "kind": "character",
+        "name": "Sparxie"
+       }
+      },
+      {
+       "text": "Feet main stat: ATK% / SPD → ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Sparxie"
+       }
+      },
+      {
+       "text": "Team: Sparxie Hypercarry → Sparxie Double Elation (Silver Wolf LV.999, Aeon ★ Aha, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "Sparxie"
+       }
+      },
+      {
+       "text": "Light cones: Elation Brimming With Blessings / When She Decided to See / Mushy Shroomy's Adventures / Today's Good Luck / Tomorrow, Together → Elation Brimming With Blessings / Mushy Shroomy's Adventures / Tomorrow, Together / See You at the World's End! / Today's Good Luck",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Relic set: Diviner of Distant Reach / Eagle of Twilight Line / Sacerdos' Relived Ordeal → Dreamlit Actor / Diviner of Distant Reach / Eagle of Twilight Line / Messenger Traversing Hackerspace",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Planar set: Lushaka, the Sunken Seas / Sprightly Vonwacq / Izumo Gensei and Takama Divine Realm → Sprightly Vonwacq / City of Converging Stars / Broken Keel / Lushaka, the Sunken Seas",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Body main stat: Crit Rate / ATK% → Crit Rate / HP% / DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Sphere main stat: ATK% / HP% → HP% / DEF% / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Substat priority: SPD > ATK% > Crit DMG > Crit Rate → SPD > Crit Rate > Crit DMG > HP%",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Team: Elation Trailblazer with Sparxie → Elation Trailblazer with Evanescia (Evanescia, Yao Guang, Huohuo)",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Team: Elation Trailblazer with Evanescia → Elation Trailblazer with Silver Wolf LV.999 (Silver Wolf LV.999, Yao Guang, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Team: Elation Trailblazer with Aventurine • Waveflair → Elation Trailblazer with Evanescia and Pearl (Evanescia, Yao Guang, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "TrailblazerElation#F"
+       }
+      },
+      {
+       "text": "Light cones: When She Decided to See / Mushy Shroomy's Adventures / Today's Good Luck / Sneering → When She Decided to See / Mushy Shroomy's Adventures / Tomorrow, Together / Elation Brimming With Blessings / Today's Good Luck",
+       "ref": {
+        "kind": "character",
+        "name": "Yao Guang"
+       }
+      },
+      {
+       "text": "Relic set: Diviner of Distant Reach / Warrior Goddess of Sun and Thunder → Diviner of Distant Reach / Messenger Traversing Hackerspace",
+       "ref": {
+        "kind": "character",
+        "name": "Yao Guang"
+       }
+      },
+      {
+       "text": "Body main stat: Crit Rate → Crit DMG / Crit Rate",
+       "ref": {
+        "kind": "character",
+        "name": "Yao Guang"
+       }
+      },
+      {
+       "text": "Team: Yao Guang with Evanescia → Yao Guang with Silver Wolf LV.999 and Aha (Silver Wolf LV.999, Aeon ★ Aha, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "Yao Guang"
+       }
+      },
+      {
+       "text": "Team: Yao Guang Generalist Team → Yao Guang with Evanescia and Aha (Evanescia, Aeon ★ Aha, Pearl)",
+       "ref": {
+        "kind": "character",
+        "name": "Yao Guang"
+       }
+      },
+      {
+       "text": "Light cones: Upon the First Echo of \"Aha\" / Mushy Shroomy's Adventures / Elation Brimming With Blessings / Tomorrow, Together → Upon the First Echo of \"Aha\" / Mushy Shroomy's Adventures / Tomorrow, Together / Elation Brimming With Blessings",
+       "ref": {
+        "kind": "character",
+        "name": "Aeon ★ Aha"
+       }
+      },
+      {
+       "text": "Planar set: God's Moment of Joy / Sprightly Vonwacq → God's Moment of Joy / Broken Keel",
+       "ref": {
+        "kind": "character",
+        "name": "Aeon ★ Aha"
+       }
+      },
+      {
+       "text": "Relic set: Knight of Purity Palace → Self-Enshrouded Recluse / Knight of Purity Palace",
+       "ref": {
+        "kind": "character",
+        "name": "Gepard"
+       }
+      },
+      {
+       "text": "Planar set: Belobog of the Architects → Broken Keel / Fleet of the Ageless / Belobog of the Architects",
+       "ref": {
+        "kind": "character",
+        "name": "Gepard"
+       }
+      },
+      {
+       "text": "Body main stat: Effect Hit% / DEF% → DEF%",
+       "ref": {
+        "kind": "character",
+        "name": "Gepard"
+       }
+      },
+      {
+       "text": "Substat priority: DEF% > SPD > Effect Hit% > Effect RES% → SPD > DEF% > HP% > Effect RES%",
+       "ref": {
+        "kind": "character",
+        "name": "Gepard"
+       }
+      },
+      {
+       "text": "Relic set: Prisoner in Deep Confinement → Messenger Traversing Hackerspace / Prisoner in Deep Confinement",
+       "ref": {
+        "kind": "character",
+        "name": "Guinaifen"
+       }
+      },
+      {
+       "text": "Planar set: Revelry by the Sea → Fleet of the Ageless / Broken Keel / Penacony, Land of the Dreams",
+       "ref": {
+        "kind": "character",
+        "name": "Guinaifen"
+       }
+      },
+      {
+       "text": "Body main stat: Effect Hit% / ATK% → ATK% / Effect Hit%",
+       "ref": {
+        "kind": "character",
+        "name": "Guinaifen"
+       }
+      },
+      {
+       "text": "Relic set: Messenger Traversing Hackerspace → Messenger Traversing Hackerspace / Sacerdos' Relived Ordeal",
+       "ref": {
+        "kind": "character",
+        "name": "Hanya"
+       }
+      },
+      {
+       "text": "Planar set: Fleet of the Ageless → Broken Keel / Fleet of the Ageless / Penacony, Land of the Dreams",
+       "ref": {
+        "kind": "character",
+        "name": "Hanya"
+       }
+      },
+      {
+       "text": "Relic set: Hunter of Glacial Forest → The Ashblazing Grand Duke / Scholar Lost in Erudition / Hunter of Glacial Forest",
+       "ref": {
+        "kind": "character",
+        "name": "Herta"
+       }
+      },
+      {
+       "text": "Planar set: Sigonia, the Unclaimed Desolation → Sigonia, the Unclaimed Desolation / Duran, Dynasty of Running Wolves / Inert Salsotto",
+       "ref": {
+        "kind": "character",
+        "name": "Herta"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > ATK% > SPD → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Herta"
+       }
+      },
+      {
+       "text": "Light cones: Before Dawn / Night on the Milky Way / Eternal Calculus → After the Charmony Fall / Night on the Milky Way / Before Dawn / Eternal Calculus",
+       "ref": {
+        "kind": "character",
+        "name": "Himeko"
+       }
+      },
+      {
+       "text": "Planar set: Firmament Frontline: Glamoth → Sigonia, the Unclaimed Desolation / Duran, Dynasty of Running Wolves / Inert Salsotto",
+       "ref": {
+        "kind": "character",
+        "name": "Himeko"
+       }
+      },
+      {
+       "text": "Feet main stat: SPD → ATK% / SPD",
+       "ref": {
+        "kind": "character",
+        "name": "Himeko"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > ATK% > SPD → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Himeko"
+       }
+      },
+      {
+       "text": "Relic set: Pioneer Diver of Dead Waters → Pioneer Diver of Dead Waters / Scholar Lost in Erudition",
+       "ref": {
+        "kind": "character",
+        "name": "Hook"
+       }
+      },
+      {
+       "text": "Planar set: Rutilant Arena → Firmament Frontline: Glamoth / Rutilant Arena / Space Sealing Station",
+       "ref": {
+        "kind": "character",
+        "name": "Hook"
+       }
+      },
+      {
+       "text": "Feet main stat: ATK% / SPD → SPD / ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Hook"
+       }
+      },
+      {
+       "text": "Substat priority: Crit Rate > Crit DMG > SPD > ATK% → SPD > Crit Rate > Crit DMG > ATK%",
+       "ref": {
+        "kind": "character",
+        "name": "Hook"
+       }
+      },
+      {
+       "text": "Light cones: Night of Fright / Post-Op Conversation / Time Waits for No One → Night of Fright / Post-Op Conversation / Shared Feeling / Quid Pro Quo",
+       "ref": {
+        "kind": "character",
+        "name": "Huohuo"
+       }
+      },
+      {
+       "text": "Relic set: Messenger Traversing Hackerspace → Warrior Goddess of Sun and Thunder / Messenger Traversing Hackerspace / Passerby of Wandering Cloud",
+       "ref": {
+        "kind": "character",
+        "name": "Huohuo"
+       }
+      },
+      {
+       "text": "Planar set: Fleet of the Ageless → Lushaka, the Sunken Seas / Broken Keel / Fleet of the Ageless",
+       "ref": {
+        "kind": "character",
+        "name": "Huohuo"
+       }
+      },
+      {
+       "text": "Team: Huohuo DoT Team → Huohuo with Saber (Saber, Gilgamesh, Robin • Summeretto)",
+       "ref": {
+        "kind": "character",
+        "name": "Huohuo"
+       }
+      },
+      {
+       "text": "Team: Huohuo Wind-Quantum Team → Huohuo Elation Team (Silver Wolf LV.999, Aeon ★ Aha, Yao Guang)",
+       "ref": {
+        "kind": "character",
+        "name": "Huohuo"
+       }
+      },
+      {
+       "text": "Light cones: Long May Rainbows Adorn the Sky / Memory's Curtain Never Falls / This Love, Forever → Long May Rainbows Adorn the Sky / Memory's Curtain Never Falls / The Story's Next Page / Victory In a Blink",
+       "ref": {
+        "kind": "character",
+        "name": "Hyacine"
+       }
+      },
+      {
+       "text": "Relic set: Warrior Goddess of Sun and Thunder → Warrior Goddess of Sun and Thunder / Messenger Traversing Hackerspace",
+       "ref": {
+        "kind": "character",
+        "name": "Hyacine"
+       }
+      },
+      {
+       "text": "Planar set: Giant Tree of Rapt Brooding → Giant Tree of Rapt Brooding / Amphoreus, The Eternal Land",
+       "ref": {
+        "kind": "character",
+        "name": "Hyacine"
+       }
+      },
+      {
+       "text": "Substat priority: SPD > HP% > Crit DMG > HP → SPD > HP% > Crit DMG > Effect RES%",
+       "ref": {
+        "kind": "character",
+        "name": "Hyacine"
+       }
+      },
+      {
+       "text": "Light cones: Why Does the Ocean Sing / Reforged Remembrance / Those Many Springs → Why Does the Ocean Sing / Reforged Remembrance / Eyes of the Prey / Those Many Springs",
+       "ref": {
+        "kind": "character",
+        "name": "Hysilens"
+       }
+      },
+      {
+       "text": "Relic set: Prisoner in Deep Confinement → Prisoner in Deep Confinement / Champion of Streetwise Boxing",
+       "ref": {
+        "kind": "character",
+        "name": "Hysilens"
+       }
+      },
+      {
+       "text": "Planar set: Revelry by the Sea → Revelry by the Sea / Pan-Cosmic Commercial Enterprise / Firmament Frontline: Glamoth",
+       "ref": {
+        "kind": "character",
+        "name": "Hysilens"
+       }
+      },
+      {
+       "text": "Feet main stat: SPD / ATK% → ATK% / SPD",
+       "ref": {
+        "kind": "character",
+        "name": "Hysilens"
+       }
+      },
+      {
+       "text": "Team: Hysilens DoT + Buffer Team → Hysilens Triple DoT with Shields (Black Swan, Kafka, Dan Heng • Permansor Terrae)",
+       "ref": {
+        "kind": "character",
+        "name": "Hysilens"
+       }
+      },
+      {
+       "text": "Weekly review: 15 builds checked against Game8 and Prydwen (Robin • Summeretto, the Elation characters and Gepard to Hysilens); where they disagreed, Prydwen's pick was used"
+      },
+      {
+       "text": "Endgame: recommended teams for Apocalyptic Shadow – Militant Celestial"
+      },
+      {
+       "text": "Endgame: recommended teams for Anomaly Arbitration – Glee and Gloom"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "version": "4.7.0",
    "sections": [

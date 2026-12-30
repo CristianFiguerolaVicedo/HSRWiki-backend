@@ -1812,26 +1812,41 @@
     ],
     "relicSets": [
       {
+        "name": "Self-Enshrouded Recluse",
+        "description": "2-pc: Increases Shield Effect by 10%. 4-pc: Increases Shield Effect provided by the wearer by 12%. When an ally target has a Shield provided by the wearer, their CRIT DMG increases by 15%.",
+        "priority": 1
+      },
+      {
         "name": "Knight of Purity Palace",
         "description": "2-pc: Increases DEF by 15%. 4-pc: Increases the max DMG that can be absorbed by the Shield created by the wearer by 20%.",
-        "priority": 1
+        "priority": 2
       }
     ],
     "planarSets": [
       {
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+        "priority": 1
+      },
+      {
+        "name": "Fleet of the Ageless",
+        "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
+        "priority": 2
+      },
+      {
         "name": "Belobog of the Architects",
         "description": "Increases the wearer's DEF by 15%. When the wearer's Effect Hit Rate is 50% or higher, the wearer gains an extra 15% DEF.",
-        "priority": 1
+        "priority": 3
       }
     ],
     "mainStats": {
-      "body": "Effect Hit% / DEF%",
+      "body": "DEF%",
       "feet": "SPD",
       "sphere": "DEF%",
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["DEF%", "SPD", "Effect Hit%", "Effect RES%"]
+      "priority": ["SPD", "DEF%", "HP%", "Effect RES%"]
     },
     "recommendedStats": [
       {"stat": "DEF", "value": "2300 or above"},
@@ -1872,20 +1887,35 @@
     ],
     "relicSets": [
       {
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
+        "priority": 1
+      },
+      {
         "name": "Prisoner in Deep Confinement",
         "description": "2-pc: Increases ATK by 12%. 4-pc: For every DoT the target enemy is afflicted with, the wearer will ignore 6% of target's DEF when dealing DMG to them. This effect is valid for a max of 3 DoTs.",
-        "priority": 1
+        "priority": 2
       }
     ],
     "planarSets": [
       {
-        "name": "Revelry by the Sea",
-        "description": "Increases the wearer's ATK by 12%. When the wearer's ATK is higher than or equal to 2,400/3,600, increases the DoT DMG dealt by 12%/24%.",
+        "name": "Fleet of the Ageless",
+        "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
         "priority": 1
+      },
+      {
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+        "priority": 2
+      },
+      {
+        "name": "Penacony, Land of the Dreams",
+        "description": "Increases wearer's Energy Regeneration Rate by 5%. Increases DMG by 10% for all other allies that are of the same Type as the wearer.",
+        "priority": 3
       }
     ],
     "mainStats": {
-      "body": "Effect Hit% / ATK%",
+      "body": "ATK% / Effect Hit%",
       "feet": "SPD",
       "sphere": "Fire DMG Boost",
       "rope": "ATK%"
@@ -1939,13 +1969,28 @@
         "name": "Messenger Traversing Hackerspace",
         "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
         "priority": 1
+      },
+      {
+        "name": "Sacerdos' Relived Ordeal",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When using Skill or Ultimate on one ally target, increases the ability-using target's CRIT DMG by 18%, lasting for 2 turn(s). This effect can stack up to 2 time(s).",
+        "priority": 2
       }
     ],
     "planarSets": [
       {
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+        "priority": 1
+      },
+      {
         "name": "Fleet of the Ageless",
         "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
-        "priority": 1
+        "priority": 2
+      },
+      {
+        "name": "Penacony, Land of the Dreams",
+        "description": "Increases wearer's Energy Regeneration Rate by 5%. Increases DMG by 10% for all other allies that are of the same Type as the wearer.",
+        "priority": 3
       }
     ],
     "mainStats": {
@@ -2005,9 +2050,19 @@
     ],
     "relicSets": [
       {
+        "name": "The Ashblazing Grand Duke",
+        "description": "2-pc: Increases follow-up attack DMG by 20%. 4-pc: When the wearer uses follow-up attacks against the target enemy, increase the wearer's ATK by 6% for every time the follow-up attack deals DMG. This effect can stack for a maximum of 8 times and lasts for 3 turns. This effect is removed the next time the wearer uses a follow-up attack.",
+        "priority": 1
+      },
+      {
+        "name": "Scholar Lost in Erudition",
+        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Ultimate and Skill by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "priority": 2
+      },
+      {
         "name": "Hunter of Glacial Forest",
         "description": "2-pc: Increases Ice DMG by 10%. 4-pc: After the wearer uses their Ultimate, their CRIT DMG increases by 25% for 2 turn(s).",
-        "priority": 1
+        "priority": 3
       }
     ],
     "planarSets": [
@@ -2015,6 +2070,16 @@
         "name": "Sigonia, the Unclaimed Desolation",
         "description": "Increases the wearer's CRIT Rate by 4%. When an enemy target gets defeated, the wearer's CRIT DMG increases by 4%, stacking up to 10 time(s).",
         "priority": 1
+      },
+      {
+        "name": "Duran, Dynasty of Running Wolves",
+        "description": "When allies use follow-up attacks, the wearer gains 1 stack of Merit, stacking up to 5 times. Each stack of Merit increases the DMG dealt by the wearer's follow-up attacks by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%.",
+        "priority": 2
+      },
+      {
+        "name": "Inert Salsotto",
+        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 50% or higher, the wearer's Ultimate and follow-up attack DMG increases by 15%.",
+        "priority": 3
       }
     ],
     "mainStats": {
@@ -2024,7 +2089,7 @@
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "2200-2500+"},
@@ -2050,9 +2115,9 @@
     "charName": "Himeko",
     "lightCones": [
       {
-        "name": "Before Dawn",
-        "rarity": 5,
-        "description": "Increases the wearer's CRIT DMG by 36%/42%/48%/54%/60%. Increases the wearer's Skill and Ultimate DMG by 18%/21%/24%/27%/30%. After the wearer uses their Skill or Ultimate, they gain Somnus Corpus. Upon triggering a follow-up attack, Somnus Corpus will be consumed and the follow-up attack DMG increases by 48%/56%/64%/72%/80%.",
+        "name": "After the Charmony Fall",
+        "rarity": 4,
+        "description": "Increases the wearer's Break Effect by 28%/35%/42%/49%56%. After the wearer uses their Ultimate, increases their SPD by 8%/10%/12%/14%/16%, lasting for 2 turn(s).",
         "priority": 1
       },
       {
@@ -2062,10 +2127,16 @@
         "priority": 2
       },
       {
+        "name": "Before Dawn",
+        "rarity": 5,
+        "description": "Increases the wearer's CRIT DMG by 36%/42%/48%/54%/60%. Increases the wearer's Skill and Ultimate DMG by 18%/21%/24%/27%/30%. After the wearer uses their Skill or Ultimate, they gain Somnus Corpus. Upon triggering a follow-up attack, Somnus Corpus will be consumed and the follow-up attack DMG increases by 48%/56%/64%/72%/80%.",
+        "priority": 3
+      },
+      {
         "name": "Eternal Calculus",
         "rarity": 5,
         "description": "Increases the wearer's ATK by 8%/9%/10%11%/12%. After using an attack, for each enemy target hit, additionally increases ATK by 4%/5%/6%/7%/8%. This effect can stack up to 5 times and last until the next attack. If there are 3 or more enemy targets hit, this unit's SPD increases by 8%/10%/12%14%/16%, lasting for 1 turn(s).",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -2077,19 +2148,29 @@
     ],
     "planarSets": [
       {
-        "name": "Firmament Frontline: Glamoth",
-        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
+        "name": "Sigonia, the Unclaimed Desolation",
+        "description": "Increases the wearer's CRIT Rate by 4%. When an enemy target gets defeated, the wearer's CRIT DMG increases by 4%, stacking up to 10 time(s).",
         "priority": 1
+      },
+      {
+        "name": "Duran, Dynasty of Running Wolves",
+        "description": "When allies use follow-up attacks, the wearer gains 1 stack of Merit, stacking up to 5 times. Each stack of Merit increases the DMG dealt by the wearer's follow-up attacks by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%.",
+        "priority": 2
+      },
+      {
+        "name": "Inert Salsotto",
+        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 50% or higher, the wearer's Ultimate and follow-up attack DMG increases by 15%.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "SPD",
+      "feet": "ATK% / SPD",
       "sphere": "Fire DMG Boost",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "ATK%", "SPD"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "2700+"},
@@ -2148,23 +2229,38 @@
         "name": "Pioneer Diver of Dead Waters",
         "description": "2-pc: Increases DMG dealt to enemies with debuff by 12%. 4-pc: Increases CRIT Rate by 4%. The wearer deals 8%/12% increased CRIT DMG to enemies with at least 2/3 debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by 100%, lasting for 1 turn(s).",
         "priority": 1
+      },
+      {
+        "name": "Scholar Lost in Erudition",
+        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: Increases DMG dealt by Ultimate and Skill by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+        "priority": 2
       }
     ],
     "planarSets": [
       {
+        "name": "Firmament Frontline: Glamoth",
+        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
+        "priority": 1
+      },
+      {
         "name": "Rutilant Arena",
         "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, the wearer's Basic ATK and Skill DMG increase by 20%.",
-        "priority": 1
+        "priority": 2
+      },
+      {
+        "name": "Space Sealing Station",
+        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD reaches 120 or higher, the wearer's ATK increases by an extra 12%.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "Crit Rate / Crit DMG",
-      "feet": "ATK% / SPD",
+      "feet": "SPD / ATK%",
       "sphere": "Fire DMG Boost",
       "rope": "ATK%"
     },
     "subStats": {
-      "priority": ["Crit Rate", "Crit DMG", "SPD", "ATK%"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "ATK%"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "2300-2700+"},
@@ -2185,7 +2281,7 @@
         "teamMembers": ["Hook", "Sparkle", "Tingyun", "Aventurine"]
       },
       {
-        "name": "Himeko Burn Team",
+        "name": "Hook Burn Team",
         "description": "Take advantage of Hook and Guinaifen's constant Burn DoTs with Ruan Mei to increase the team's Break Efficiency.",
         "teamMembers": ["Hook", "Guinaifen", "Ruan Mei", "Huohuo"]
       }
@@ -2207,24 +2303,50 @@
         "priority": 2
       },
       {
-        "name": "Time Waits for No One",
-        "rarity": 5,
-        "description": "Increases the wearer's Max HP by 18%/21%/24%/27%/30% and Outgoing Healing by 12%/14%/16%/18%/20%. When the wearer heals allies, record the amount of Outgoing Healing. When any ally launches an attack, a random attacked enemy takes additional DMG equal to 36%/42%/48%/54%/60% of the recorded Outgoing Healing value. This additional DMG is of the same Type as the wearer's, is not affected by other buffs, and can only occur 1 time per turn.",
+        "name": "Shared Feeling",
+        "rarity": 4,
+        "description": "Increases the wearer's Outgoing Healing by 10%/12.5%/15%/17.5%/20%. When using Skill, regenerates 2/3/3/4/4 Energy for all allies.",
         "priority": 3
+      },
+      {
+        "name": "Quid Pro Quo",
+        "rarity": 4,
+        "description": "At the start of the wearer's turn, regenerates 8/10/12/14/16 Energy for a randomly chosen ally (excluding the wearer) whose current Energy is lower than 50%.",
+        "priority": 4
       }
     ],
     "relicSets": [
       {
+        "name": "Warrior Goddess of Sun and Thunder",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer and their memosprite provide healing to ally targets aside from themselves, the wearer gains \"Gentle Rain,\" which can be triggered up to 1 time per turn, lasting for 2 turns. When the wearer has \"Gentle Rain,\" increases SPD by 6%, and increases all allies' CRIT DMG by 15%. This effect cannot be stacked.",
+        "priority": 1
+      },
+      {
         "name": "Messenger Traversing Hackerspace",
         "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
-        "priority": 1
+        "priority": 2
+      },
+      {
+        "name": "Passerby of Wandering Cloud",
+        "description": "2-pc: Increases Outgoing Healing by 10%. 4-pc: At the start of the battle, immediately regenerates 1 Skill Point.",
+        "priority": 3
       }
     ],
     "planarSets": [
       {
+        "name": "Lushaka, the Sunken Seas",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increase the ATK of the first character in the team lineup by 12%.",
+        "priority": 1
+      },
+      {
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+        "priority": 2
+      },
+      {
         "name": "Fleet of the Ageless",
         "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
-        "priority": 1
+        "priority": 3
       }
     ],
     "mainStats": {
@@ -2248,14 +2370,14 @@
         "teamMembers": ["Huohuo", "Dan Heng", "Yukong", "Trailblazer (Preservation)"]
       },
       {
-        "name": "Huohuo DoT Team",
-        "description": "Huohuo's Ultimate is great for DoT teams since most of their units scale on the ATK stat. Huohuo can restore energy to the party so they can use their Ultimates sooner.",
-        "teamMembers": ["Huohuo", "Kafka", "Hysilens", "Ruan Mei"]
+        "name": "Huohuo with Saber",
+        "description": "Huohuo heals and hands out energy so Saber and Gilgamesh can chain Ultimates, with Robin • Summeretto boosting both.",
+        "teamMembers": ["Huohuo", "Saber", "Gilgamesh", "Robin • Summeretto"]
       },
       {
-        "name": "Huohuo Wind-Quantum Team",
-        "description": "This team comp is viable in certain content where the enemy is weak to Quantum but not to Wind. Silver Wolf is a must-have for this team so she can implant a Wind Weakness on an enemy.",
-        "teamMembers": ["Huohuo", "Blade", "Bronya", "Silver Wolf"]
+        "name": "Huohuo Elation Team",
+        "description": "Huohuo replaces Pearl as the sustain for Silver Wolf LV.999, Aha and Yao Guang, adding energy regen to the team.",
+        "teamMembers": ["Huohuo", "Silver Wolf LV.999", "Aeon ★ Aha", "Yao Guang"]
       }
     ]
   },
@@ -5439,24 +5561,40 @@
         "priority": 2
       },
       {
-        "name": "This Love, Forever",
-        "rarity": 5,
-        "description": "Increases the wearer's SPD by 18%. When the wearer's memosprite uses a Memosprite Skill on an ally, gains \"Blank,\" which increases DMG taken by all enemies by 10%. When the wearer's memosprite uses a Memosprite Skill on an enemy, gains \"Verse,\" which increases CRIT DMG of all allies by 16%. When the wearer's memosprite has both \"Blank\" and \"Verse,\" increases the effects of \"Blank\" and \"Verse\" by 60%.",
+        "name": "The Story's Next Page",
+        "rarity": 4,
+        "description": "Increases the wearer's Max HP by 16%/20%/24%/28%/32%. After the wearer's memosprite attacks, the Outgoing Healing of the wearer and their memosprite increases by 12%/15%/18%/21%/24%, lasting for 1 turn(s).",
         "priority": 3
+      },
+      {
+        "name": "Victory In a Blink",
+        "rarity": 4,
+        "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. When the wearer's memosprite uses an ability on an ally target, increases the DMG dealt by all ally targets by 8%/10%/12%/14%/16%, lasting for 3 turn(s).",
+        "priority": 4
       }
     ],
     "relicSets": [
       {
         "name": "Warrior Goddess of Sun and Thunder",
-        "description": "2-pc: SPD increases by 6%. 4-pc: When the wearer and their memosprite provide healing to ally targets aside from themselves, the wearer gains \"Gentle Rain,\" which can be triggered up to 1 time per turn, lasting for 2 turns. When the wearer has \"Gentle Rain,\" increases SPD by 6%, and increases all allies' CRIT DMG by 15%. This effect cannot be stacked.",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer and their memosprite provide healing to ally targets aside from themselves, the wearer gains \"Gentle Rain,\" which can be triggered up to 1 time per turn, lasting for 2 turns. When the wearer has \"Gentle Rain,\" increases SPD by 6%, and increases all allies' CRIT DMG by 15%. This effect cannot be stacked.",
         "priority": 1
+      },
+      {
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
+        "priority": 2
       }
     ],
     "planarSets": [
       {
         "name": "Giant Tree of Rapt Brooding",
-        "description": "Increases the wearer's SPD by 6%. When the wearer's Speed is 135/180 or higher, increases the wearer and their memosprite's Outgoing Healing by 12%/20%.",
+        "description": "Increases the wearer's SPD by 6%. When the wearer's SPD is 135/180 or higher, the wearer and their memosprite's Outgoing Healing increases by 12%/20%.",
         "priority": 1
+      },
+      {
+        "name": "Amphoreus, The Eternal Land",
+        "description": "Increases the wearer's CRIT Rate by 8%. While the wearer's memosprite is on the field, increases all allies' SPD by 8%. This effect cannot be stacked.",
+        "priority": 2
       }
     ],
     "mainStats": {
@@ -5466,7 +5604,7 @@
       "rope": "Energy Regen"
     },
     "subStats": {
-      "priority": ["SPD", "HP%", "Crit DMG", "HP"]
+      "priority": ["SPD", "HP%", "Crit DMG", "Effect RES%"]
     },
     "recommendedStats": [
       {"stat": "SPD", "value": "200+ during combat"},
@@ -5503,10 +5641,16 @@
         "priority": 2
       },
       {
+        "name": "Eyes of the Prey",
+        "rarity": 4,
+        "description": "Increases Effect Hit Rate of its wearer by 20%/25%/30%/35%/40% and increases DoT by 24%/30%/36%/42%/48%.",
+        "priority": 3
+      },
+      {
         "name": "Those Many Springs",
         "rarity": 5,
         "description": "Increases Effect Hit Rate by 60%/70%/80%/90%/100%. After the wearer uses Basic ATK, Skill, or Ultimate to attack, there is a 60% base chance to inflict \"Unarmored\". While in the Unarmored state, target receives 10%/12%/14%/16%/18% increased DMG for 2 turns. If the target is under a DoT inflicted by the wearer, there's a 60% chance to upgrade \"Unarmored\" to the \"Cornered\" state, which increases the DMG the target receives by 14%/16%/18%/20%/22%, lasting for 2 turns. During this, the wearer can't inflict \"Unarmored\" on the target.",
-        "priority": 3
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -5514,6 +5658,11 @@
         "name": "Prisoner in Deep Confinement",
         "description": "2-pc: Increases ATK by 12%. 4-pc: For every DoT the target enemy is afflicted with, the wearer will ignore 6% of target's DEF when dealing DMG to them. This effect is valid for a max of 3 DoTs.",
         "priority": 1
+      },
+      {
+        "name": "Champion of Streetwise Boxing",
+        "description": "2-pc: Increases Physical DMG by 10%. 4-pc: After the wearer attacks or is hit, their ATK increases by 5% for the rest of the battle. This effect can stack up to 5 time(s).",
+        "priority": 2
       }
     ],
     "planarSets": [
@@ -5521,11 +5670,21 @@
         "name": "Revelry by the Sea",
         "description": "Increases the wearer's ATK by 12%. When the wearer's ATK is higher than or equal to 2,400/3,600, increases the DoT DMG dealt by 12%/24%.",
         "priority": 1
+      },
+      {
+        "name": "Pan-Cosmic Commercial Enterprise",
+        "description": "Increases the wearer's Effect Hit Rate by 10%. Meanwhile, the wearer's ATK increases by an amount that is equal to 25% of the current Effect Hit Rate, up to a maximum of 25%.",
+        "priority": 2
+      },
+      {
+        "name": "Firmament Frontline: Glamoth",
+        "description": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "Effect Hit%",
-      "feet": "SPD / ATK%",
+      "feet": "ATK% / SPD",
       "sphere": "Physical DMG Boost",
       "rope": "ATK%"
     },
@@ -5545,9 +5704,9 @@
         "teamMembers": ["Hysilens", "Serval", "Asta", "Lynx"]
       },
       {
-        "name": "Hysilens DoT + Buffer Team",
-        "description": "This Hysilens team has her paired with Kafka. Both of them can help deal damage by applying DoTs and triggering them respectively.\n\nRuan Mei is the best Support here since she can delay the enemy's Weakness Break recovery, allowing them to receive more DoTs. Huohuo is the best Sustain for this team since she can buff the party's ATK and restore their energy.\n\nYou can also slot in Robin instead of Ruan Mei. The ATK buffs Robin provides may be diluted in this kind of team, but her team-wide turn advance is very useful for cycle-based game modes.",
-        "teamMembers": ["Hysilens", "Kafka", "Ruan Mei", "Huohuo"]
+        "name": "Hysilens Triple DoT with Shields",
+        "description": "Hysilens, Kafka and Black Swan stack and detonate DoTs while Dan Heng • Permansor Terrae shields the team.",
+        "teamMembers": ["Hysilens", "Black Swan", "Kafka", "Dan Heng • Permansor Terrae"]
       },
       {
         "name": "Hysilens Triple DoT Team",
@@ -5982,9 +6141,9 @@
         "priority": 1
       },
       {
-        "name": "A Little Getaway",
+        "name": "Mushy Shroomy's Adventures",
         "rarity": 4,
-        "description": "Increases the wearer's Elation by 20%/25%/30%/35%/40%. During the use of Elation Skill by the wearer, ignores 8%/10%/12%/14%/16% of the target's DEF.",
+        "description": "Increases the wearer's Elation by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation DMG taken by all enemies by 6%/7%/8%/9%/10% for 2 turn(s).",
         "priority": 2
       },
       {
@@ -5994,16 +6153,10 @@
         "priority": 3
       },
       {
-        "name": "Mushy Shroomy's Adventures",
-        "rarity": 4,
-        "description": "Increases the wearer's Elation by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation DMG taken by all enemies by 6%/7%/8%/9%/10% for 2 turn(s).",
-        "priority": 4
-      },
-      {
         "name": "Tomorrow, Together",
         "rarity": 4,
         "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. After the wearer uses their Ultimate, increases all allies' Elation by 8%/9%/10%/11%/12%, lasting for 1 turn(s).",
-        "priority": 5
+        "priority": 4
       }
     ],
     "relicSets": [
@@ -6021,18 +6174,23 @@
     "planarSets": [
       {
         "name": "Tengoku@Livestream",
-        "description": "Increases the wearer's CRIT DMG by 16%. If 3 or more Skill Points are consumed in the same turn, additionally increases the wearer's CRIT DMG by 32%, lasting for 3 turns.",
+        "description": "Increases the wearer's CRIT DMG by 16%. If 3 or more Skill Points are consumed in the same turn, additionally increases CRIT DMG by 32% for 3 turns.",
         "priority": 1
       },
       {
-        "name": "Rutilant Arena",
-        "description": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, DMG dealt by Basic ATK and Skill increases by 20%.",
+        "name": "Izumo Gensei and Takama Divine Realm",
+        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one other ally follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
         "priority": 2
+      },
+      {
+        "name": "The Wondrous BananAmusement Park",
+        "description": "Increases the wearer's CRIT DMG by 16%. When a target summoned by the wearer is on the field, CRIT DMG additionally increases by 32%.",
+        "priority": 3
       }
     ],
     "mainStats": {
       "body": "Crit Rate",
-      "feet": "ATK% / SPD",
+      "feet": "ATK%",
       "sphere": "ATK%",
       "rope": "Energy Regeneration Rate / ATK%"
     },
@@ -6053,9 +6211,9 @@
         "teamMembers": ["Sparxie", "Silver Wolf LV.999", "Yao Guang", "Pearl"]
       },
       {
-        "name": "Sparxie Hypercarry",
-        "description": "Everything goes into Sparxie: Sparkle gives her Skill Points and CRIT DMG on top of Yao Guang's buffs.",
-        "teamMembers": ["Sparxie", "Sparkle", "Yao Guang", "Pearl"]
+        "name": "Sparxie Double Elation",
+        "description": "Sparxie and Silver Wolf LV.999 share the damage while Aha adds Punchline and Pearl sustains the pair.",
+        "teamMembers": ["Sparxie", "Silver Wolf LV.999", "Aeon ★ Aha", "Pearl"]
       },
       {
         "name": "Sparxie F2P Team",
@@ -6080,16 +6238,22 @@
         "priority": 2
       },
       {
-        "name": "Today's Good Luck",
+        "name": "Tomorrow, Together",
         "rarity": 4,
-        "description": "Increases the wearer's CRIT Rate by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation by 12%/14%/16%/18%/20%, stacking up to 2 times.",
+        "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. After the wearer uses their Ultimate, increases all allies' Elation by 8%/9%/10%/11%/12%, lasting for 1 turn(s).",
         "priority": 3
       },
       {
-        "name": "Sneering",
-        "rarity": 3,
-        "description": "When Aha Instant is activated, the wearer's Elation increases by 16%/20%/24%/28%/32%, lasting until Aha Instant ends.",
+        "name": "Elation Brimming With Blessings",
+        "rarity": 5,
+        "description": "Increases the wearer's ATK by 20%/25%/30%/35%/40%. After the wearer uses Skill or Ultimate on one ally character, increases the target's Elation stat by 12%/15%/18%/21%/24% for 2 turn(s).",
         "priority": 4
+      },
+      {
+        "name": "Today's Good Luck",
+        "rarity": 4,
+        "description": "Increases the wearer's CRIT Rate by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation by 12%/14%/16%/18%/20%, stacking up to 2 times.",
+        "priority": 5
       }
     ],
     "relicSets": [
@@ -6099,8 +6263,8 @@
         "priority": 1
       },
       {
-        "name": "Warrior Goddess of Sun and Thunder",
-        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer or their memosprite provides healing to ally targets other than themselves, the wearer gains \"Gentle Rain,\" which lasts for 2 turn(s) and can only trigger once per turn. While the wearer has \"Gentle Rain,\" SPD increases by 6% and all allies' CRIT DMG increases by 15%. This effect cannot stack.",
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
         "priority": 2
       }
     ],
@@ -6117,7 +6281,7 @@
       }
     ],
     "mainStats": {
-      "body": "Crit Rate",
+      "body": "Crit DMG / Crit Rate",
       "feet": "SPD",
       "sphere": "HP% / DEF%",
       "rope": "Energy Regeneration Rate"
@@ -6138,14 +6302,14 @@
         "teamMembers": ["Silver Wolf LV.999", "Sparxie", "Yao Guang", "Pearl"]
       },
       {
-        "name": "Yao Guang with Evanescia",
-        "description": "A cheaper Elation team around Evanescia, with Huohuo healing and giving Energy. Pearl is an upgrade for Huohuo.",
-        "teamMembers": ["Evanescia", "Trailblazer (Elation)", "Yao Guang", "Huohuo"]
+        "name": "Yao Guang with Silver Wolf LV.999 and Aha",
+        "description": "The most used Elation lineup: Yao Guang buffs Silver Wolf LV.999 while Aha keeps Punchline flowing and Pearl sustains.",
+        "teamMembers": ["Yao Guang", "Silver Wolf LV.999", "Aeon ★ Aha", "Pearl"]
       },
       {
-        "name": "Yao Guang Generalist Team",
-        "description": "Yao Guang also works as a general support outside Elation teams. Dan Heng • Imbibitor Lunae can replace Archer, Tribbie, Cipher or Hanya can replace Sparkle, and Gallagher can replace Dan Heng • Permansor Terrae.",
-        "teamMembers": ["Archer", "Yao Guang", "Sparkle", "Dan Heng • Permansor Terrae"]
+        "name": "Yao Guang with Evanescia and Aha",
+        "description": "Evanescia takes the carry role; Yao Guang and Aha amplify her Elation damage and Pearl keeps the team safe.",
+        "teamMembers": ["Yao Guang", "Evanescia", "Aeon ★ Aha", "Pearl"]
       }
     ]
   },
@@ -6340,9 +6504,9 @@
         "priority": 1
       },
       {
-        "name": "A Little Getaway",
+        "name": "Mushy Shroomy's Adventures",
         "rarity": 4,
-        "description": "Increases the wearer's Elation by 20%/25%/30%/35%/40%. During the use of Elation Skill by the wearer, ignores 8%/10%/12%/14%/16% of the target's DEF.",
+        "description": "Increases the wearer's Elation by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation DMG taken by all enemies by 6%/7%/8%/9%/10% for 2 turn(s).",
         "priority": 2
       },
       {
@@ -6352,15 +6516,15 @@
         "priority": 3
       },
       {
-        "name": "Mushy Shroomy's Adventures",
+        "name": "See You at the World's End!",
         "rarity": 4,
-        "description": "Increases the wearer's Elation by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation DMG taken by all enemies by 6%/7%/8%/9%/10% for 2 turn(s).",
+        "description": "For every Elation character on the team, increase the wearer's CRIT DMG by 6%/7%/8%/9%/10%. When Aeon ★ Aha is on the field, the wearer's CRIT DMG additionally increases by 12%/14%/16%/18%/20%.",
         "priority": 4
       },
       {
-        "name": "Tomorrow, Together",
+        "name": "A Little Getaway",
         "rarity": 4,
-        "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. After the wearer uses their Ultimate, increases all allies' Elation by 8%/9%/10%/11%/12%, lasting for 1 turn(s).",
+        "description": "Increases the wearer's Elation by 20%/25%/30%/35%/40%. During the use of Elation Skill by the wearer, ignores 8%/10%/12%/14%/16% of the target's DEF.",
         "priority": 5
       }
     ],
@@ -6405,9 +6569,9 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Silver Wolf LV.999 Elation Team",
-        "description": "Two Elation damage dealers with Yao Guang's buffs and Pearl's healing. The Elation Trailblazer, Sparkle, Tribbie or Asta can replace Yao Guang, and Dan Heng • Permansor Terrae, Hyacine or Huohuo can replace Pearl.",
-        "teamMembers": ["Silver Wolf LV.999", "Sparxie", "Yao Guang", "Pearl"]
+        "name": "Silver Wolf LV.999 with Aha",
+        "description": "The most used Elation core: Aha feeds Punchline to the team, Yao Guang boosts Elation damage and Pearl keeps everyone alive.",
+        "teamMembers": ["Silver Wolf LV.999", "Aeon ★ Aha", "Yao Guang", "Pearl"]
       },
       {
         "name": "Silver Wolf LV.999 F2P Team",
@@ -6533,72 +6697,82 @@
         "priority": 1
       },
       {
-        "name": "When She Decided to See",
-        "rarity": 5,
-        "description": "Increases the wearer's SPD by 18%/21%/24%/27%/30%. When the wearer enters combat or uses Ultimate on an ally target, the wearer gains \"Great Fortune\" for 3 turn(s). While the wearer holds \"Great Fortune,\" all allies' CRIT Rate increases by 10%/11%/12%/13%/14%, CRIT DMG increases by 30%/37%/45%/52%/60%, and the wearer's Energy Regeneration Rate increases by 12%/14%/16%/18%/20%.\nAt the start of each wave, the wearer regenerates a fixed amount of 15 Energy.",
-        "priority": 2
-      },
-      {
         "name": "Mushy Shroomy's Adventures",
         "rarity": 4,
         "description": "Increases the wearer's Elation by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation DMG taken by all enemies by 6%/7%/8%/9%/10% for 2 turn(s).",
-        "priority": 3
-      },
-      {
-        "name": "Today's Good Luck",
-        "rarity": 4,
-        "description": "Increases the wearer's CRIT Rate by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation by 12%/14%/16%/18%/20%, stacking up to 2 times.",
-        "priority": 4
+        "priority": 2
       },
       {
         "name": "Tomorrow, Together",
         "rarity": 4,
         "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. After the wearer uses their Ultimate, increases all allies' Elation by 8%/9%/10%/11%/12%, lasting for 1 turn(s).",
+        "priority": 3
+      },
+      {
+        "name": "See You at the World's End!",
+        "rarity": 4,
+        "description": "For every Elation character on the team, increase the wearer's CRIT DMG by 6%/7%/8%/9%/10%. When Aeon ★ Aha is on the field, the wearer's CRIT DMG additionally increases by 12%/14%/16%/18%/20%.",
+        "priority": 4
+      },
+      {
+        "name": "Today's Good Luck",
+        "rarity": 4,
+        "description": "Increases the wearer's CRIT Rate by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation by 12%/14%/16%/18%/20%, stacking up to 2 times.",
         "priority": 5
       }
     ],
     "relicSets": [
       {
+        "name": "Dreamlit Actor",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Skill or Ultimate on one other ally target, increases the ability target's Elation by 16%, lasting for 3 turn(s). If the wearer has 10 or more points of Certified Banger, additionally increases all ally targets' CRIT DMG by 12%, lasting for 3 turn(s).",
+        "priority": 1
+      },
+      {
         "name": "Diviner of Distant Reach",
         "description": "2-pc: Increases SPD by 6%. 4-pc: Before entering combat, if the wearer's SPD is greater than or equal to 120/160, increases the wearer's CRIT Rate by 10%/18%. When the wearer uses Elation Skill for the first time in each battle, increases all allies' Elation by 10%. This effect cannot stack.",
-        "priority": 1
+        "priority": 2
       },
       {
         "name": "Eagle of Twilight Line",
         "description": "2-pc: Increases Wind DMG by 10%. 4-pc: After the wearer uses their Ultimate, their action is Advanced Forward by 25%.",
-        "priority": 2
+        "priority": 3
       },
       {
-        "name": "Sacerdos' Relived Ordeal",
-        "description": "2-pc: Increases SPD by 6%. 4-pc: When using Skill or Ultimate on one ally target, increases the ability target's CRIT DMG by 18%, lasting for 2 turn(s). This effect can stack up to 2 time(s).",
-        "priority": 3
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
+        "priority": 4
       }
     ],
     "planarSets": [
       {
-        "name": "Lushaka, the Sunken Seas",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increases the ATK of the first character in the team lineup by 12%.",
+        "name": "Sprightly Vonwacq",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
         "priority": 1
       },
       {
-        "name": "Sprightly Vonwacq",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
+        "name": "City of Converging Stars",
+        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
         "priority": 2
       },
       {
-        "name": "Izumo Gensei and Takama Divine Realm",
-        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
         "priority": 3
+      },
+      {
+        "name": "Lushaka, the Sunken Seas",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increase the ATK of the first character in the team lineup by 12%.",
+        "priority": 4
       }
     ],
     "mainStats": {
-      "body": "Crit Rate / ATK%",
+      "body": "Crit Rate / HP% / DEF%",
       "feet": "SPD",
-      "sphere": "ATK% / HP%",
+      "sphere": "HP% / DEF% / ATK%",
       "rope": "Energy Regeneration Rate"
     },
     "subStats": {
-      "priority": ["SPD", "ATK%", "Crit DMG", "Crit Rate"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "HP%"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "2000+"},
@@ -6608,19 +6782,19 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Elation Trailblazer with Sparxie",
-        "description": "The Trailblazer supports the Elation damage dealer alongside Yao Guang. Silver Wolf LV.999, Evanescia or Aventurine • Waveflair can be the damage dealer, Sparkle, Tribbie, Cipher or Hanya can replace Yao Guang, and Huohuo or Gallagher can replace Dan Heng • Permansor Terrae.",
-        "teamMembers": ["Sparxie", "Trailblazer (Elation)", "Yao Guang", "Dan Heng • Permansor Terrae"]
-      },
-      {
         "name": "Elation Trailblazer with Evanescia",
-        "description": "Evanescia's main Elation team, with Pearl healing and raising the team's Elation.",
-        "teamMembers": ["Evanescia", "Trailblazer (Elation)", "Yao Guang", "Pearl"]
+        "description": "The Trailblazer supports Evanescia alongside Yao Guang, with Huohuo healing and refunding energy.",
+        "teamMembers": ["Trailblazer (Elation)", "Evanescia", "Yao Guang", "Huohuo"]
       },
       {
-        "name": "Elation Trailblazer with Aventurine • Waveflair",
-        "description": "The same Elation core with Aventurine • Waveflair as the damage dealer.",
-        "teamMembers": ["Aventurine • Waveflair", "Trailblazer (Elation)", "Yao Guang", "Pearl"]
+        "name": "Elation Trailblazer with Silver Wolf LV.999",
+        "description": "Silver Wolf LV.999 carries the damage while the Trailblazer and Yao Guang pile on Elation buffs and Pearl sustains.",
+        "teamMembers": ["Trailblazer (Elation)", "Silver Wolf LV.999", "Yao Guang", "Pearl"]
+      },
+      {
+        "name": "Elation Trailblazer with Evanescia and Pearl",
+        "description": "Same Evanescia core with Pearl as the sustain, for fights where her support matters more than extra healing.",
+        "teamMembers": ["Trailblazer (Elation)", "Evanescia", "Yao Guang", "Pearl"]
       },
       {
         "name": "Elation Trailblazer F2P Team",
@@ -6957,39 +7131,28 @@
         "priority": 3
       },
       {
-        "name": "Time Waits for No One",
+        "name": "Long May Rainbows Adorn the Sky",
         "rarity": 5,
-        "description": "Increases the wearer's Max HP by 18%/21%/24%/27%/30% and Outgoing Healing by 12%/14%/16%/18%/20%. When the wearer heals allies, record the amount of Outgoing Healing. When any ally launches an attack, a random attacked enemy takes Additional DMG equal to 36%/42%/48%/54%/60% of the recorded Outgoing Healing value. The type of this Additional DMG is of the same Type as the wearer's. This Additional DMG is not affected by other buffs, and can only occur 1 time per turn.",
+        "description": "Increases the wearer’s SPD by 18%. When the wearer uses Basic ATK, Skill, or Ultimate, consumes all allies’ HP equal to 1% of their current HP. After the next attack of its memosprite, additionally deal 1 instance of Additional DMG equal to 250% of the total consumed HP to the attacked target. Then, the total consumed HP is reset. When the wearer’s memosprite uses its Skill, increases the DMG taken by all enemies by 18% for 2 turn(s). Effects of the same type cannot stack.",
         "priority": 4
       },
       {
-        "name": "Long May Rainbows Adorn the Sky",
-        "rarity": 5,
-        "description": "Increases the wearer's SPD by 18%/21%/24%/27%/30%. When the wearer uses Basic ATK, Skill, or Ultimate, consumes all allies' HP equal to 1%/1.2%/1.5%/1.8%/2% of their current HP, and after the next attack of the wearer's memosprite, enables it to additionally deal 1 instance of Additional DMG equal to 250%/312.5%/375%/437.5%/500% of the total consumed HP to the attacked target, with the damage type based on the memosprite's type. Then, the total consumed HP is reset. When the wearer's memosprite uses Memosprite Skill, increases the DMG taken by all enemies by 18%/22.5%/27%/31.5%/36%, lasting for 2 turn(s). Effects of the same type cannot stack.",
+        "name": "Victory In a Blink",
+        "rarity": 4,
+        "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. When the wearer's memosprite uses an ability on an ally target, increases the DMG dealt by all ally targets by 8%/10%/12%/14%/16%, lasting for 3 turn(s).",
         "priority": 5
-      },
-      {
-        "name": "To Evernight's Stars",
-        "rarity": 5,
-        "description": "Increases the wearer's Max HP by 30%/37%/45%/52%/60%. When the wearer's memosprite uses an ability, the wearer gains \"Noctis.\" While the wearer has \"Noctis,\" the DMG dealt by all ally memosprites ignores 20%/22%/25%/27%/30% of the targets' DEF. Increases the DMG dealt by the wearer and their memosprite by 30%/37%/45%/52%/60%. When the wearer's memosprite disappears, the wearer recovers 8/10/12/14/16 Energy. Effects of the same type cannot stack.",
-        "priority": 6
       }
     ],
     "relicSets": [
       {
         "name": "World-Remaking Deliverer",
-        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: After the wearer uses Basic ATK or Skill, if the wearer's memosprite is on the field, increases Max HP of the wearer and their memosprite by 24%, and increases all allies' DMG dealt by 15%, lasting until after the wearer's next use of Basic ATK or Skill.",
+        "description": "2-pc: Increases CRIT Rate by 8%. 4-pc: After the wearer uses Basic ATK or Skill, if the wearer's memosprite is on the field, increases Max HP of the wearer and their memosprite by 24%, and increases all allies' DMG by 15% until the wearer's next Basic ATK or Skill.",
         "priority": 1
       },
       {
-        "name": "Sacerdos' Relived Ordeal",
-        "description": "2-pc: Increases SPD by 6%. 4-pc: When using Skill or Ultimate on one ally target, increases the ability target's CRIT DMG by 18%, lasting for 2 turn(s). This effect can stack up to 2 time(s).",
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
         "priority": 2
-      },
-      {
-        "name": "Diviner of Distant Reach",
-        "description": "2-pc: Increases SPD by 6%. 4-pc: Before entering combat, if the wearer's SPD is greater than or equal to 120/160, increases the wearer's CRIT Rate by 10%/18%. When the wearer uses Elation Skill for the first time in each battle, increases all allies' Elation by 10%. This effect cannot stack.",
-        "priority": 3
       }
     ],
     "planarSets": [
@@ -6999,14 +7162,19 @@
         "priority": 1
       },
       {
-        "name": "Sprightly Vonwacq",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
+        "name": "Lushaka, the Sunken Seas",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increase the ATK of the first character in the team lineup by 12%.",
         "priority": 2
       },
       {
-        "name": "Lushaka, the Sunken Seas",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increases the ATK of the first character in the team lineup by 12%.",
+        "name": "Sprightly Vonwacq",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
         "priority": 3
+      },
+      {
+        "name": "Fleet of the Ageless",
+        "description": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
+        "priority": 4
       }
     ],
     "mainStats": {
@@ -7016,7 +7184,7 @@
       "rope": "Energy Regeneration Rate"
     },
     "subStats": {
-      "priority": ["HP%", "SPD", "Crit Rate", "Crit DMG"]
+      "priority": ["SPD", "HP%", "Crit Rate", "Crit DMG"]
     },
     "recommendedStats": [
       {"stat": "HP", "value": "6000 or above"},
@@ -7026,9 +7194,9 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Summeretto ATK Team",
-        "description": "Robin • Summeretto supports ATK-based damage dealers. The same core works with Saber and Gilgamesh, Archer and Rin Tohsaka, or Himeko • Nova and Welt. Sparkle, Sunday or the Remembrance Trailblazer can take a flex slot.",
-        "teamMembers": ["Robin • Summeretto", "Ashveil", "Mortenax Blade", "Huohuo"]
+        "name": "Summeretto with Himeko • Nova",
+        "description": "Robin speeds up and buffs Himeko • Nova while Sunday adds extra turns and Dan Heng • Permansor Terrae keeps the team shielded.",
+        "teamMembers": ["Robin • Summeretto", "Himeko • Nova", "Sunday", "Dan Heng • Permansor Terrae"]
       },
       {
         "name": "Summeretto with Saber",
@@ -7342,72 +7510,82 @@
         "priority": 1
       },
       {
-        "name": "When She Decided to See",
-        "rarity": 5,
-        "description": "Increases the wearer's SPD by 18%/21%/24%/27%/30%. When the wearer enters combat or uses Ultimate on an ally target, the wearer gains \"Great Fortune\" for 3 turn(s). While the wearer holds \"Great Fortune,\" all allies' CRIT Rate increases by 10%/11%/12%/13%/14%, CRIT DMG increases by 30%/37%/45%/52%/60%, and the wearer's Energy Regeneration Rate increases by 12%/14%/16%/18%/20%.\nAt the start of each wave, the wearer regenerates a fixed amount of 15 Energy.",
-        "priority": 2
-      },
-      {
         "name": "Mushy Shroomy's Adventures",
         "rarity": 4,
         "description": "Increases the wearer's Elation by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation DMG taken by all enemies by 6%/7%/8%/9%/10% for 2 turn(s).",
-        "priority": 3
-      },
-      {
-        "name": "Today's Good Luck",
-        "rarity": 4,
-        "description": "Increases the wearer's CRIT Rate by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation by 12%/14%/16%/18%/20%, stacking up to 2 times.",
-        "priority": 4
+        "priority": 2
       },
       {
         "name": "Tomorrow, Together",
         "rarity": 4,
         "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. After the wearer uses their Ultimate, increases all allies' Elation by 8%/9%/10%/11%/12%, lasting for 1 turn(s).",
+        "priority": 3
+      },
+      {
+        "name": "See You at the World's End!",
+        "rarity": 4,
+        "description": "For every Elation character on the team, increase the wearer's CRIT DMG by 6%/7%/8%/9%/10%. When Aeon ★ Aha is on the field, the wearer's CRIT DMG additionally increases by 12%/14%/16%/18%/20%.",
+        "priority": 4
+      },
+      {
+        "name": "Today's Good Luck",
+        "rarity": 4,
+        "description": "Increases the wearer's CRIT Rate by 12%/14%/16%/18%/20%. When the wearer uses an Elation Skill, increases Elation by 12%/14%/16%/18%/20%, stacking up to 2 times.",
         "priority": 5
       }
     ],
     "relicSets": [
       {
+        "name": "Dreamlit Actor",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Skill or Ultimate on one other ally target, increases the ability target's Elation by 16%, lasting for 3 turn(s). If the wearer has 10 or more points of Certified Banger, additionally increases all ally targets' CRIT DMG by 12%, lasting for 3 turn(s).",
+        "priority": 1
+      },
+      {
         "name": "Diviner of Distant Reach",
         "description": "2-pc: Increases SPD by 6%. 4-pc: Before entering combat, if the wearer's SPD is greater than or equal to 120/160, increases the wearer's CRIT Rate by 10%/18%. When the wearer uses Elation Skill for the first time in each battle, increases all allies' Elation by 10%. This effect cannot stack.",
-        "priority": 1
+        "priority": 2
       },
       {
         "name": "Eagle of Twilight Line",
         "description": "2-pc: Increases Wind DMG by 10%. 4-pc: After the wearer uses their Ultimate, their action is Advanced Forward by 25%.",
-        "priority": 2
+        "priority": 3
       },
       {
-        "name": "Sacerdos' Relived Ordeal",
-        "description": "2-pc: Increases SPD by 6%. 4-pc: When using Skill or Ultimate on one ally target, increases the ability target's CRIT DMG by 18%, lasting for 2 turn(s). This effect can stack up to 2 time(s).",
-        "priority": 3
+        "name": "Messenger Traversing Hackerspace",
+        "description": "2-pc: Increases SPD by 6%. 4-pc: When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
+        "priority": 4
       }
     ],
     "planarSets": [
       {
-        "name": "Lushaka, the Sunken Seas",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increases the ATK of the first character in the team lineup by 12%.",
+        "name": "Sprightly Vonwacq",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
         "priority": 1
       },
       {
-        "name": "Sprightly Vonwacq",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
+        "name": "City of Converging Stars",
+        "description": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
         "priority": 2
       },
       {
-        "name": "Izumo Gensei and Takama Divine Realm",
-        "description": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
         "priority": 3
+      },
+      {
+        "name": "Lushaka, the Sunken Seas",
+        "description": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increase the ATK of the first character in the team lineup by 12%.",
+        "priority": 4
       }
     ],
     "mainStats": {
-      "body": "Crit Rate / ATK%",
+      "body": "Crit Rate / HP% / DEF%",
       "feet": "SPD",
-      "sphere": "ATK% / HP%",
+      "sphere": "HP% / DEF% / ATK%",
       "rope": "Energy Regeneration Rate"
     },
     "subStats": {
-      "priority": ["SPD", "ATK%", "Crit DMG", "Crit Rate"]
+      "priority": ["SPD", "Crit Rate", "Crit DMG", "HP%"]
     },
     "recommendedStats": [
       {"stat": "ATK", "value": "2000+"},
@@ -7417,19 +7595,19 @@
     "recommendedStatsSource": "Game8",
     "teams": [
       {
-        "name": "Elation Trailblazer with Sparxie",
-        "description": "The Trailblazer supports the Elation damage dealer alongside Yao Guang. Silver Wolf LV.999, Evanescia or Aventurine • Waveflair can be the damage dealer, Sparkle, Tribbie, Cipher or Hanya can replace Yao Guang, and Huohuo or Gallagher can replace Dan Heng • Permansor Terrae.",
-        "teamMembers": ["Sparxie", "Trailblazer (Elation)", "Yao Guang", "Dan Heng • Permansor Terrae"]
-      },
-      {
         "name": "Elation Trailblazer with Evanescia",
-        "description": "Evanescia's main Elation team, with Pearl healing and raising the team's Elation.",
-        "teamMembers": ["Evanescia", "Trailblazer (Elation)", "Yao Guang", "Pearl"]
+        "description": "The Trailblazer supports Evanescia alongside Yao Guang, with Huohuo healing and refunding energy.",
+        "teamMembers": ["Trailblazer (Elation)", "Evanescia", "Yao Guang", "Huohuo"]
       },
       {
-        "name": "Elation Trailblazer with Aventurine • Waveflair",
-        "description": "The same Elation core with Aventurine • Waveflair as the damage dealer.",
-        "teamMembers": ["Aventurine • Waveflair", "Trailblazer (Elation)", "Yao Guang", "Pearl"]
+        "name": "Elation Trailblazer with Silver Wolf LV.999",
+        "description": "Silver Wolf LV.999 carries the damage while the Trailblazer and Yao Guang pile on Elation buffs and Pearl sustains.",
+        "teamMembers": ["Trailblazer (Elation)", "Silver Wolf LV.999", "Yao Guang", "Pearl"]
+      },
+      {
+        "name": "Elation Trailblazer with Evanescia and Pearl",
+        "description": "Same Evanescia core with Pearl as the sustain, for fights where her support matters more than extra healing.",
+        "teamMembers": ["Trailblazer (Elation)", "Evanescia", "Yao Guang", "Pearl"]
       },
       {
         "name": "Elation Trailblazer F2P Team",
@@ -7454,15 +7632,15 @@
         "priority": 2
       },
       {
-        "name": "Elation Brimming With Blessings",
-        "rarity": 5,
-        "description": "Increases the wearer's ATK by 20%/25%/30%/35%/40%. After the wearer uses Skill or Ultimate on one ally character, increases the target's Elation stat by 12%/15%/18%/21%/24% for 2 turn(s).",
-        "priority": 3
-      },
-      {
         "name": "Tomorrow, Together",
         "rarity": 4,
         "description": "Increases the wearer's CRIT DMG by 12%/15%/18%/21%/24%. After the wearer uses their Ultimate, increases all allies' Elation by 8%/9%/10%/11%/12%, lasting for 1 turn(s).",
+        "priority": 3
+      },
+      {
+        "name": "Elation Brimming With Blessings",
+        "rarity": 5,
+        "description": "Increases the wearer's ATK by 20%/25%/30%/35%/40%. After the wearer uses Skill or Ultimate on one ally character, increases the target's Elation stat by 12%/15%/18%/21%/24% for 2 turn(s).",
         "priority": 4
       }
     ],
@@ -7485,8 +7663,8 @@
         "priority": 1
       },
       {
-        "name": "Sprightly Vonwacq",
-        "description": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
+        "name": "Broken Keel",
+        "description": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
         "priority": 2
       }
     ],
