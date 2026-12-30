@@ -2,8 +2,51 @@
  "entries": [
   {
    "date": "2026-12-30",
-   "version": "4.7.0",
+   "version": "4.8.0",
    "sections": [
+    {
+     "type": "data",
+     "items": [
+      {
+       "text": "Game data updated to version 4.8.0"
+      },
+      {
+       "text": "New character",
+       "ref": {
+        "kind": "character",
+        "name": "Astra Yao"
+       }
+      },
+      {
+       "text": "New character",
+       "ref": {
+        "kind": "character",
+        "name": "Ellen"
+       }
+      },
+      {
+       "text": "New light cone",
+       "ref": {
+        "kind": "lightcone",
+        "name": "No Shifts on Rainy Days"
+       }
+      },
+      {
+       "text": "New light cone",
+       "ref": {
+        "kind": "lightcone",
+        "name": "Shine Bright Like Her"
+       }
+      },
+      {
+       "text": "New relic set",
+       "ref": {
+        "kind": "relic",
+        "name": "Loyal Dreamward Empressguard"
+       }
+      }
+     ]
+    },
     {
      "type": "builds",
      "items": [
